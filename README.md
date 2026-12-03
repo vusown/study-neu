@@ -14,6 +14,7 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 | [Toán cho các nhà kinh tế](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/README.md) (TOCB1110) | 06/09 | 3 | 🟡 | [📄](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/de-cuong.md) | [❓](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/ngan-hang-theo-chu-de.md) | |
 | [Kinh tế chính trị Mác-Lênin](mon-hoc/txllnl1106-kinh-te-chinh-tri/README.md) (LLNL1106) | 06/09 | 2 | 🟡 | [📄](mon-hoc/txllnl1106-kinh-te-chinh-tri/de-cuong.md) | [❓](mon-hoc/txllnl1106-kinh-te-chinh-tri/ngan-hang-theo-chu-de.md) | |
 | [Nguyên lý kế toán](mon-hoc/txktke01-nguyen-ly-ke-toan/README.md) (TXKTKE01) | 15/11 | 3 | ⚪ | [📄](mon-hoc/txktke01-nguyen-ly-ke-toan/de-cuong.md) | [❓](mon-hoc/txktke01-nguyen-ly-ke-toan/ngan-hang-theo-chu-de.md) | |
+| [Khoa học dữ liệu cơ bản trong kinh tế và kinh doanh](mon-hoc/fda61201v-khoa-hoc-du-lieu/README.md) (FDA.6.1.2.01.V) | | 3 | ⚪ | [📄](mon-hoc/fda61201v-khoa-hoc-du-lieu/de-cuong.md) | [❓](mon-hoc/fda61201v-khoa-hoc-du-lieu/ngan-hang-theo-chu-de.md) | |
 
 Học kỳ: ghi theo **mã học kỳ** của trường (VD `05/07`). Một năm có 4 học kỳ, không theo chu kỳ cố định.
 Trạng thái: 🟢 đã xong · 🟡 đang học · ⚪ chưa học
