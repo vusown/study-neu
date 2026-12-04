@@ -10,7 +10,7 @@
 | Mã học phần | `LLNL1107` (đề cương chi tiết) / `TXLLNL1107` (CTDH, hệ từ xa) |
 | Số tín chỉ | 2 |
 | Học phần tiên quyết | Triết học Mác-Lênin, Kinh tế chính trị Mác-Lênin |
-| Học kỳ | <mã học kỳ — cần xác minh> |
+| Học kỳ | 15/11 |
 | Khoa / Bộ môn | Khoa Lý luận chính trị |
 | Giảng viên | Theo phân công (đề cương liệt kê 7 giảng viên của khoa, không xác định ai dạy lớp cụ thể — cần xác minh) |
 | Hình thức thi cuối kỳ | Thi viết trên giấy, 60 phút, trắc nghiệm kết hợp tự luận: 2 câu trắc nghiệm (2 điểm/câu) + 2 câu tự luận (3 điểm/câu) |
