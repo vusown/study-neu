@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | Mã học phần | FDA.6.1.2.01.V |
-| Học kỳ | <mã học kỳ — cần xác minh> |
+| Học kỳ | 15/11 |
 | Hình thức thi cuối kỳ | Trắc nghiệm trên giấy, 20 câu, 60 phút, mỗi câu 0,5 điểm |
 | Tổng số câu trong ngân hàng | **221** |
 

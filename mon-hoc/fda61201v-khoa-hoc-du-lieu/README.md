@@ -10,7 +10,7 @@
 | Mã học phần | FDA.6.1.2.01.V |
 | Số tín chỉ | 3 |
 | Học phần tiên quyết | Toán cho các nhà kinh tế; Lý thuyết xác suất và thống kê toán (hoặc Thống kê trong kinh tế và kinh doanh) |
-| Học kỳ | <mã học kỳ — cần xác minh> |
+| Học kỳ | 15/11 |
 | Khoa / Bộ môn | Khoa Khoa học dữ liệu và trí tuệ nhân tạo |
 | Giảng viên | Theo phân công (danh sách 9 giảng viên trong đề cương, chưa rõ ai phụ trách lớp — cần xác minh) |
 | Hình thức thi cuối kỳ | Trắc nghiệm trên giấy, 20 câu, 60 phút, mỗi câu 0,5 điểm |
