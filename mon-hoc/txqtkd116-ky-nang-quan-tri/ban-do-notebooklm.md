@@ -43,6 +43,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-4-ky-nang-ra-quyet-dinh-giai-quyet-van-de.pdf` | Bài 4 — Kỹ năng ra quyết định và giải quyết vấn đề | Tài liệu gốc |
 | `tai-lieu/bai-5-ky-nang-lap-ke-hoach-kinh-doanh.pdf` | Bài 5 — Kỹ năng lập kế hoạch kinh doanh (scan) | Tài liệu gốc. Bản scan, NotebookLM có thể đọc sót chữ |
 | `tai-lieu/bai-6-ky-nang-thiet-ke-yeu-to-thuong-hieu.pdf` | Bài 6 — Kỹ năng thiết kế các yếu tố thương hiệu (scan) | Tài liệu gốc. Bản scan, NotebookLM có thể đọc sót chữ |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
@@ -63,28 +64,11 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** bài giảng chữ và slide Bài 1–6 trong [`tai-lieu/`](tai-lieu/). Phần ghi "Slide" là ý chỉ có trên slide.
+> **Nguồn:** bài giảng chữ và slide Bài 1–6 trong [`tai-lieu/`](tai-lieu/), đã đối chiếu lại từng bài (12/2026). Ý chỉ có trên slide ghi "(slide)". Ý lấy từ đáp án trắc nghiệm hệ thống mà bài giảng không có ghi "(hệ thống)". ⚠️ là ý bài giảng không nói thẳng, phải tự lập luận.
 >
-> **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra.
+> **Cách đọc file này:** mỗi bài mở đầu bằng 🎯 **Đề hỏi gì**, sau đó là **nội dung cần đọc** viết liền mạch theo đúng thứ tự cần dùng khi làm bài, cuối bài là **trắc nghiệm cần nhớ**. Câu hỏi và đáp án đầy đủ: [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md). Bài làm mẫu cho 4 đề: [de-thi-mau.md](de-thi-mau.md).
 >
-> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, lấy từ đề thi mẫu, câu ôn tập và trắc nghiệm hệ thống (8 lần làm, 144 câu, chỉ có ở Bài 1–4). Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
->
-> ⚡ là chỗ **đáp án hệ thống khác bài giảng**. Làm trên hệ thống thì theo đáp án hệ thống; thi giấy thì viết theo bài giảng.
->
-> **Lưu ý về thứ tự bài.** Mỗi nguồn đánh số bài khác nhau:
->
-> | Nội dung | File bài giảng | Chương trình dạy học (CTDH, TXQTKD116) | Đề cương chi tiết 2025 (QTKD1130) |
-> |---|---|---|---|
-> | Tổng quan | Bài 1 | Bài 1 | Bài 1 (Chương 1) |
-> | Quản lý thời gian | Bài 2 | Bài 2 | Bài 2 (Chương 2) |
-> | Quản trị stress | — (chưa có bài giảng) | — | Bài 3 (Chương 2) |
-> | Giao tiếp | — (chưa có bài giảng) | — | Bài 4 (Chương 3) |
-> | Đàm phán | Bài 3 | Bài 3 | Bài 5 (Chương 3) |
-> | Ra quyết định, giải quyết vấn đề | Bài 4 | Bài 6 | Bài 8–9 (Chương 5) |
-> | Lập kế hoạch kinh doanh | Bài 5 | Bài 4 | Bài 6 (Chương 4) |
-> | Thương hiệu | Bài 6 | Bài 5 | Bài 7 (Chương 4) |
->
-> File này đánh số theo **file bài giảng**. Phần phản hồi trên hệ thống dùng số bài của **CTDH** (ví dụ "Bài 6" là ra quyết định).
+> ⚡ là chỗ **đáp án hệ thống khác bài giảng**. Làm trên hệ thống thì theo hệ thống; thi giấy thì viết theo bài giảng.
 
 ## 3. Các phần của `ngan-hang-cau-hoi.md`
 
@@ -166,37 +150,46 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 ## 5. Mục lục `de-cuong.md` (Đề cương)
 
+- Đề thi ra gì → đọc phần nào
 - Bài 1: Tổng quan về kỹ năng quản trị — ⭐⭐⭐
-  - Tóm tắt
-  - 3 cấp quản trị
-  - 10 vai trò của nhà quản trị (Mintzberg) ⭐⭐⭐
-  - Kỹ năng
-  - 3 kỹ năng quản trị theo Robert L. Katz ⭐⭐⭐
   - 🎯 Đề hỏi gì
+  - 1.1. Nhà quản trị là ai, ở cấp nào
+  - 1.2. 10 vai trò của nhà quản trị (Mintzberg) ⭐⭐
+  - 1.3. Ba kỹ năng của Katz và quan hệ với cấp quản trị ⭐⭐⭐
+  - 1.4. Kỹ năng là gì, có học được không ⭐⭐⭐
+  - Trắc nghiệm cần nhớ (37 câu hệ thống)
 - Bài 2: Kỹ năng quản lý thời gian — ⭐⭐⭐
-  - Tóm tắt
-  - Sơ đồ 5A ⭐⭐⭐
-  - Phương pháp khác
   - 🎯 Đề hỏi gì
+  - 2.1. Thời gian và quản lý thời gian
+  - 2.2. Sơ đồ 5A — quy trình quản lý thời gian ⭐⭐⭐
+  - 2.3. Kẻ cắp thời gian và nguyên nhân lãng phí ⭐⭐⭐
+  - 2.4. Ma trận Eisenhower — xếp việc theo ưu tiên ⭐⭐⭐
+  - 2.5. Các biện pháp — dùng cho phần "đề xuất biện pháp" ⭐⭐⭐
+  - Trắc nghiệm cần nhớ (38 câu hệ thống)
 - Bài 3: Kỹ năng đàm phán — ⭐⭐⭐
-  - Tóm tắt
-  - Chuẩn bị ⭐⭐⭐
-  - Tiến hành và chiến thuật ⭐⭐⭐
-  - 9 nguyên tắc
   - 🎯 Đề hỏi gì
+  - 3.1. Đàm phán là gì
+  - 3.2. Chuẩn bị: mục tiêu, phạm vi, phương án thay thế ⭐⭐⭐
+  - 3.3. Mở đầu, trao đổi thông tin, đưa đề nghị
+  - 3.4. Vùng chồng lấn — đánh giá tính khả thi ⭐⭐⭐
+  - 3.5. Chiến thuật — phần "3 chiến thuật, cách vận dụng, ví dụ" ⭐⭐⭐
+  - 3.6. 9 nguyên tắc của người đàm phán giỏi
+  - Trắc nghiệm cần nhớ (39 câu hệ thống)
 - Bài 4: Kỹ năng giải quyết vấn đề và ra quyết định — ⭐⭐⭐
-  - Tóm tắt
-  - Phân loại quyết định ⭐⭐⭐
-  - Quy trình 6 bước ⭐⭐⭐
-  - Phương pháp và công cụ ⭐⭐
   - 🎯 Đề hỏi gì
-- Bài 5: Kỹ năng lập kế hoạch kinh doanh — ⭐⭐
-  - Tóm tắt
+  - 4.1. Vấn đề và vì sao phải xác định đúng vấn đề
+  - 4.2. Quyết định và phân loại quyết định ⭐⭐⭐
+  - 4.3. Quy trình 6 bước ra quyết định ⭐⭐⭐
+  - 4.4. Ra quyết định cá nhân và tập thể ⭐⭐⭐
+  - 4.5. Thông tin khi ra quyết định ⚠️
+  - 4.6. Công cụ hỗ trợ ra quyết định ⭐⭐
+  - Trắc nghiệm cần nhớ (30 câu hệ thống)
+- Bài 5: Kỹ năng lập kế hoạch kinh doanh — ⭐
   - 🎯 Đề hỏi gì
-- Bài 6: Kỹ năng thiết kế các yếu tố thương hiệu — ⭐⭐
-  - Tóm tắt
-  - Quy trình xây dựng thương hiệu, 4 bước ⭐⭐⭐
+  - Nội dung cần đọc
+- Bài 6: Kỹ năng thiết kế các yếu tố thương hiệu — ⭐
   - 🎯 Đề hỏi gì
+  - Nội dung cần đọc
 - Không có bài giảng
 
 ## 6. Mục lục `cach-hoc-thuoc.md` (Cách học thuộc)
