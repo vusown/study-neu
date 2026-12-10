@@ -154,6 +154,14 @@ $$
 \lim_{x \to 1} \frac{3x^3 - 8}{x - 2} = \frac{3 - 8}{1 - 2} = 5
 $$
 
+![Ba hàm cùng có giới hạn bằng 4 khi x → 3: giới hạn không phụ thuộc giá trị f(3)](tai-lieu/hinh/bai1-gioi-han-bang-4.png)
+
+_Ba hàm cùng có giới hạn bằng 4 khi x → 3: giới hạn không phụ thuộc giá trị f(3)_
+
+![Hai trường hợp không tồn tại giới hạn khi x → 2: giới hạn trái khác giới hạn phải, hoặc f(x) tăng vô hạn](tai-lieu/hinh/bai1-gioi-han-khong-ton-tai.png)
+
+_Hai trường hợp không tồn tại giới hạn khi x → 2: giới hạn trái khác giới hạn phải, hoặc f(x) tăng vô hạn_
+
 ### 1.5. Các giới hạn liên quan đến vô hạn ⭐⭐
 - **Giới hạn tại vô hạn:** $f(x)$ tiến gần $L$ khi $x$ tăng không bị chặn: **$\lim\limits_{x \to +\infty} f(x) = L$**; khi $x$ giảm không bị chặn: **$\lim\limits_{x \to -\infty} f(x) = M$**.
 - **Chú ý:** $A$, $k$ hằng số, $k > 0$ $\Rightarrow$ **$\lim\limits_{x \to \pm\infty} \dfrac{A}{x^k} = 0$**.
@@ -1324,6 +1332,16 @@ $$
 S \approx \frac{4}{2}\left[0 + 2(9 + 10 + 8 + 7 + 10 + 12 + 13 + 11) + 0\right] = 320 \text{ feet vuông}
 $$
 
+Bảng số liệu Ví dụ 3 (slide bài 9):
+
+| $x$ (feet) | 0 | 4 | 8 | 12 | 16 | 20 | 24 | 28 | 32 | 36 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $h(x)$ (feet) | 0 | 9 | 10 | 8 | 7 | 10 | 12 | 13 | 11 | 0 |
+
+![Ví dụ 3: độ rộng bể bơi đo cách nhau 4 feet, quy tắc hình thang cho diện tích khoảng 320 feet vuông](tai-lieu/hinh/bai9-vd3-be-boi.png)
+
+_Ví dụ 3: độ rộng bể bơi đo cách nhau 4 feet, quy tắc hình thang cho diện tích khoảng 320 feet vuông_
+
 ### 9.4. Tích phân suy rộng với cận trên vô hạn ⭐⭐⭐
 - Cho $f(x)$ liên tục trên $x \ge a$: $\displaystyle\int_a^{+\infty} f(x)\,dx = \lim_{N \to +\infty} \int_a^N f(x)\,dx$ $(\ast)$.
 - $(\ast)$ hữu hạn → **hội tụ**; $(\ast)$ không tồn tại hoặc bằng vô hạn → **phân kỳ**.
@@ -1464,6 +1482,7 @@ $$
 
 ### 10.1. Khái niệm hàm hai biến ⭐⭐
 - Hàm hai biến: quy tắc $f$ cho mỗi cặp có thứ tự $(x, y)$ thuộc $D$ **một và chỉ một** số thực $z$, ký hiệu $z = f(x, y)$. $D$ là tập xác định.
+- Có thể hình dung hàm hai biến như **cỗ máy có hai đầu vào**: đưa vào cặp số $(x, y)$, máy $f$ cho ra đúng một số $z = f(x, y)$ (hình minh hoạ trong slide bài 10).
 - Không chỉ định cụ thể thì $D$ là tập tất cả $(x, y)$ làm $f(x, y)$ xác định.
 - **Ví dụ 1:** $f(x, y) = \dfrac{3x^2 + 5y}{x - y}$: $D = \lbrace (x, y) \mid x \ne y \rbrace$ (cả mặt phẳng trừ đường thẳng $y = x$); $f(1, 2) = $ **−13**.
 - **Ví dụ 2:** hai loại vợt, giá $x$ và $y$, cầu $D_1 = 300 - 20x + 30y$, $D_2 = 200 + 40x - 10y$ → (đô la)
@@ -1473,6 +1492,7 @@ R(x, y) = -20x^2 - 10y^2 + 70xy + 300x + 200y
 $$
 
 ### 10.2. Đồ thị và đường mức của hàm hai biến ⭐
+- **Điểm trong không gian ba chiều** $(x, y, z)$: từ gốc đi $x$ theo trục $x$, đi $y$ theo trục $y$ (được điểm $(x, y, 0)$ trên mặt phẳng $xy$), rồi đi lên ($z > 0$) hoặc xuống ($z < 0$) một đoạn $\lvert z \rvert$. Ví dụ trong slide: $(1, 2, 4)$ và $(2, -1, -3)$.
 - **Đồ thị** của $f(x, y)$: tập các bộ ba $(x, y, z)$ với $(x, y)$ thuộc miền xác định và $z = f(x, y)$. Cần hệ toạ độ ba chiều.
 - Các mặt minh hoạ: nón $z = \sqrt{x^2 + y^2}$, paraboloid $z = x^2 + y^2$, ellipsoid $z = \sqrt{9 - 3x^2 - 2y^2}$, mặt yên ngựa $z = y^2 - x^2$.
 - **Đường mức** tại mức $C$: tập $(x, y)$ trong mặt phẳng $xy$ thoả $f(x, y) = C$. Là hình chiếu xuống mặt phẳng $xy$ của giao tuyến giữa mặt $z = f(x, y)$ và mặt phẳng $z = C$. Giống **bản đồ địa hình** của một ngọn núi.
@@ -1485,6 +1505,10 @@ _Đồ thị hàm hai biến: nón, paraboloid, nửa ellipsoid, yên ngựa_
 ![Ví dụ 3: đường mức của f(x, y) = x² + y² là các đường tròn đồng tâm](tai-lieu/hinh/bai10-vd3-duong-muc.png)
 
 _Ví dụ 3: đường mức của f(x, y) = x² + y² là các đường tròn đồng tâm_
+
+![Biểu diễn các điểm (1, 2, 4) và (2, −1, −3) trong hệ toạ độ ba chiều](tai-lieu/hinh/bai10-diem-khong-gian.png)
+
+_Biểu diễn các điểm (1, 2, 4) và (2, −1, −3) trong hệ toạ độ ba chiều_
 
 ### 10.3. Hàm sản xuất Cobb-Douglas ⭐⭐
 - Sản lượng $Q$ là hàm của vốn $K$ và lao động $L$: **$Q(K, L) = A K^{\alpha} L^{\beta}$**, $A$, $\alpha$, $\beta$ là hằng số dương, **$\alpha + \beta = 1$**.

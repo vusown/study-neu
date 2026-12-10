@@ -360,4 +360,71 @@ ax.set_xlim(-1, 9.5); ax.set_ylim(-1, 6.5); ax.set_aspect("equal")
 style(ax, xlabel="x (mile)", ylabel="y (mile)", legend=False)
 save(fig, "bai11-vd5-kho-hang")
 
+# 23) Bài 1 — ba hàm cùng có giới hạn bằng 4 khi x → 3 (slide không cho công thức, dùng đường minh hoạ)
+xx = np.linspace(0.5, 5.5, 300)
+f = 4 + 0.15*(xx - 3)**3 + 0.3*(xx - 3)
+fig, axes = plt.subplots(1, 3, figsize=(11, 3.6), sharey=True)
+ttl = ["(a) f(3) = 4", "(b) f(3) ≠ 4", "(c) f(3) không xác định"]
+for k, ax in enumerate(axes):
+    ax.plot(xx, f, color="#1f77b4", linewidth=2)
+    if k == 0:
+        ax.plot(3, 4, "o", color="#1f77b4")
+    else:
+        ax.plot(3, 4, "o", mfc="white", mec="#1f77b4", ms=7, zorder=3)
+    if k == 1:
+        ax.plot(3, 6, "o", color="#1f77b4")
+    ax.plot([3, 3], [0, 4], ":", color="gray"); ax.plot([0, 3], [4, 4], ":", color="gray")
+    ax.set_xticks([3]); ax.set_yticks([4]); ax.set_xlim(0, 6); ax.set_ylim(0, 8)
+    ax.set_title(ttl[k] + "\n" + "lim f(x) = 4 khi x → 3", fontsize=10)
+    style(ax, legend=False)
+save(fig, "bai1-gioi-han-bang-4")
+
+# 24) Bài 1 — hai trường hợp không tồn tại giới hạn khi x → 2
+fig, axes = plt.subplots(1, 2, figsize=(9, 3.8))
+ax = axes[0]
+ax.plot([0, 2], [3, 3], color="#d6336c", linewidth=2); ax.plot([2, 4], [5, 5], color="#d6336c", linewidth=2)
+ax.plot(2, 3, "o", color="#d6336c"); ax.plot(2, 5, "o", mfc="white", mec="#d6336c", ms=7, zorder=3)
+ax.set_xticks([2]); ax.set_yticks([3, 5]); ax.set_xlim(0, 4.2); ax.set_ylim(0, 6.5)
+ax.set_title("(a) Giới hạn trái = 3, giới hạn phải = 5\n⇒ không tồn tại lim f(x) khi x → 2", fontsize=10)
+style(ax, legend=False)
+ax = axes[1]
+for seg in (np.linspace(0, 1.72, 200), np.linspace(2.28, 4, 200)):
+    ax.plot(seg, 1/(seg - 2)**2, color="#d6336c", linewidth=2)
+ax.axvline(2, color="gray", linestyle="--")
+ax.set_xticks([2]); ax.set_yticks([]); ax.set_xlim(0, 4.2); ax.set_ylim(0, 14)
+ax.set_title("(b) f(x) tăng vô hạn từ hai phía của x = 2\n⇒ không tồn tại giới hạn (bằng +∞)", fontsize=10)
+style(ax, legend=False)
+save(fig, "bai1-gioi-han-khong-ton-tai")
+
+# 25) Bài 9, Ví dụ 3 — bể bơi: độ rộng h(x) đo cách nhau 4 feet, quy tắc hình thang T9 = 320
+xs9 = np.arange(0, 37, 4)
+h9 = np.array([0, 9, 10, 8, 7, 10, 12, 13, 11, 0])
+fig, ax = plt.subplots(figsize=(7, 3.6))
+for i in range(9):
+    ax.fill([xs9[i], xs9[i], xs9[i+1], xs9[i+1]], [0, h9[i], h9[i+1], 0], color="#74c0fc", alpha=0.45, edgecolor="#1f77b4")
+ax.plot(xs9, h9, "o-", color="#1f77b4")
+for xv, hv in zip(xs9, h9):
+    ax.annotate(str(hv), (xv, hv), textcoords="offset points", xytext=(0, 6), ha="center", fontsize=9)
+ax.set_xticks(xs9); ax.set_ylim(0, 16)
+ax.set_title("Độ rộng bể bơi h(x) đo cách nhau Δx = 4 feet;\nT₉ = (4/2)[0 + 2·80 + 0] = 320 feet vuông", fontsize=10)
+style(ax, xlabel="x (feet)", ylabel="h(x) (feet)", legend=False)
+save(fig, "bai9-vd3-be-boi")
+
+# 26) Bài 10 — biểu diễn điểm trong không gian ba chiều: (1, 2, 4) và (2, −1, −3)
+fig = plt.figure(figsize=(5.5, 5))
+ax = fig.add_subplot(projection="3d")
+for (a_, b_, c_), col in (((1, 2, 4), "#d6336c"), ((2, -1, -3), "#1f77b4")):
+    ax.plot([0, a_, a_], [b_, b_, 0], [0, 0, 0], ":", color="gray")
+    ax.plot([a_, a_], [b_, b_], [0, c_], "--", color=col)
+    ax.scatter(a_, b_, c_, color=col, s=30); ax.scatter(a_, b_, 0, color=col, s=12, alpha=0.6)
+    ax.text(a_, b_, c_, f"  ({a_}, {b_}, {c_})".replace("-", "−"), color=col)
+    ax.text(a_, b_, 0, f"  ({a_}, {b_}, 0)".replace("-", "−"), fontsize=8, color="gray")
+for v in ((3, 0, 0), (0, 3, 0), (0, 0, 5)):
+    ax.plot([0, v[0]], [0, v[1]], [0, v[2]], color="black", linewidth=1)
+ax.plot([0, 0], [0, 0], [0, -4], color="black", linewidth=1)
+ax.set_xlabel("x"); ax.set_ylabel("y"); ax.set_zlabel("z")
+ax.set_xlim(0, 3); ax.set_ylim(-2, 3); ax.set_zlim(-4, 5)
+ax.set_title("Điểm (x, y, z): đi x theo trục x, y theo trục y, rồi lên/xuống z", fontsize=9)
+save(fig, "bai10-diem-khong-gian")
+
 print("Xong.")
