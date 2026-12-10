@@ -153,7 +153,7 @@ $$
 G = c + (v + m) \qquad k = c + v \qquad G = k + m \ \longrightarrow\ G = k + p, \quad p = G - k
 $$
 
-Ví dụ trong bài giảng: máy móc 500.000 USD dùng 10 năm (khấu hao 50.000 USD/năm), nguyên nhiên vật liệu 400.000 USD/năm, tư bản khả biến 100.000 USD/năm, $m' = 100\%$:
+Ví dụ trong bài giảng: máy móc 500.000 USD dùng 10 năm (khấu hao 50.000 USD/năm), nguyên nhiên vật liệu 400.000 USD/năm, tư bản khả biến 100.000 USD/năm, $m' = 100$%:
 
 $$
 450.000\,c + 100.000\,v + 100.000\,m = 650.000 \ \text{USD}, \qquad k = 650.000 - 100.000 = 550.000 \ \text{USD}
@@ -174,8 +174,8 @@ $$
 ![Ngày lao động chia thành thời gian tất yếu và thặng dư trong các ví dụ GTTD tuyệt đối, tương đối](tai-lieu/hinh/ngay-lao-dong-gttd.png)
 
 $$
-\text{Tuyệt đối: } m' = \frac{6\ \text{giờ}}{4\ \text{giờ}} \times 100\% = 150\% \qquad
-\text{Tương đối: } m' = \frac{6\ \text{giờ}}{2\ \text{giờ}} \times 100\% = 300\%, \quad m' = \frac{5\ \text{giờ}}{1\ \text{giờ}} \times 100\% = 500\%
+\text{Tuyệt đối: } m' = \frac{6\ \text{giờ} }{4\ \text{giờ} } \times 100\% = 150\% \qquad
+\text{Tương đối: } m' = \frac{6\ \text{giờ} }{2\ \text{giờ} } \times 100\% = 300\%, \quad m' = \frac{5\ \text{giờ} }{1\ \text{giờ} } \times 100\% = 500\%
 $$
 
 GTTD **tuyệt đối**: kéo dài ngày lao động, thời gian tất yếu giữ nguyên. GTTD **tương đối**: giữ nguyên (hoặc rút ngắn) ngày lao động, rút ngắn thời gian tất yếu nhờ tăng năng suất lao động làm giảm giá trị sức lao động.
@@ -198,7 +198,7 @@ $$
 
 Bốn nhân tố ảnh hưởng (theo tử số và mẫu số): tỷ suất giá trị thặng dư ($m'$ tăng thì $p'$ tăng); cấu tạo hữu cơ ($c/v$); tốc độ chu chuyển (nhanh thì $p'$ năm tăng); tiết kiệm tư bản bất biến ($c$ giảm thì $p'$ tăng).
 
-**10. Lợi nhuận bình quân và giá cả sản xuất.** Ví dụ ba ngành cùng vốn 100, cùng $m' = 100\%$, cùng tốc độ chu chuyển:
+**10. Lợi nhuận bình quân và giá cả sản xuất.** Ví dụ ba ngành cùng vốn 100, cùng $m' = 100$%, cùng tốc độ chu chuyển:
 
 | Ngành | Chi phí sản xuất | $m'$ | $m$ | $p'$ ngành | $\overline{p'}$ | $\overline{p}$ | GCSX |
 |---|---|---|---|---|---|---|---|
@@ -221,7 +221,7 @@ $K$: tư bản ứng trước. Điều kiện hình thành: tư bản và sức 
 **11. Tỷ suất lợi tức** (tư bản cho vay vận động theo $T - T'$):
 
 $$
-z' = \frac{z}{\text{TBCV}} \times 100\%
+z' = \frac{z}{\text{TBCV} } \times 100\%
 $$
 
 $z$: lợi tức; TBCV: tư bản cho vay. $z'$ phụ thuộc tỷ suất lợi nhuận bình quân và cung cầu tư bản cho vay.
@@ -229,7 +229,7 @@ $z$: lợi tức; TBCV: tư bản cho vay. $z'$ phụ thuộc tỷ suất lợi 
 **12. Giá cả ruộng đất** (địa tô ký hiệu $R$):
 
 $$
-\text{Giá cả đất đai} = \frac{\text{Địa tô}}{\text{Tỷ suất lợi tức nhận gửi của ngân hàng}}
+\text{Giá cả đất đai} = \frac{\text{Địa tô} }{\text{Tỷ suất lợi tức nhận gửi của ngân hàng} }
 $$
 
 **Cần thuộc thêm:** 2 phương pháp sản xuất GTTD (tuyệt đối/tương đối) · GTTD siêu ngạch · 4 nhân tố ảnh hưởng quy mô tích lũy.
