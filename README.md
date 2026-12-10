@@ -6,8 +6,8 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 
 | Môn | Học kỳ | Tín chỉ | Trạng thái | Đề cương | Câu hỏi | Đề thi mẫu | Đề thi thật | Điểm |
 |-----|--------|---------|------------|----------|---------|------------|-------------|------|
-| [Phát triển kỹ năng cá nhân](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/README.md) (TXPSD01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/de-cuong.md) | [❓](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/ngan-hang-theo-chu-de.md) | | | |
-| [Nhập môn Internet và E-learning](mon-hoc/txict01-nhap-mon-internet-va-elearning/README.md) (TXICT01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txict01-nhap-mon-internet-va-elearning/de-cuong.md) | [❓](mon-hoc/txict01-nhap-mon-internet-va-elearning/ngan-hang-theo-chu-de.md) | | | |
+| [Phát triển kỹ năng cá nhân](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/README.md) (TXPSD01) | 05/07 | 3 | 🟢 | [📄](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/de-cuong.md) | [❓](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/ngan-hang-theo-chu-de.md) | | | 7,7 (B) |
+| [Nhập môn Internet và E-learning](mon-hoc/txict01-nhap-mon-internet-va-elearning/README.md) (TXICT01) | 05/07 | 3 | 🟢 | [📄](mon-hoc/txict01-nhap-mon-internet-va-elearning/de-cuong.md) | [❓](mon-hoc/txict01-nhap-mon-internet-va-elearning/ngan-hang-theo-chu-de.md) | | | 9,5 (A+) |
 | [Kỹ năng quản trị](mon-hoc/txqtkd116-ky-nang-quan-tri/README.md) (TXQTKD116) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtkd116-ky-nang-quan-tri/de-cuong.md) | [❓](mon-hoc/txqtkd116-ky-nang-quan-tri/ngan-hang-theo-chu-de.md) | [📝](mon-hoc/txqtkd116-ky-nang-quan-tri/de-thi-mau.md) | | |
 | [Quản trị kinh doanh 1](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/README.md) (TXQTTH01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/de-cuong.md) | [❓](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/ngan-hang-theo-chu-de.md) | | | |
 | [Kinh tế vĩ mô 1](mon-hoc/txkhma01-kinh-te-vi-mo-1/README.md) (TXKHMA01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txkhma01-kinh-te-vi-mo-1/de-cuong.md) | [❓](mon-hoc/txkhma01-kinh-te-vi-mo-1/ngan-hang-theo-chu-de.md) | | | |

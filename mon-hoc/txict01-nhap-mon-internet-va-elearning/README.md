@@ -103,5 +103,5 @@
 - Chuyên cần:
 - Quá trình (KT1 / KT2):
 - Cuối kỳ:
-- Tổng kết:
+- Tổng kết: **9,5 (A+)**, đã qua môn (học kỳ 05/07, kết quả trên cổng đào tạo)
 - Rút kinh nghiệm:

@@ -142,5 +142,5 @@ Môn này dễ nhầm là "học chơi". Nhưng đề trắc nghiệm hỏi rấ
 - Chuyên cần:
 - Quá trình (KT1 / KT2):
 - Cuối kỳ:
-- Tổng kết:
+- Tổng kết: **7,7 (B)**, đã qua môn (học kỳ 05/07, kết quả trên cổng đào tạo)
 - Rút kinh nghiệm:
