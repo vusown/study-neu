@@ -38,6 +38,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-4-canh-tranh-va-doc-quyen.pdf` | Bài 4 — Cạnh tranh và độc quyền trong nền kinh tế thị trường | Tài liệu gốc |
 | `tai-lieu/bai-5-kttt-dinh-huong-xhcn-va-loi-ich-kinh-te.pdf` | Bài 5 — Kinh tế thị trường định hướng XHCN và các quan hệ lợi ích kinh tế ở Việt Nam | Tài liệu gốc |
 | `tai-lieu/bai-6-cong-nghiep-hoa-hien-dai-hoa-hoi-nhap.pdf` | Bài 6 — Công nghiệp hóa, hiện đại hóa và hội nhập kinh tế quốc tế ở Việt Nam | Tài liệu gốc |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
@@ -145,11 +146,11 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
   - 🎯 Đề hỏi gì
 - Bài 2
   - Tóm tắt
-  - Khái niệm / con số cần thuộc
+  - Công thức và sơ đồ trong bài giảng
   - 🎯 Đề hỏi gì
 - Bài 3
   - Tóm tắt
-  - Khái niệm / con số cần thuộc
+  - Công thức và sơ đồ trong bài giảng
   - 🎯 Đề hỏi gì
 - Bài 4
   - Tóm tắt

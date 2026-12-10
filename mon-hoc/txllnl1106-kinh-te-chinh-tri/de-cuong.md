@@ -46,14 +46,58 @@
 ### Tóm tắt
 - **2.1. Sản xuất hàng hóa và hàng hóa:** sản xuất hàng hóa ra đời khi có đủ 2 điều kiện: **phân công lao động xã hội** + **sự tách biệt về mặt kinh tế** giữa các chủ thể sản xuất. Hàng hóa có 2 thuộc tính: **giá trị sử dụng** (công dụng, phạm trù cụ thể, do thuộc tính tự nhiên quyết định) và **giá trị** (lao động xã hội kết tinh, phạm trù trừu tượng, chỉ có khi có sản xuất-trao đổi hàng hóa).
 - Hai thuộc tính này do **tính hai mặt của lao động sản xuất hàng hóa**: **lao động cụ thể** (tạo giá trị sử dụng, phản ánh tính tư nhân, phạm trù vĩnh viễn) và **lao động trừu tượng** (tạo giá trị, phản ánh tính xã hội, phạm trù lịch sử). Mâu thuẫn giữa lao động tư nhân và lao động xã hội là mầm mống mọi mâu thuẫn của sản xuất hàng hóa (nguy cơ khủng hoảng "sản xuất thừa").
-- **Lượng giá trị** đo bằng **thời gian lao động xã hội cần thiết** (không phải thời gian cá biệt). Giá trị hàng hóa = c + (v+m). Ba nhân tố ảnh hưởng lượng giá trị: **năng suất lao động** (tỷ lệ nghịch với giá trị 1 đơn vị sản phẩm, tỷ lệ thuận với số lượng sản phẩm, tổng giá trị không đổi), **cường độ lao động** (tỷ lệ thuận với tổng giá trị, giống kéo dài ngày lao động), **mức độ phức tạp của lao động** (giản đơn/phức tạp — lao động phức tạp = lao động đã qua huấn luyện, đào tạo, tạo nhiều giá trị hơn trong cùng thời gian).
-- Tiền tệ là sản phẩm phát triển các hình thái giá trị: **giản đơn/ngẫu nhiên** → **mở rộng/đầy đủ** (cả hai đều trao đổi trực tiếp H-H) → **chung** (một vật ngang giá cho một vùng, KHÔNG phải "tiền đề ra đời CNTB" — hạn chế là mỗi vùng một vật ngang giá riêng) → **tiền tệ** (cố định ở vàng). Tiền là hàng hóa đặc biệt làm vật ngang giá chung, có 5 chức năng: **thước đo giá trị** (đo giá trị hàng hóa → giá cả), **phương tiện lưu thông** (H-T-H), **phương tiện cất trữ**, **phương tiện thanh toán** (trả nợ, nộp thuế — gắn tín dụng), **tiền tệ thế giới**.
+- **Lượng giá trị** đo bằng **thời gian lao động xã hội cần thiết** (không phải thời gian cá biệt). Giá trị hàng hóa $G = c + (v + m)$. Ba nhân tố ảnh hưởng lượng giá trị: **năng suất lao động** (tỷ lệ nghịch với giá trị 1 đơn vị sản phẩm, tỷ lệ thuận với số lượng sản phẩm, tổng giá trị không đổi), **cường độ lao động** (tỷ lệ thuận với tổng giá trị, giống kéo dài ngày lao động), **mức độ phức tạp của lao động** (giản đơn/phức tạp — lao động phức tạp = lao động đã qua huấn luyện, đào tạo, tạo nhiều giá trị hơn trong cùng thời gian).
+- Tiền tệ là sản phẩm phát triển các hình thái giá trị: **giản đơn/ngẫu nhiên** → **mở rộng/đầy đủ** (cả hai đều trao đổi trực tiếp $H - H$) → **chung** (một vật ngang giá cho một vùng, KHÔNG phải "tiền đề ra đời CNTB" — hạn chế là mỗi vùng một vật ngang giá riêng) → **tiền tệ** (cố định ở vàng). Tiền là hàng hóa đặc biệt làm vật ngang giá chung, có 5 chức năng: **thước đo giá trị** (đo giá trị hàng hóa → giá cả), **phương tiện lưu thông** ($H - T - H$), **phương tiện cất trữ**, **phương tiện thanh toán** (trả nợ, nộp thuế — gắn tín dụng), **tiền tệ thế giới**.
 - **2.1.4:** dịch vụ là hàng hóa đặc biệt (vô hình, không tách rời người cung cấp, không tích lũy được, không chuyển sở hữu). Đất đai không có giá trị (không do lao động tạo ra) nhưng có giá cả vì đem lại thu nhập. Cổ phiếu/trái phiếu là **tư bản giả** (giao dịch tách biệt khỏi sản xuất thực).
-- **2.2. Thị trường và quy luật:** **quy luật giá trị** (cơ bản nhất, chi phối các quy luật khác) — nội dung: sản xuất/trao đổi trên cơ sở hao phí lao động xã hội cần thiết; tác động: điều tiết sản xuất-lưu thông, kích thích cải tiến kỹ thuật, thực hiện bình tuyển tự nhiên và phân hóa người sản xuất (cả 3). **Quy luật cung-cầu**, **quy luật lưu thông tiền tệ** (M = PQ/V, tỷ lệ thuận giá cả×lượng hàng, tỷ lệ nghịch tốc độ lưu thông tiền), **quy luật cạnh tranh**.
-- **2.2.2. Chủ thể thị trường:** người sản xuất, người tiêu dùng, thương nhân/trung gian (công thức T-H-T), nhà nước (chức năng hiệu quả, công bằng, ổn định, định hướng).
+- **2.2. Thị trường và quy luật:** **quy luật giá trị** (cơ bản nhất, chi phối các quy luật khác) — nội dung: sản xuất/trao đổi trên cơ sở hao phí lao động xã hội cần thiết; tác động: điều tiết sản xuất-lưu thông, kích thích cải tiến kỹ thuật, thực hiện bình tuyển tự nhiên và phân hóa người sản xuất (cả 3). **Quy luật cung-cầu**, **quy luật lưu thông tiền tệ** ($M = \dfrac{P \cdot Q}{V}$: tỷ lệ thuận với tổng giá cả hàng hóa, tỷ lệ nghịch với tốc độ lưu thông của tiền), **quy luật cạnh tranh**.
+- **2.2.2. Chủ thể thị trường:** người sản xuất, người tiêu dùng, thương nhân/trung gian (công thức $T - H - T$), nhà nước (chức năng hiệu quả, công bằng, ổn định, định hướng).
 
-### Khái niệm / con số cần thuộc
-- 2 điều kiện sản xuất hàng hóa · 2 thuộc tính hàng hóa · 2 mặt lao động · G=c+(v+m) · 3 nhân tố ảnh hưởng lượng giá trị · 4 hình thái giá trị · 5 chức năng của tiền · công thức M=PQ/V.
+### Công thức và sơ đồ trong bài giảng
+
+**Giá trị trao đổi** là tỷ lệ trao đổi giữa hai giá trị sử dụng khác nhau, ví dụ $1\ \text{m vải} = 20\ \text{kg thóc}$: hao phí lao động làm ra 1 m vải bằng hao phí lao động làm ra 20 kg thóc.
+
+**Bốn hình thái giá trị** (ví dụ trong bài giảng):
+
+$$
+\begin{aligned}
+&\text{1. Giản đơn, ngẫu nhiên:} && 1\ \text{m vải} = 10\ \text{kg thóc} \\
+&\text{2. Đầy đủ, mở rộng:} && 1\ \text{m vải} = 10\ \text{kg thóc} = 2\ \text{con gà} = 1\ \text{cái rìu} = 0{,}2\ \text{gam vàng} \\
+&\text{3. Chung:} && 1\ \text{cái áo} = 10\ \text{đấu chè} = 40\ \text{đấu cà phê} = 0{,}2\ \text{gam vàng} = 20\ \text{vuông vải} \\
+&\text{4. Tiền:} && 1\ \text{cái áo} = 10\ \text{đấu chè} = 40\ \text{đấu cà phê} = 20\ \text{vuông vải} = 0{,}2\ \text{gam vàng}
+\end{aligned}
+$$
+
+Ở hình thái 1 và 2 hàng đổi trực tiếp lấy hàng. Ở hình thái 3 mọi hàng hóa đổi ra **một** vật ngang giá chung (20 vuông vải), nhưng mỗi vùng một vật khác nhau. Ở hình thái 4 vật ngang giá chung cố định ở **vàng**, thành tiền.
+
+**Cơ cấu giá trị hàng hóa:**
+
+$$
+G = c + (v + m)
+$$
+
+trong đó $c$ là giá trị tư liệu sản xuất đã tiêu dùng (lao động quá khứ, chuyển vào sản phẩm), $v + m$ là **giá trị mới** do lao động sống tạo ra.
+
+**Quy luật lưu thông tiền tệ.** Khi tiền chỉ làm chức năng phương tiện lưu thông:
+
+$$
+M = \frac{P \cdot Q}{V}
+$$
+
+- $M$: số lượng tiền cần thiết cho lưu thông trong một thời kỳ.
+- $P$: mức giá cả; $Q$: khối lượng hàng hóa, dịch vụ đưa ra lưu thông; $P \cdot Q$: tổng giá cả hàng hóa.
+- $V$: số vòng lưu thông của đồng tiền.
+
+Khi có mua chịu, thanh toán không dùng tiền mặt:
+
+$$
+M = \frac{P \cdot Q - (G_1 + G_2) + G_3}{V}
+$$
+
+- $G_1$: tổng giá cả hàng hóa **bán chịu**.
+- $G_2$: tổng giá cả hàng hóa **khấu trừ cho nhau**.
+- $G_3$: tổng giá cả hàng hóa **đến kỳ thanh toán**.
+
+**Cần thuộc:** 2 điều kiện sản xuất hàng hóa · 2 thuộc tính hàng hóa · 2 mặt của lao động · 3 nhân tố ảnh hưởng lượng giá trị · 4 hình thái giá trị · 5 chức năng của tiền.
 
 ### 🎯 Đề hỏi gì
 - **Câu ôn tập:** hai thuộc tính hàng hóa và quan hệ giữa chúng; tính hai mặt lao động; lượng giá trị hàng hóa và nhân tố ảnh hưởng; bản chất, chức năng tiền và quy luật lưu thông tiền tệ; yêu cầu/nội dung/tác dụng quy luật giá trị; vai trò thị trường; vai trò người sản xuất-tiêu dùng.
@@ -66,16 +110,129 @@
 **Mức độ ra thi: ⭐⭐⭐**
 
 ### Tóm tắt
-- **3.1.1. Nguồn gốc GTTD:** công thức chung của tư bản **T-H-T'** (T'=T+t, t>0 là GTTD), khác lưu thông hàng hóa giản đơn **H-T-H** (mục đích là giá trị sử dụng, còn mục đích lưu thông tư bản là giá trị tăng thêm). Nguồn gốc GTTD là **hàng hóa sức lao động** — điều kiện để SLĐ thành hàng hóa: (1) người lao động tự do về thân thể, (2) không có đủ tư liệu sản xuất. Giá trị hàng hóa SLĐ = giá trị tư liệu sinh hoạt cần thiết tái sản xuất SLĐ + phí tổn đào tạo + tư liệu sinh hoạt nuôi con (đo bằng thời gian lao động xã hội cần thiết, gián tiếp qua tư liệu sinh hoạt).
+- **3.1.1. Nguồn gốc GTTD:** công thức chung của tư bản **$T - H - T'$** ($T' = T + t$, $t > 0$ là GTTD), khác lưu thông hàng hóa giản đơn **$H - T - H$** (mục đích là giá trị sử dụng, còn mục đích lưu thông tư bản là giá trị tăng thêm). Nguồn gốc GTTD là **hàng hóa sức lao động** — điều kiện để SLĐ thành hàng hóa: (1) người lao động tự do về thân thể, (2) không có đủ tư liệu sản xuất. Giá trị hàng hóa SLĐ = giá trị tư liệu sinh hoạt cần thiết tái sản xuất SLĐ + phí tổn đào tạo + tư liệu sinh hoạt nuôi con (đo bằng thời gian lao động xã hội cần thiết, gián tiếp qua tư liệu sinh hoạt).
 - **Sự sản xuất GTTD:** thời gian lao động = thời gian tất yếu (bù giá trị SLĐ) + thời gian thặng dư (tạo GTTD, lao động không công). **Tư bản bất biến (c)**: TLSX, giá trị chuyển nguyên vẹn, KHÔNG tạo GTTD nhưng là điều kiện cần (ví dụ: "bình cổ cong trong thí nghiệm hóa học"). **Tư bản khả biến (v)**: SLĐ, giá trị biến đổi (tăng lên) — **là nguồn gốc của GTTD**. **Tiền công** là giá cả hàng hóa SLĐ, thực chất do chính NLĐ tự trả cho mình (không phải nhà tư bản "ban cho"); tiền công theo giờ phản ánh chính xác nhất mức cao/thấp.
-- **Tuần hoàn tư bản**: 3 giai đoạn T-H...SX...H'-T' — **giai đoạn 1&3 ở lưu thông** (mua TLSX+SLĐ; bán hàng), **giai đoạn 2 ở sản xuất**. **Chu chuyển tư bản**: tốc độ n=CH/ch; **tư bản cố định** (TLLĐ, chuyển giá trị dần theo hao mòn) vs **tư bản lưu động** (SLĐ+nguyên vật liệu, chuyển hết 1 lần).
-- **3.1.2. Bản chất GTTD:** quan hệ giai cấp (tư sản bóc lột công nhân) dù không vi phạm trao đổi ngang giá. **Tỷ suất GTTD** m'=(m/v)×100%=(t'/t)×100% — phản ánh **trình độ bóc lột**. **Khối lượng GTTD** M=m'×V — phản ánh quy mô.
+- **Tuần hoàn tư bản**: 3 giai đoạn $T - H \ldots \text{SX} \ldots H' - T'$ — **giai đoạn 1&3 ở lưu thông** (mua TLSX+SLĐ; bán hàng), **giai đoạn 2 ở sản xuất**. **Chu chuyển tư bản**: tốc độ $n = \dfrac{CH}{ch}$; **tư bản cố định** (TLLĐ, chuyển giá trị dần theo hao mòn) vs **tư bản lưu động** (SLĐ+nguyên vật liệu, chuyển hết 1 lần).
+- **3.1.2. Bản chất GTTD:** quan hệ giai cấp (tư sản bóc lột công nhân) dù không vi phạm trao đổi ngang giá. **Tỷ suất GTTD** $m' = \dfrac{m}{v}$ × 100% $= \dfrac{t'}{t}$ × 100%, phản ánh **trình độ bóc lột**. **Khối lượng GTTD** $M = m' \cdot V$, phản ánh quy mô.
 - **3.1.3. Hai phương pháp sản xuất GTTD:** **tuyệt đối** (kéo dài ngày lao động, NSLĐ/giá trị SLĐ/thời gian tất yếu KHÔNG đổi) và **tương đối** (rút ngắn thời gian tất yếu nhờ tăng NSLĐ, ngày lao động không đổi/rút ngắn). **GTTD siêu ngạch** = phần trội hơn do hạ giá trị cá biệt thấp hơn giá trị xã hội — là **hình thái biến tướng của GTTD tương đối**, là động lực trực tiếp của từng nhà tư bản (khác GTTD tương đối là động lực chung của cả giai cấp).
-- **3.2. Tích lũy tư bản** = chuyển hóa một phần GTTD thành tư bản phụ thêm để tái sản xuất mở rộng (phân biệt tái sản xuất giản đơn). 4 nhân tố ảnh hưởng quy mô tích lũy: **trình độ khai thác SLĐ, năng suất lao động xã hội, sử dụng hiệu quả máy móc** (chênh lệch tư bản sử dụng/tư bản tiêu dùng), **đại lượng tư bản ứng trước**. Hệ quả: tăng **cấu tạo hữu cơ** (c/v), tăng **tích tụ** (TB hóa GTTD, tăng cả TB cá biệt lẫn TB xã hội) và **tập trung tư bản** (hợp nhất TB có sẵn, chỉ tăng TB cá biệt — khác tích tụ), bần cùng hóa tương đối/tuyệt đối giai cấp công nhân.
-- **3.3. Các hình thức biểu hiện GTTD:** **Chi phí sản xuất** k=c+v (G=k+m). **Lợi nhuận (p)** = GTTD biểu hiện trên bề mặt (G=k+p). **Tỷ suất lợi nhuận** p'=(p/(c+v))×100%, chịu ảnh hưởng: tỷ suất GTTD, cấu tạo hữu cơ, tốc độ chu chuyển, tiết kiệm tư bản bất biến. **Lợi nhuận bình quân**: cạnh tranh giữa các ngành + tự do di chuyển tư bản → tỷ suất lợi nhuận bình quân p', giá trị hàng hóa chuyển hóa thành **giá cả sản xuất** (GCSX=k+p) — biểu hiện của **quy luật giá trị**. **Lợi nhuận thương nghiệp** = một phần GTTD nhà sản xuất chia cho nhà thương nghiệp (mua thấp hơn giá trị, bán đúng giá trị). **Lợi tức** = một phần lợi nhuận bình quân người vay trả người cho vay. **Địa tô** = GTTD còn lại sau khi trừ lợi nhuận bình quân mà nhà tư bản nông nghiệp phải trả địa chủ (địa tô chênh lệch I/II, địa tô tuyệt đối); giá cả ruộng đất = địa tô/tỷ suất lợi tức ngân hàng.
+- **3.2. Tích lũy tư bản** = chuyển hóa một phần GTTD thành tư bản phụ thêm để tái sản xuất mở rộng (phân biệt tái sản xuất giản đơn). 4 nhân tố ảnh hưởng quy mô tích lũy: **trình độ khai thác SLĐ, năng suất lao động xã hội, sử dụng hiệu quả máy móc** (chênh lệch tư bản sử dụng/tư bản tiêu dùng), **đại lượng tư bản ứng trước**. Hệ quả: tăng **cấu tạo hữu cơ** ($c/v$), tăng **tích tụ** (TB hóa GTTD, tăng cả TB cá biệt lẫn TB xã hội) và **tập trung tư bản** (hợp nhất TB có sẵn, chỉ tăng TB cá biệt — khác tích tụ), bần cùng hóa tương đối/tuyệt đối giai cấp công nhân.
+- **3.3. Các hình thức biểu hiện GTTD:** **Chi phí sản xuất** $k = c + v$ ($G = k + m$). **Lợi nhuận** ($p$) là GTTD biểu hiện trên bề mặt ($G = k + p$). **Tỷ suất lợi nhuận** $p' = \dfrac{p}{c + v}$ × 100%, chịu ảnh hưởng: tỷ suất GTTD, cấu tạo hữu cơ, tốc độ chu chuyển, tiết kiệm tư bản bất biến. **Lợi nhuận bình quân**: cạnh tranh giữa các ngành + tự do di chuyển tư bản → tỷ suất lợi nhuận bình quân $\overline{p'}$, giá trị hàng hóa chuyển hóa thành **giá cả sản xuất** ($\text{GCSX} = k + \overline{p}$) — biểu hiện của **quy luật giá trị**. **Lợi nhuận thương nghiệp** = một phần GTTD nhà sản xuất chia cho nhà thương nghiệp (mua thấp hơn giá trị, bán đúng giá trị). **Lợi tức** = một phần lợi nhuận bình quân người vay trả người cho vay. **Địa tô** = GTTD còn lại sau khi trừ lợi nhuận bình quân mà nhà tư bản nông nghiệp phải trả địa chủ (địa tô chênh lệch I/II, địa tô tuyệt đối); giá cả ruộng đất = địa tô / tỷ suất lợi tức ngân hàng (công thức bên dưới).
 
-### Khái niệm / con số cần thuộc
-- T-H-T' vs H-T-H · c (bất biến) / v (khả biến) · m' = m/v = t'/t · M = m'V · k=c+v · p=G-k · p'=p/(c+v) · GCSX=k+P · 2 phương pháp SX GTTD (tuyệt đối/tương đối) · GTTD siêu ngạch · 4 nhân tố ảnh hưởng tích lũy.
+### Công thức và sơ đồ trong bài giảng
+
+**1. Công thức chung của tư bản** (khác công thức lưu thông hàng hóa giản đơn):
+
+$$
+H - T - H \qquad\qquad T - H - T', \quad T' = T + t \ (t > 0)
+$$
+
+$H - T - H$: bán để mua, mục đích là giá trị sử dụng. $T - H - T'$: mua để bán, mục đích là giá trị tăng thêm $t$, tức giá trị thặng dư.
+
+**2. Tuần hoàn tư bản** (3 giai đoạn, 3 hình thái):
+
+$$
+T - H \left\langle \begin{matrix} \text{TLSX} \\ \text{SLĐ} \end{matrix} \right. \ldots \ \text{SX} \ \ldots H' - T'
+$$
+
+Giai đoạn 1 ($T - H$, mua tư liệu sản xuất và sức lao động) và giai đoạn 3 ($H' - T'$, bán hàng) diễn ra trong **lưu thông**; giai đoạn 2 (sản xuất, tạo ra $H'$ chứa giá trị thặng dư) diễn ra trong **sản xuất**.
+
+**3. Ví dụ kéo sợi** (bài giảng mục 3.1.1.4). Nhà tư bản mua sức lao động 8 giờ với giá 15 USD. Mỗi 4 giờ công nhân biến 50 kg bông thành sợi:
+
+| | 4 giờ đầu | 4 giờ sau |
+|---|---|---|
+| Giá trị bông chuyển vào | 50 USD | 50 USD |
+| Hao mòn máy móc | 3 USD | 3 USD |
+| Giá trị mới do lao động tạo ra | 15 USD | 15 USD |
+| **Giá trị sợi** | **68 USD** | **68 USD** |
+
+Nhà tư bản ứng ra $100 + 6 + 15 = 121$ USD, bán sợi được $68 + 68 = 136$ USD, thu giá trị thặng dư $m = 136 - 121 = 15$ USD. Bốn giờ đầu công nhân tạo ra đúng giá trị sức lao động (thời gian lao động tất yếu); bốn giờ sau là lao động không công (thời gian lao động thặng dư).
+
+**4. Giá trị hàng hóa, chi phí sản xuất, lợi nhuận:**
+
+$$
+G = c + (v + m) \qquad k = c + v \qquad G = k + m \ \longrightarrow\ G = k + p, \quad p = G - k
+$$
+
+Ví dụ trong bài giảng: máy móc 500.000 USD dùng 10 năm (khấu hao 50.000 USD/năm), nguyên nhiên vật liệu 400.000 USD/năm, tư bản khả biến 100.000 USD/năm, $m' = 100\%$:
+
+$$
+450.000\,c + 100.000\,v + 100.000\,m = 650.000 \ \text{USD}, \qquad k = 650.000 - 100.000 = 550.000 \ \text{USD}
+$$
+
+**5. Tỷ suất và khối lượng giá trị thặng dư:**
+
+$$
+m' = \frac{m}{v} \times 100\% \qquad\qquad m' = \frac{t'}{t} \times 100\% \qquad\qquad M = m' \cdot V
+$$
+
+- $m$: giá trị thặng dư; $v$: tư bản khả biến; $t$: thời gian lao động tất yếu; $t'$: thời gian lao động thặng dư.
+- $M$: khối lượng giá trị thặng dư; $V$: tổng tư bản khả biến.
+- $m'$ phản ánh **trình độ khai thác** (bóc lột) sức lao động; $M$ phản ánh **quy mô** giá trị thặng dư.
+
+**6. Hai phương pháp sản xuất giá trị thặng dư** (số liệu ví dụ trong bài giảng):
+
+![Ngày lao động chia thành thời gian tất yếu và thặng dư trong các ví dụ GTTD tuyệt đối, tương đối](tai-lieu/hinh/ngay-lao-dong-gttd.png)
+
+$$
+\text{Tuyệt đối: } m' = \frac{6\ \text{giờ}}{4\ \text{giờ}} \times 100\% = 150\% \qquad
+\text{Tương đối: } m' = \frac{6\ \text{giờ}}{2\ \text{giờ}} \times 100\% = 300\%, \quad m' = \frac{5\ \text{giờ}}{1\ \text{giờ}} \times 100\% = 500\%
+$$
+
+GTTD **tuyệt đối**: kéo dài ngày lao động, thời gian tất yếu giữ nguyên. GTTD **tương đối**: giữ nguyên (hoặc rút ngắn) ngày lao động, rút ngắn thời gian tất yếu nhờ tăng năng suất lao động làm giảm giá trị sức lao động.
+
+**7. Tốc độ chu chuyển tư bản:**
+
+$$
+n = \frac{CH}{ch}
+$$
+
+$n$: số vòng chu chuyển trong năm; $CH$: thời gian một năm; $ch$: thời gian một vòng chu chuyển.
+
+**8. Cấu tạo hữu cơ của tư bản:** tỷ lệ $\dfrac{c}{v}$, cấu tạo giá trị do cấu tạo kỹ thuật quyết định và phản ánh cấu tạo kỹ thuật.
+
+**9. Tỷ suất lợi nhuận:**
+
+$$
+p' = \frac{p}{c + v} \times 100\%
+$$
+
+Bốn nhân tố ảnh hưởng (theo tử số và mẫu số): tỷ suất giá trị thặng dư ($m'$ tăng thì $p'$ tăng); cấu tạo hữu cơ ($c/v$); tốc độ chu chuyển (nhanh thì $p'$ năm tăng); tiết kiệm tư bản bất biến ($c$ giảm thì $p'$ tăng).
+
+**10. Lợi nhuận bình quân và giá cả sản xuất.** Ví dụ ba ngành cùng vốn 100, cùng $m' = 100\%$, cùng tốc độ chu chuyển:
+
+| Ngành | Chi phí sản xuất | $m'$ | $m$ | $p'$ ngành | $\overline{p'}$ | $\overline{p}$ | GCSX |
+|---|---|---|---|---|---|---|---|
+| Cơ khí | 80c + 20v | 100% | 20 | 20% | 30% | 30 | 130 |
+| Dệt | 70c + 30v | 100% | 30 | 30% | 30% | 30 | 130 |
+| Da | 60c + 40v | 100% | 40 | 40% | 30% | 30 | 130 |
+
+Vốn chạy từ ngành cơ khí sang ngành da (tỷ suất lợi nhuận cao hơn), cung và giá các ngành thay đổi cho tới khi tỷ suất lợi nhuận các ngành xấp xỉ nhau:
+
+$$
+\overline{p'} = \frac{\sum p}{\sum (c + v)} \times 100\% = \frac{20 + 30 + 40}{100 + 100 + 100} \times 100\% = 30\%
+$$
+
+$$
+\overline{p} = \overline{p'} \times K \qquad\qquad \text{GCSX} = k + \overline{p}
+$$
+
+$K$: tư bản ứng trước. Điều kiện hình thành: tư bản và sức lao động **tự do di chuyển**.
+
+**11. Tỷ suất lợi tức** (tư bản cho vay vận động theo $T - T'$):
+
+$$
+z' = \frac{z}{\text{TBCV}} \times 100\%
+$$
+
+$z$: lợi tức; TBCV: tư bản cho vay. $z'$ phụ thuộc tỷ suất lợi nhuận bình quân và cung cầu tư bản cho vay.
+
+**12. Giá cả ruộng đất** (địa tô ký hiệu $R$):
+
+$$
+\text{Giá cả đất đai} = \frac{\text{Địa tô}}{\text{Tỷ suất lợi tức nhận gửi của ngân hàng}}
+$$
+
+**Cần thuộc thêm:** 2 phương pháp sản xuất GTTD (tuyệt đối/tương đối) · GTTD siêu ngạch · 4 nhân tố ảnh hưởng quy mô tích lũy.
 
 ### 🎯 Đề hỏi gì
 - **Câu ôn tập:** nguồn gốc, bản chất GTTD; tư bản bất biến/khả biến; hai phương pháp sản xuất GTTD; bản chất tích lũy tư bản và nhân tố ảnh hưởng; các hình thức biểu hiện GTTD (lợi nhuận, lợi tức, địa tô).
