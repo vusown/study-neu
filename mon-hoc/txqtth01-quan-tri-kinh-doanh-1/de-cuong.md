@@ -116,8 +116,8 @@
 > Bài giảng đánh số mục **7.x** (theo giáo trình). **Phần 3 của đề thi (3 điểm) là bài tập tính chỉ tiêu ở bài này.**
 
 ### Bản chất ⭐⭐⭐
-- **Hiệu quả**: phạm trù phản ánh **trình độ lợi dụng các nguồn lực** để đạt mục tiêu xác định. Công thức chung **H = K / C** (kết quả / hao phí nguồn lực). Góc độ vĩ mô: hiệu quả là **không lãng phí**.
-- **Kết quả** là tất cả những gì DN đạt được (số **tuyệt đối**). → **Hiệu quả và kết quả là hai phạm trù khác nhau.** Tránh nhầm hiệu quả với **chênh lệch** kết quả − hao phí (lợi nhuận).
+- **Hiệu quả**: phạm trù phản ánh **trình độ lợi dụng các nguồn lực** để đạt mục tiêu xác định. Công thức chung **$H = \dfrac{K}{C}$** ($K$ là kết quả đạt được, $C$ là hao phí nguồn lực gắn với kết quả đó). Góc độ vĩ mô: hiệu quả là **không lãng phí**.
+- **Kết quả** là tất cả những gì DN đạt được (số **tuyệt đối**). → **Hiệu quả và kết quả là hai phạm trù khác nhau.** Tránh nhầm hiệu quả với **chênh lệch** kết quả − hao phí, tức lợi nhuận $\Pi = TR - TC$.
 - **Bản chất**: phản ánh **mặt chất lượng** hoạt động kinh doanh; **phức tạp, khó đánh giá** vì kết quả và hao phí đều khó đo chính xác.
 - Lợi nhuận kế toán khác **lợi nhuận kinh tế** (trừ cả chi phí cơ hội). Tình huống Café Bình: lợi nhuận thực **ít hơn 7 triệu**.
 - **Phải nâng cao hiệu quả** vì **quy luật khan hiếm** và **quy luật cạnh tranh**.
@@ -130,21 +130,88 @@
 
 ### Chỉ tiêu tổng hợp ⭐⭐⭐
 
-| Chỉ tiêu | Công thức | So sánh |
-|---|---|---|
-| Doanh lợi toàn bộ vốn kinh doanh | **D^VKD = (Π_R + TL_v) × 100 / V^KD** (⚡ **cộng lãi vay**) | Khác ngành; **chính xác nhất** |
-| Doanh lợi vốn tự có | D^VTC = Π_R × 100 / V^TC | Khác ngành; phạm vi hẹp hơn |
-| Doanh lợi doanh thu bán hàng | **D^TR = Π_R × 100 / TR** | **Chỉ cùng ngành** |
-| Hiệu quả kinh doanh tiềm năng | **H^TN = CP^KD_Tt × 100 / CP^KD_KH** | Mọi ngành; ⚡ **càng gần 100% càng tốt** |
-| Sức sản xuất 1 đồng vốn kinh doanh | S^SX_VKD = TR / V^KD | Cùng ngành; không trực tiếp đánh giá hiệu quả |
+Ký hiệu chung: $\Pi_{R}$ là lãi ròng của kỳ, $TL_{v}$ là tiền trả lãi vốn vay, $V_{KD}$ là vốn kinh doanh bình quân, $V_{TC}$ là vốn tự có bình quân, $TR$ là doanh thu bán hàng.
 
-- Đề không cho chi phí thực tế thì **CP^KD_Tt = TR − Π_R**. Lãi vay = **vốn vay × lãi suất** (hoặc đề cho sẵn "tiền trả lãi vốn vay").
+**1. Doanh lợi toàn bộ vốn kinh doanh** (⚡ **cộng lãi vay** vào tử số): đánh giá **chính xác nhất**, so sánh được **khác ngành**, càng cao càng tốt.
+
+$$
+D_{VKD}\,(\%) = \frac{(\Pi_{R} + TL_{v}) \times 100}{V_{KD} }
+$$
+
+**2. Doanh lợi vốn tự có**: phạm vi hẹp hơn chỉ tiêu 1, vẫn so sánh được khác ngành, càng cao càng tốt.
+
+$$
+D_{VTC}\,(\%) = \frac{\Pi_{R} \times 100}{V_{TC} }
+$$
+
+**3. Doanh lợi doanh thu bán hàng**: **chỉ so sánh cùng ngành**, càng cao càng tốt.
+
+$$
+D_{TR}\,(\%) = \frac{\Pi_{R} \times 100}{TR}
+$$
+
+**4. Hiệu quả kinh doanh tiềm năng** ($CP^{KD}_{Tt}$ là chi phí kinh doanh thực tế, $CP^{KD}_{KH}$ là chi phí kinh doanh kế hoạch): so sánh được **mọi ngành**, ⚡ **càng gần 100% càng tốt**.
+
+$$
+H_{TN}\,(\%) = \frac{CP^{KD}_{Tt} \times 100}{CP^{KD}_{KH} }
+$$
+
+**5. Sức sản xuất của một đồng vốn kinh doanh**: **không trực tiếp** đánh giá hiệu quả, chỉ so sánh trong ngành, càng cao càng tốt.
+
+$$
+S^{SX}_{VKD} = \frac{TR}{V_{KD} }
+$$
+
+| Chỉ tiêu | So sánh được | Ghi nhớ |
+|---|---|---|
+| $D_{VKD}$ | Khác ngành | **Chính xác nhất**, có cộng lãi vay |
+| $D_{VTC}$ | Khác ngành | Phạm vi hẹp hơn $D_{VKD}$ |
+| $D_{TR}$ | **Chỉ cùng ngành** | |
+| $H_{TN}$ | Mọi ngành | Càng gần 100% càng tốt |
+| $S^{SX}_{VKD}$ | Cùng ngành | Không trực tiếp đánh giá hiệu quả |
+
+- Đề không cho chi phí thực tế thì lấy chi phí bằng doanh thu trừ lãi ròng: $CP^{KD}_{Tt} = TR - \Pi_{R}$. Lãi vay = **vốn vay × lãi suất** (hoặc đề cho sẵn "tiền trả lãi vốn vay").
 - ⚡ Đáp án đề **cắt bỏ** chữ số thứ 3, không làm tròn.
-- **Chỉ tiêu từng lĩnh vực:** lao động (Π_R / L^BQ; năng suất K / L^BQ; ΣΠ_R / ΣTL); vốn cố định (Π_R / V^CĐ; TR / V^CĐ); vốn lưu động (Π_R / V^LĐ; số vòng TR / V^LĐ; số ngày 365 / SV); nguyên vật liệu; doanh lợi vốn cổ phần.
+
+### Chỉ tiêu từng lĩnh vực ⭐⭐
+
+**Sử dụng lao động** ($L_{BQ}$ là số lao động bình quân, $K$ là kết quả tính bằng hiện vật hoặc giá trị, $\sum TL$ là tổng quỹ lương và tiền thưởng có tính chất lương):
+
+$$
+\Pi_{BQLĐ} = \frac{\Pi_{R} }{L_{BQ} } \qquad NS_{BQLĐ} = \frac{K}{L_{BQ} } \qquad S^{SX}_{TL} = \frac{\sum \Pi_{R} }{\sum TL}
+$$
+
+- Sức sinh lời bình quân một lao động, năng suất lao động bình quân, hiệu suất tiền lương: đều so sánh **cùng ngành**, càng cao càng tốt.
+
+**Vốn cố định** ($V_{CĐ}$ là vốn cố định bình quân):
+
+$$
+\Pi_{BQVCĐ} = \frac{\Pi_{R} }{V_{CĐ} } \qquad S^{SX}_{VCĐ} = \frac{TR}{V_{CĐ} }
+$$
+
+- Sức sinh lời một đồng vốn cố định so sánh được **mọi ngành**; sức sản xuất một đồng vốn cố định chỉ so sánh **cùng ngành**.
+
+**Vốn lưu động** ($V_{LĐ}$ là vốn lưu động bình quân; $SN_{LC}$ là số ngày của một vòng luân chuyển, nghịch đảo của số vòng):
+
+$$
+\Pi_{BQVLĐ} = \frac{\Pi_{R} }{V_{LĐ} } \qquad SV_{VLĐ} = \frac{TR}{V_{LĐ} } \qquad SN_{LC} = \frac{365}{SV_{VLĐ} }
+$$
+
+**Nguyên vật liệu** ($CP^{KD}_{NVL}$ là chi phí kinh doanh sử dụng nguyên vật liệu, $NVL_{DT}$ là giá trị nguyên vật liệu dự trữ, $Z_{HHCB}$ là tổng giá thành hàng hoá đã chế biến):
+
+$$
+SV_{NVL} = \frac{CP^{KD}_{NVL} }{NVL_{DT} } \qquad SV_{NVLSPDD} = \frac{Z_{HHCB} }{NVL_{DT} }
+$$
+
+**Hiệu quả góp vốn — doanh lợi vốn cổ phần** ($\Pi^{CP}_{R}$ là lợi nhuận ròng từ đầu tư cổ phiếu; $S_{CPĐN}$ là số cổ phiếu đầu năm; $S_{i}$ là số cổ phiếu phát sinh lần thứ $i$, âm nếu giảm; $N_{i}$ là số ngày lưu hành; $G_{CP}$ là giá trị mỗi cổ phiếu):
+
+$$
+D_{VCP} = \frac{\Pi^{CP}_{R} }{V_{CP} }, \qquad V_{CP} = \left( S_{CPĐN} + \frac{\sum_{i} S_{i} N_{i} }{365} \right) \times G_{CP}
+$$
 
 ### Tiêu chuẩn và cách so sánh ⭐⭐⭐
 - **Tiêu chuẩn hiệu quả** là **mốc** phân định có hay không có hiệu quả. **Mỗi chỉ tiêu có mốc riêng, không có tiêu chuẩn chung.**
-- Cách lấy mốc: phương pháp **biên** (MR = MC) hoặc **trung bình** (ngành, nền kinh tế, khu vực, thế giới), đối thủ, mức thiết kế.
+- Cách lấy mốc: phương pháp **biên** ($MR = MC$; $MU_{TD} = MC_{SX}$) hoặc **trung bình** (ngành, nền kinh tế, khu vực, thế giới), đối thủ, mức thiết kế.
 - So sánh theo **chuỗi thời gian** (dễ so cái chưa tốt với cái chưa tốt), **thực tế với kế hoạch**, **không gian** (tốt nhất).
 
 ### Nhân tố ảnh hưởng và biện pháp ⭐⭐

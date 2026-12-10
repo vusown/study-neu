@@ -192,6 +192,7 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
   - Bản chất ⭐⭐⭐
   - Phân loại ⭐⭐
   - Chỉ tiêu tổng hợp ⭐⭐⭐
+  - Chỉ tiêu từng lĩnh vực ⭐⭐
   - Tiêu chuẩn và cách so sánh ⭐⭐⭐
   - Nhân tố ảnh hưởng và biện pháp ⭐⭐
   - 🎯 Đề hỏi gì
