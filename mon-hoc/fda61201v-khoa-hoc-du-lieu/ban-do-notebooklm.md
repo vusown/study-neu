@@ -41,6 +41,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-7-sap-xep-bien-doi-du-lieu.pdf` | bai-7-sap-xep-bien-doi-du-lieu.pdf | Tài liệu gốc |
 | `tai-lieu/bai-8-truc-quan-hoa-du-lieu.pdf` | bai-8-truc-quan-hoa-du-lieu.pdf | Tài liệu gốc |
 | `tai-lieu/bai-9-mo-hinh-hoc-may-co-giam-sat.pdf` | bai-9-mo-hinh-hoc-may-co-giam-sat.pdf | Tài liệu gốc |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
@@ -61,15 +62,30 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** đề cương chi tiết học phần (mục 8 "Kế hoạch dạy học") và bài giảng/slide trong [`tai-lieu/`](tai-lieu/).
+> **Nguồn:** đề cương chi tiết học phần (mục 8 "Kế hoạch dạy học"), 9 file bài giảng trong [`tai-lieu/`](tai-lieu/), [tài liệu đọc](tai-lieu/00-tai-lieu-doc.pdf) (viết tắt **TLĐ**) và [dữ liệu thực hành](tai-lieu/00-du-lieu-thuc-hanh.zip).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Cột **Nhớ/Hiểu/Vận dụng** theo ma trận đề thi (Phụ lục 1, xem [README.md](README.md)).
 >
-> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, lấy từ đề thi mẫu, câu ôn tập và trắc nghiệm hệ thống. Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
+> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, lấy từ câu ôn tập và trắc nghiệm hệ thống. Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
 >
-> ⚡ là chỗ **đáp án hệ thống khác bài giảng**. Làm trên hệ thống thì theo đáp án hệ thống.
+> ⚡ là chỗ **đáp án hệ thống khác bài giảng** (làm trên hệ thống thì theo đáp án hệ thống). ⚠️ là chỗ **không có trong bài giảng/TLĐ** hoặc **bài giảng in sai/chưa khớp**.
 >
-> ⚠️ Số thứ tự bài dưới đây theo **đề cương chi tiết học phần**, có thể khác số "Bài"/"Buổi" ghi trên file slide gốc — xem bảng đối chiếu ở [README.md § Tài liệu](README.md#tài-liệu).
+> **Đối chiếu số bài.** Số bài dưới đây theo **đề cương chi tiết học phần** (giống ngân hàng câu hỏi). File slide và TLĐ đánh số khác (TLĐ chia 9 bài đúng theo 9 file slide, không có bài NumPy riêng):
+>
+> | Đề cương này | File slide (giảng viên) | Bài trong TLĐ |
+> |---|---|---|
+> | Bài 1. Giới thiệu KHDL | `bai-1` (ThS. Ngô Thái Hoà) | Bài 1 |
+> | Bài 2. Python phần 1 | `bai-2` — Buổi 2 (M.Sc. Trần Quang Toàn) | Bài 2 |
+> | Bài 3. Python phần 2 | `bai-3` — Buổi 3 (M.Sc. Trần Quang Toàn) | Bài 3 |
+> | Bài 4. NumPy | **không có file riêng** ⚠️ | không có |
+> | Bài 5. Pandas | `bai-4` — file ghi "Bài 2" (ThS. Phạm Tuấn Anh) | Bài 4 |
+> | Bài 6. Nhập và lưu trữ dữ liệu | `bai-5` (ThS. Lê Duy Khánh) | Bài 5 |
+> | Bài 7. Tiền xử lý dữ liệu | `bai-6` Làm sạch và chuẩn bị dữ liệu (TS. Trần Đức Minh) | Bài 6 |
+> | Bài 8. Chuyển hoá và biến đổi dữ liệu | `bai-7` Sắp xếp và biến đổi dữ liệu (ThS. Nguyễn Thị Minh Trang) | Bài 7 |
+> | Bài 9. Trực quan hoá dữ liệu | `bai-8` (ThS. Ngô Thái Hoà) | Bài 8 |
+> | [Phụ lục — Học máy có giám sát](#phụ-lục-học-máy-có-giám-sát-ngoài-9-bài-chính-thức--) | `bai-9` (TS. Nguyễn Thị Kim Ngân) | Bài 9 |
+>
+> **Đề thi:** trắc nghiệm 20 câu. Câu "Vận dụng" thường cho một đoạn code ngắn và hỏi kết quả, nên phần code mẫu và **kết quả in ra** bên dưới là phần cần đọc kỹ nhất.
 
 ## 3. Các phần của `ngan-hang-cau-hoi.md`
 
@@ -183,39 +199,81 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 - Bài 1: Giới thiệu về khoa học dữ liệu và ứng dụng — ⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Ba trụ cột của KHDL
+  - Đặc thù của KHDL trong kinh tế và kinh doanh
+  - Ứng dụng theo lĩnh vực
+  - Quy trình CRISP-DM (6 giai đoạn, có tính chu kỳ)
+  - Bốn loại phân tích
+  - Trực quan hoá và truyền đạt kết quả
+  - Câu ôn tập cuối slide (đáp án của slide)
   - 🎯 Đề hỏi gì
 - Bài 2: Ngôn ngữ lập trình Python — Phần 1 — ⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Python và Google Colab
+  - Biến và quy tắc đặt tên
+  - Các kiểu dữ liệu cơ bản
+  - Toán tử số học
+  - Chuỗi, logic, so sánh, ép kiểu
+  - Cấu trúc dữ liệu tuần tự: list, tuple, set
+  - Câu ôn tập cuối slide (đáp án của slide)
   - 🎯 Đề hỏi gì
 - Bài 3: Ngôn ngữ lập trình Python — Phần 2 — ⭐⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Phương thức chuỗi
+  - f-string
+  - Từ điển (dict)
+  - Câu lệnh điều kiện if / elif / else
+  - Vòng lặp for và while
+  - Hàm (def, return)
+  - Câu ôn tập cuối slide (đáp án của slide)
   - 🎯 Đề hỏi gì
 - Bài 4: Thư viện NumPy — ⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Những gì về NumPy có trong các bài khác
   - 🎯 Đề hỏi gì
 - Bài 5: Thư viện Pandas — ⭐⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Giới thiệu
+  - Series và DataFrame
+  - Khám phá dữ liệu cơ bản
+  - Công thức các đại lượng của describe()
+  - Truy xuất dữ liệu
+  - Lọc dữ liệu bằng "mặt nạ"
   - 🎯 Đề hỏi gì
 - Bài 6: Nhập và lưu trữ dữ liệu — ⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - CSV (Comma-Separated Values)
+  - Đọc CSV: `pd.read_csv()`
+  - Xuất CSV: `to_csv()`
+  - Excel và CSV
+  - Đọc và xuất Excel
+  - Xử lý sự cố khi nhập dữ liệu
+  - Bộ quy tắc vàng (sơ đồ tổng kết slide)
   - 🎯 Đề hỏi gì
 - Bài 7: Tiền xử lý dữ liệu — ⭐⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Dữ liệu thiếu (missing data)
+  - Phát hiện dữ liệu thiếu
+  - Xử lý dữ liệu thiếu
+  - Dữ liệu trùng lặp (duplicate data)
+  - Chuẩn hoá dữ liệu (Normalization / Standardization)
+  - Bài tập cuối slide (tóm tắt yêu cầu)
   - 🎯 Đề hỏi gì
 - Bài 8: Chuyển hoá và biến đổi dữ liệu — ⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Chỉ số phân cấp (MultiIndex / hierarchical indexing)
+  - Kết hợp dữ liệu: `pd.merge()` và `pd.concat()`
+  - Xoay trục: `stack()`, `unstack()`, `pivot()`, `melt()`
+  - Bài tập cuối slide
   - 🎯 Đề hỏi gì
 - Bài 9: Trực quan hoá dữ liệu — ⭐⭐⭐
-  - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - Vai trò và định nghĩa
+  - Thiết lập chung (notebook thực hành)
+  - Sáu loại biểu đồ cơ bản
+  - Chọn biểu đồ phù hợp
+  - Nguyên tắc vẽ biểu đồ
+  - Diễn giải và kể chuyện bằng dữ liệu
+  - 🎯 Đề hỏi gì
+- Phụ lục: Học máy có giám sát (ngoài 9 bài chính thức) — ⭐⭐
+  - Khái niệm cơ bản
+  - Học có giám sát: hồi quy và phân lớp
+  - Hồi quy tuyến tính (Linear Regression)
+  - Đánh giá mô hình hồi quy
+  - Hồi quy Logistic (Logistic Regression)
+  - Đánh giá mô hình phân lớp
   - 🎯 Đề hỏi gì
 
 ## 6. Mục lục `cach-hoc-thuoc.md` (Cách học thuộc)
