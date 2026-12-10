@@ -41,7 +41,7 @@
 - **GDP** là **giá trị thị trường** của **tất cả** các hàng hoá và dịch vụ **cuối cùng** được **sản xuất ra** **trong một nước** trong **một thời kỳ nhất định**.
 - Với tổng thể nền kinh tế, **thu nhập = chi tiêu = giá trị sản lượng**. Lý do: mỗi giao dịch có bên mua và bên bán, chi tiêu của người này là thu nhập của người kia.
 - **3 phương pháp tính GDP:** chi tiêu, thu nhập, sản xuất (giá trị gia tăng).
-- **GDP danh nghĩa** tính theo **giá hiện hành**. **GDP thực tế** tính theo **giá cố định của năm cơ sở**. **Chỉ số điều chỉnh GDP** = GDP danh nghĩa / GDP thực tế × 100.
+- **GDP danh nghĩa** tính theo **giá hiện hành**. **GDP thực tế** tính theo **giá cố định của năm cơ sở**. **Chỉ số điều chỉnh GDP** $= \dfrac{\text{GDP danh nghĩa} }{\text{GDP thực tế} } \times 100$.
 - **Tốc độ tăng trưởng** tính bằng **GDP thực tế**, không dùng GDP danh nghĩa.
 - GDP (bình quân đầu người) là thước đo phúc lợi kinh tế **tốt nhưng không hoàn hảo**.
 - **CPI** đo lường **mức giá trung bình của giỏ hàng hoá và dịch vụ mà một người tiêu dùng điển hình mua**. Dùng để theo dõi **chi phí sinh hoạt** và tính **tỷ lệ lạm phát**.
@@ -49,31 +49,93 @@
 - Muốn so sánh tiền ở các thời điểm khác nhau phải **quy đổi bằng CPI**. **Lãi suất thực = lãi suất danh nghĩa − tỷ lệ lạm phát**.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Phương pháp chi tiêu:** **Y = GDP = C + I + G + NX**, với **NX = X − IM**. Đây là **đồng nhất thức** (luôn đúng).
+- **Phương pháp chi tiêu:** đây là **đồng nhất thức** (luôn đúng).
+
+$$
+Y = \mathrm{GDP} = C + I + G + \mathrm{NX}, \qquad \mathrm{NX} = X - \mathrm{IM}
+$$
+
 - **Phương pháp thu nhập:**
-  - Thu nhập trong nước ròng theo chi phí yếu tố = **W + R + i + Pr** (tiền công, tiền thuê, tiền lãi ròng, lợi nhuận).
-  - **GDP = W + R + i + Pr + Te + Dep** (Te = thuế gián thu ròng = thuế gián thu − trợ cấp sản xuất; Dep = khấu hao).
-- **Phương pháp sản xuất:** **GDP = ∑VAᵢ**, VA = giá trị sản lượng của doanh nghiệp − giá trị hàng hoá trung gian mua của doanh nghiệp khác.
+  - Thu nhập trong nước ròng theo chi phí yếu tố = **$W + R + i + \mathrm{Pr}$** (tiền công, tiền thuê, tiền lãi ròng, lợi nhuận).
+  - $\mathrm{Te}$ = thuế gián thu ròng = thuế gián thu − trợ cấp sản xuất; $\mathrm{Dep}$ = khấu hao.
+
+$$
+\mathrm{GDP} = W + R + i + \mathrm{Pr} + \mathrm{Te} + \mathrm{Dep}
+$$
+
+- **Phương pháp sản xuất:** VA = giá trị sản lượng của doanh nghiệp − giá trị hàng hoá trung gian mua của doanh nghiệp khác.
+
+$$
+\mathrm{GDP} = \sum_{i} \mathrm{VA}_{i}
+$$
+
 - **Đầu tư ròng = tổng đầu tư − khấu hao.**
 - **Chuỗi chỉ tiêu thu nhập (nhỏ dần):**
-  - **GNP = GDP + NFA** (NFA = thu nhập yếu tố ròng từ nước ngoài).
-  - **NNP = GNP − Dep.**
-  - **NI = NNP − Te.**
+
+$$
+\begin{aligned}
+\mathrm{GNP} &= \mathrm{GDP} + \mathrm{NFA} \\
+\mathrm{NNP} &= \mathrm{GNP} - \mathrm{Dep} \\
+\mathrm{NI} &= \mathrm{NNP} - \mathrm{Te} \\
+Y_{d} &= \mathrm{PI} - \text{thuế thu nhập cá nhân} - \text{các khoản phí ngoài thuế nộp cho chính phủ}
+\end{aligned}
+$$
+
+  - NFA = thu nhập yếu tố ròng từ nước ngoài.
   - **PI**: thu nhập hộ gia đình và doanh nghiệp phi công ty nhận được từ dịch vụ yếu tố và trợ cấp của chính phủ.
-  - **Yd = PI − thuế thu nhập cá nhân − các khoản phí ngoài thuế** nộp cho chính phủ.
-- **GDP danh nghĩa:** GDPnₜ = ∑ qᵢₜ·pᵢₜ (lượng năm t × giá năm t).
-- **GDP thực tế:** GDPrₜ = ∑ qᵢₜ·pᵢ₀ (lượng năm t × giá năm gốc 0).
-- **Tốc độ tăng trưởng:** gₜ = (GDPrₜ − GDPrₜ₋₁) / GDPrₜ₋₁ × 100%.
-- **Chỉ số điều chỉnh GDP:** Dₜ = GDPnₜ / GDPrₜ × 100. Năm gốc: GDPn = GDPr, D = 100.
-- **CPI:** CPIₜ = ∑ pᵢₜ·qᵢ₀ / ∑ pᵢ₀·qᵢ₀ × 100 (giỏ hàng **cố định năm gốc**, giá thay đổi). Năm gốc CPI = 100.
-- **Tỷ lệ lạm phát:** πₜ = (CPIₜ − CPIₜ₋₁) / CPIₜ₋₁ × 100%.
-- **Quy đổi giá trị:** Giá trị năm A theo tiền năm B = Giá trị năm A × (CPI năm B / CPI năm A).
-- **Lãi suất thực:** **r = i − π**.
+- **GDP danh nghĩa** (lượng năm t × giá năm t):
+
+$$
+\mathrm{GDPn}_{t} = \sum_{i} q_{it} \cdot p_{it}
+$$
+
+- **GDP thực tế** (lượng năm t × giá năm gốc 0):
+
+$$
+\mathrm{GDPr}_{t} = \sum_{i} q_{it} \cdot p_{i0}
+$$
+
+- **Tốc độ tăng trưởng:**
+
+$$
+g_{t} = \dfrac{\mathrm{GDPr}_{t} - \mathrm{GDPr}_{t-1} }{\mathrm{GDPr}_{t-1} } \times 100\%
+$$
+
+- **Chỉ số điều chỉnh GDP** (năm gốc: $\mathrm{GDPn} = \mathrm{GDPr}$, $D = 100$):
+
+$$
+D_{t} = \dfrac{\mathrm{GDPn}_{t} }{\mathrm{GDPr}_{t} } \times 100
+$$
+
+- **CPI** (giỏ hàng **cố định năm gốc**, giá thay đổi; năm gốc $\mathrm{CPI} = 100$):
+
+$$
+\mathrm{CPI}_{t} = \dfrac{\sum_{i} p_{it} \cdot q_{i0} }{\sum_{i} p_{i0} \cdot q_{i0} } \times 100
+$$
+
+- **Tỷ lệ lạm phát:**
+
+$$
+\pi_{t} = \dfrac{\mathrm{CPI}_{t} - \mathrm{CPI}_{t-1} }{\mathrm{CPI}_{t-1} } \times 100\%
+$$
+
+- **Quy đổi giá trị:**
+
+$$
+\text{Giá trị năm A theo tiền năm B} = \text{Giá trị năm A} \times \dfrac{\text{CPI năm B} }{\text{CPI năm A} }
+$$
+
+- **Lãi suất thực:**
+
+$$
+r = i - \pi
+$$
+
 - **Ví dụ số trong bài giảng:**
-  - Bảng 1.1 (gạo, nước mắm, gốc 2010): GDPn 15.600 → 18.070 → 23.120; GDPr 15.600 → 16.620 → 17.760; D = 100,0 → 108,7 → 130,2; g₂₀₁₁ = 6,5%, g₂₀₁₂ = 6,9%.
+  - Bảng 1.1 (gạo, nước mắm, gốc 2010): GDPn 15.600 → 18.070 → 23.120; GDPr 15.600 → 16.620 → 17.760; $D$ = 100,0 → 108,7 → 130,2; $g_{2011}$ = 6,5%, $g_{2012}$ = 6,9%.
   - Bảng 1.2 (10 kg gạo, 5 kg cá, gốc 2010): chi phí giỏ 270 → 295 → 335; CPI 100,0 → 109,3 → 124,1; lạm phát 9,3% (2011), 13,6% (2012).
-  - Lương tối thiểu: 120 nghìn (1993) → 730 nghìn (2010); CPI 87,4 → 301,4 (gốc 1994). Quy đổi: 120 × 301,4/87,4 = **413,82 nghìn**. Lương thực tế tăng **76,4%**, không phải 508,3%.
-  - Chị Huệ: gửi 10 triệu, i = 10%, π = 9,5% → sức mua chỉ tăng **0,5%**; nếu π = 12% thì sức mua giảm 2%.
+  - Lương tối thiểu: 120 nghìn (1993) → 730 nghìn (2010); CPI 87,4 → 301,4 (gốc 1994). Quy đổi: $120 \times \dfrac{301{,}4}{87{,}4}$ = **413,82 nghìn**. Lương thực tế tăng **76,4%**, không phải 508,3%.
+  - Chị Huệ: gửi 10 triệu, $i$ = 10%, $\pi$ = 9,5% → sức mua chỉ tăng **0,5%**; nếu $\pi$ = 12% thì sức mua giảm 2%.
   - Thuế gián thu: gói mì chi phí yếu tố 2.000 đ, thuế 10% → giá thị trường 2.200 đ.
 
 ### 1.1. Định nghĩa GDP ⭐⭐⭐
@@ -91,7 +153,7 @@
   - **C (tiêu dùng):** chi tiêu cá nhân của hộ gia đình cho hàng hoá, dịch vụ. ⚡ **Không gồm chi xây và mua nhà ở mới** (tính vào I).
   - **I (tổng đầu tư tư nhân trong nước):** chi của doanh nghiệp cho **trang thiết bị, nhà xưởng**; chi mua **nhà mới của dân cư**; **thay đổi hàng tồn kho**. Gồm **đầu tư thay thế (khấu hao)** và **đầu tư ròng**.
   - **G (chi mua hàng hoá, dịch vụ của chính phủ):** an ninh, quốc phòng, luật pháp, chiếu sáng công cộng… ⚡ **Không gồm chuyển giao thu nhập (Tr)** như trợ cấp người già, tàn tật, trợ cấp thất nghiệp, vì không mua hàng hoá, dịch vụ.
-  - **NX (xuất khẩu ròng) = X − IM.**
+  - **NX (xuất khẩu ròng) $= X - \mathrm{IM}$.**
 - **Phương pháp thu nhập:** cộng thu nhập yếu tố, rồi qua **2 bước điều chỉnh**:
   - Từ **chi phí yếu tố sang giá thị trường**: cộng thuế gián thu, trừ trợ cấp (cộng **Te**). Có thuế gián thu → giá thị trường > chi phí yếu tố. Có trợ cấp → giá thị trường < chi phí yếu tố.
   - Từ **ròng sang tổng (gộp)**: cộng **khấu hao (Dep)**. "Tổng" = trước khi trừ khấu hao; "ròng" = sau khi trừ khấu hao.
@@ -99,8 +161,12 @@
   - **Thuế gián thu** (thuế doanh thu, thuế tiêu thụ đặc biệt) ≠ **thuế trực thu** (đánh vào thu nhập).
 - **Phương pháp sản xuất (giá trị gia tăng):** đo **đóng góp của từng ngành** vào GDP.
 
+![Hình 1.1. Dòng chu chuyển kinh tế vĩ mô: thu nhập = chi tiêu = giá trị sản lượng = GDP](tai-lieu/hinh/h1-1-dong-chu-chuyen.png)
+
+_Hình 1.1. Dòng chu chuyển kinh tế vĩ mô: thu nhập = chi tiêu = giá trị sản lượng = GDP_
+
 ### 1.3. Các chỉ tiêu đo lường thu nhập khác ⭐⭐
-- Thứ tự nhỏ dần: **GNP → NNP → NI → PI → Yd**.
+- Thứ tự nhỏ dần: **GNP → NNP → NI → PI → $Y_{d}$**.
 - **GNP** = tổng thu nhập do **công dân** một nước tạo ra (theo **quốc tịch**). **GDP** theo **lãnh thổ**.
 - **NFA** = thu nhập cư dân trong nước tạo ra ở nước ngoài − thu nhập người nước ngoài tạo ra ở trong nước.
 - **Khấu hao:** hao mòn tài sản cố định (nhà xưởng, máy móc).
@@ -108,9 +174,9 @@
 ### 1.4. GDP danh nghĩa, GDP thực tế và chỉ số điều chỉnh GDP ⭐⭐⭐
 - **GDP danh nghĩa** thay đổi do **cả giá và lượng**. **GDP thực tế** chỉ thay đổi do **lượng** (giá giữ ở năm gốc).
 - **Chỉ số điều chỉnh GDP (chỉ số giảm phát GDP)** đo **mức giá trung bình của tất cả hàng hoá, dịch vụ tính vào GDP**.
-- Đọc Bảng 1.1: D₂₀₁₁ = 108,7 → mức giá chung 2011 tăng **8,7%** so với 2010 (**tỷ lệ lạm phát tính theo chỉ số điều chỉnh GDP**). D₂₀₁₂ = 130,2 → tăng **30,2% so với năm gốc 2010**.
-- ⚡ D₂₀₁₂ − 100 là mức tăng **so với năm gốc**, không phải lạm phát năm 2012. Lạm phát 2012 so với 2011 theo D ≈ (130,18 − 108,72)/108,72 ≈ 19,7% (tự tính từ Bảng 1.1).
-- Khi giá tăng dần qua các năm, năm **trước năm gốc** có **D < 100** (xem Bài tập vận dụng 3: D₂₀₁₀ ≈ 73,79 với gốc 2012).
+- Đọc Bảng 1.1: $D_{2011} = 108{,}7$ → mức giá chung 2011 tăng **8,7%** so với 2010 (**tỷ lệ lạm phát tính theo chỉ số điều chỉnh GDP**). $D_{2012} = 130{,}2$ → tăng **30,2% so với năm gốc 2010**.
+- ⚡ $D_{2012} - 100$ là mức tăng **so với năm gốc**, không phải lạm phát năm 2012. Lạm phát 2012 so với 2011 theo $D$ ≈ $\dfrac{130{,}18 - 108{,}72}{108{,}72}$ ≈ 19,7% (tự tính từ Bảng 1.1).
+- Khi giá tăng dần qua các năm, năm **trước năm gốc** có **$D < 100$** (xem Bài tập vận dụng 3: $D_{2010} \approx 73{,}79$ với gốc 2012).
 
 ### 1.5. GDP và phúc lợi kinh tế ⭐⭐
 - **GDP bình quân đầu người** (không phải quy mô GDP) mới cho biết mức hưởng thụ phúc lợi của một thành viên trung bình.
@@ -120,11 +186,11 @@
 
 ### 2.1. Xây dựng chỉ số giá tiêu dùng ⭐⭐⭐
 - **5 bước:**
-  1. Chọn **năm cơ sở**, xác định **giỏ hàng** năm cơ sở (qᵢ₀).
-  2. Xác định **giá** từng mặt hàng qua các năm (pᵢₜ).
-  3. Tính **chi phí giỏ hàng cố định** theo giá từng năm: ∑pᵢₜqᵢ₀.
-  4. Tính **CPI** = chi phí giỏ năm t / chi phí giỏ năm gốc × 100.
-  5. Tính **tỷ lệ lạm phát** π.
+  1. Chọn **năm cơ sở**, xác định **giỏ hàng** năm cơ sở ($q_{i0}$).
+  2. Xác định **giá** từng mặt hàng qua các năm ($p_{it}$).
+  3. Tính **chi phí giỏ hàng cố định** theo giá từng năm: $\sum_{i} p_{it} \cdot q_{i0}$.
+  4. Tính **CPI** $= \dfrac{\text{chi phí giỏ năm t} }{\text{chi phí giỏ năm gốc} } \times 100$.
+  5. Tính **tỷ lệ lạm phát** $\pi$.
 - **Lạm phát** = sự gia tăng **liên tục** của **mức giá chung**. Tỷ lệ lạm phát = **% thay đổi** mức giá chung so với **thời kỳ trước**.
 
 ### 2.2. Những vấn đề khi đo lường CPI ⭐⭐
@@ -140,15 +206,15 @@
 | Đo giá của | **Tất cả hàng hoá, dịch vụ cuối cùng sản xuất trong nước** | **Giỏ hàng** người tiêu dùng điển hình mua |
 | Quyền số | **Biến đổi** (giỏ hàng biến đổi) | **Cố định** (giỏ hàng cố định) |
 | Thời gian tính | Năm hoặc quý | Tháng, quý, năm |
-| Công thức | ∑qₜpₜ / ∑qₜp₀ (lượng năm t) | ∑pₜq₀ / ∑p₀q₀ (lượng năm gốc) |
+| Công thức | $\dfrac{\sum q_{t} p_{t} }{\sum q_{t} p_{0} }$ (lượng năm t) | $\dfrac{\sum p_{t} q_{0} }{\sum p_{0} q_{0} }$ (lượng năm gốc) |
 
 ### 2.4. Điều chỉnh các biến số theo lạm phát ⭐⭐⭐
 - Giá trị bằng tiền ở các thời điểm khác nhau **không so sánh trực tiếp được**; phải dùng **CPI** để quy về cùng một thời điểm.
 - **Trượt giá:** hiệu chỉnh **tự động** một khoản tiền theo lạm phát, theo luật hoặc hợp đồng (tiền lương, trợ cấp xã hội, tiền thuê nhà theo % thay đổi CPI). Giúp mức sống ổn định.
-- **Lãi suất danh nghĩa (i):** lãi ngân hàng trả, tức số lượng tiền tăng thêm. **Lãi suất thực (r):** lãi suất đã trừ lạm phát, tức sức mua tăng thêm. **r = i − π**.
+- **Lãi suất danh nghĩa ($i$):** lãi ngân hàng trả, tức số lượng tiền tăng thêm. **Lãi suất thực ($r$):** lãi suất đã trừ lạm phát, tức sức mua tăng thêm. **$r = i - \pi$**.
 
 ### Cặp dễ nhầm
-- **GDP ≠ GNP:** GDP theo **lãnh thổ** (ai sản xuất cũng tính). GNP theo **công dân** (GNP = GDP + NFA).
+- **GDP ≠ GNP:** GDP theo **lãnh thổ** (ai sản xuất cũng tính). GNP theo **công dân** ($\mathrm{GNP} = \mathrm{GDP} + \mathrm{NFA}$).
 - **Hàng hoá cuối cùng ≠ hàng hoá trung gian:** chỉ hàng cuối cùng vào GDP; hàng trung gian đã nằm trong giá trị hàng cuối cùng.
 - **Mua nhà ở mới ≠ tiêu dùng (C):** tính vào **đầu tư (I)**.
 - **Chi tiêu chính phủ (G) ≠ chuyển giao thu nhập (Tr):** Tr không vào G, không vào GDP.
@@ -158,7 +224,7 @@
 - **Chỉ số điều chỉnh GDP ≠ CPI:** giỏ biến đổi, mọi hàng sản xuất trong nước vs giỏ cố định, hàng người tiêu dùng mua.
 - **CPI năm t − 100 ≠ lạm phát năm t:** CPI − 100 là mức tăng so với **năm gốc**; lạm phát so với **năm trước**.
 - **GDPr dùng lượng năm t, giá năm gốc ≠ CPI dùng giá năm t, lượng năm gốc.**
-- **Lãi suất danh nghĩa ≠ lãi suất thực:** r = i − π; π > i thì sức mua giảm dù tiền tăng.
+- **Lãi suất danh nghĩa ≠ lãi suất thực:** $r = i - \pi$; $\pi > i$ thì sức mua giảm dù tiền tăng.
 
 ### 🎯 Đề hỏi gì
 - **Câu ôn tập cuối bài:** GDP là gì; hàng hoá trung gian là gì; CPI là gì; hạn chế của CPI khi tính lạm phát; GDP có phải chỉ tiêu hoàn hảo về phúc lợi kinh tế không.
@@ -168,7 +234,7 @@
   - Tính GDPn, GDPr (gốc 2012), tốc độ tăng trưởng và chỉ số giảm phát GDP cho 2 sản phẩm A, B.
 - **Dạng đề thi (CTDH):**
   - **Đúng/Sai:** khoản nào tính vào GDP (nhà cũ, hàng trung gian, chuyển giao thu nhập, nhà ở mới, hàng tồn kho, doanh nghiệp nước ngoài trên lãnh thổ); GDP và GNP; GDP danh nghĩa tăng thì sản lượng tăng; GDP là thước đo phúc lợi hoàn hảo; CPI và chỉ số điều chỉnh GDP; lãi suất thực.
-  - **Tính toán:** GDPn, GDPr, D, g từ bảng giá–lượng; CPI và lạm phát từ giỏ hàng; quy đổi tiền lương theo CPI; lãi suất thực; GDP theo chi tiêu (C + I + G + NX) hoặc thu nhập (W + R + i + Pr + Te + Dep); GNP, NNP, NI.
+  - **Tính toán:** GDPn, GDPr, D, g từ bảng giá–lượng; CPI và lạm phát từ giỏ hàng; quy đổi tiền lương theo CPI; lãi suất thực; GDP theo chi tiêu ($C + I + G + \mathrm{NX}$) hoặc thu nhập ($W + R + i + \mathrm{Pr} + \mathrm{Te} + \mathrm{Dep}$); GNP, NNP, NI.
   - **Vận dụng tình huống:** xếp một giao dịch vào C, I, G, NX hay không tính; đánh giá mức sống qua lương danh nghĩa và CPI.
 
 ---
@@ -179,25 +245,51 @@
 - **Tăng trưởng kinh tế** đo bằng **% thay đổi của GDP thực tế** hoặc **GDP thực tế bình quân đầu người**. Trong bài này hiểu là **tăng trưởng GDP thực tế bình quân đầu người** theo thời gian (hàng thập niên).
 - **Quy mô GDP thực** phản ánh **sự thịnh vượng**; **tốc độ tăng GDP thực** phản ánh **sự tiến bộ kinh tế**.
 - Mức sống giữa các nước khác nhau rất lớn. Thứ hạng thu nhập **thay đổi** theo thời gian do khác biệt tốc độ tăng trưởng (Anh từ giàu nhất năm 1870 xuống thấp hơn Mỹ 30% năm 2014).
-- **Tăng trưởng kép:** chênh lệch nhỏ về tốc độ tăng trưởng tạo khác biệt lớn sau nhiều năm. **Quy tắc 70:** tăng x%/năm thì gấp đôi sau **70/x năm**.
+- **Tăng trưởng kép:** chênh lệch nhỏ về tốc độ tăng trưởng tạo khác biệt lớn sau nhiều năm. **Quy tắc 70:** tăng x%/năm thì gấp đôi sau **$\dfrac{70}{x}$ năm**.
 - **Mức sống phụ thuộc vào năng suất** (khả năng sản xuất hàng hoá, dịch vụ).
 - **4 nhân tố quyết định năng suất:** **vốn vật chất, vốn nhân lực, tài nguyên thiên nhiên, tri thức công nghệ**.
 - **7 chính sách thúc đẩy tăng trưởng:** tiết kiệm và đầu tư; đầu tư nước ngoài; giáo dục; quyền sở hữu và ổn định chính trị; thương mại tự do; kiểm soát tăng dân số; nghiên cứu và triển khai.
 - **Lợi suất giảm dần của tư bản:** tiết kiệm cao hơn chỉ làm tăng trưởng nhanh hơn **tạm thời**; dài hạn chỉ nâng **mức** năng suất, thu nhập. Hệ quả: **hiệu ứng bắt kịp** (nước nghèo tăng nhanh hơn).
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Tốc độ tăng trưởng:** gₜ = (Yₜ − Yₜ₋₁) / Yₜ₋₁ × 100%, Y là **GDP thực tế** hoặc **GDP thực tế bình quân đầu người**.
-- **Quy tắc 70:** thời gian để tăng gấp đôi ≈ **70 / x** (x là tốc độ tăng %/năm).
+- **Tốc độ tăng trưởng** ($Y$ là **GDP thực tế** hoặc **GDP thực tế bình quân đầu người**):
+
+$$
+g_{t} = \dfrac{Y_{t} - Y_{t-1} }{Y_{t-1} } \times 100\%
+$$
+
+- **Quy tắc 70** ($x$ là tốc độ tăng %/năm):
+
+$$
+\text{Thời gian để tăng gấp đôi} \approx \dfrac{70}{x}
+$$
+
 - ⚠️ Ngoài bài giảng (dùng cho bài tập 2): tốc độ tăng GDP thực bình quân đầu người ≈ **tốc độ tăng GDP danh nghĩa − tỷ lệ lạm phát − tốc độ tăng dân số** (công thức xấp xỉ).
-- **Hàm sản xuất:** **Y = A·F(L, K, H, N)**. L lao động, K vốn vật chất, H vốn nhân lực, N tài nguyên thiên nhiên, A trình độ công nghệ.
-- **Lợi tức không đổi theo quy mô:** xY = A·F(xL, xK, xH, xN). Đặt x = 1/L → **Y/L = A·F(1, K/L, H/L, N/L)**: năng suất phụ thuộc K/L, H/L, N/L và A. (⚠️ Bài giảng in "K/H" ở vị trí thứ hai, theo lời giải thích ngay sau thì phải là **K/L**.)
+- **Hàm sản xuất:** $L$ lao động, $K$ vốn vật chất, $H$ vốn nhân lực, $N$ tài nguyên thiên nhiên, $A$ trình độ công nghệ.
+
+$$
+Y = A \cdot F(L, K, H, N)
+$$
+
+- **Lợi tức không đổi theo quy mô:**
+
+$$
+xY = A \cdot F(xL, xK, xH, xN)
+$$
+
+- Đặt $x = \dfrac{1}{L}$ → năng suất phụ thuộc $K/L$, $H/L$, $N/L$ và $A$. (⚠️ Bài giảng in "K/H" ở vị trí thứ hai, theo lời giải thích ngay sau thì phải là **$K/L$**.)
+
+$$
+\dfrac{Y}{L} = A \cdot F\left(1, \dfrac{K}{L}, \dfrac{H}{L}, \dfrac{N}{L}\right)
+$$
+
 - **Con số trong bài giảng:**
   - Mỹ: GDP thực bình quân đầu người 4.264 USD (1870) → 55.860 USD (2014), **1,8%/năm**. Mỹ tăng ~2%/năm trong một thế kỷ → gấp đôi sau **35 năm**.
   - Việt Nam: tăng ~6%/năm trong 20 năm → gấp đôi sau khoảng **12 năm**.
   - Trung Quốc 2000–2014: tăng 11%/năm, tích luỹ 357%. Zim-ba-bwe: thu nhập bình quân giảm 13%.
   - Năm 2014: thu nhập bình quân Mỹ gấp **4 lần** Trung Quốc, khoảng **17 lần** Bang-la-đét.
-  - Jerry (1%/năm) và Elain (3%/năm), cùng 30.000 USD ở tuổi 22 → 40 năm sau: **45.000** và **98.000 USD**. Gấp đôi sau 70 năm và 70/3 ≈ **23 năm**.
-  - Ben Franklin: 5.000 USD, 7%/năm → gấp đôi mỗi **10 năm**, 200 năm = 20 lần gấp đôi → 2²⁰ × 5.000 ≈ **5 tỷ USD**.
+  - Jerry (1%/năm) và Elain (3%/năm), cùng 30.000 USD ở tuổi 22 → 40 năm sau: **45.000** và **98.000 USD**. Gấp đôi sau 70 năm và $70/3$ ≈ **23 năm**.
+  - Ben Franklin: 5.000 USD, 7%/năm → gấp đôi mỗi **10 năm**, 200 năm = 20 lần gấp đôi → $2^{20} \times 5.000$ ≈ **5 tỷ USD**.
   - Châu Phi: dân số tăng 3%/năm → gấp đôi sau **23 năm**. Mỹ, Tây Âu: khoảng 1%.
   - Mỹ: thêm **1 năm đi học** → lương trung bình cao hơn khoảng **10%**.
   - 1960–1991: Mỹ và Hàn Quốc tỷ trọng đầu tư/GDP tương đương; Mỹ tăng ~2%/năm, Hàn Quốc **trên 6%** (năm 1960 GDP bình quân của Hàn Quốc chỉ bằng **1/10** Mỹ) → hiệu ứng bắt kịp.
@@ -268,7 +360,7 @@
 - **GDP ≠ GNP khi có FDI:** nhà máy Ford ở Việt Nam làm GDP tăng nhiều hơn GNP.
 - **Tài nguyên tái tạo ≠ không tái tạo:** rừng vs dầu khí.
 - **Tương quan ≠ nhân quả:** đầu tư cao đi cùng tăng trưởng cao chưa chứng minh đầu tư gây ra tăng trưởng.
-- **Quy tắc 70:** 70/x là số năm **gấp đôi**, không phải số năm tăng thêm x lần.
+- **Quy tắc 70:** $70/x$ là số năm **gấp đôi**, không phải số năm tăng thêm x lần.
 
 ### 🎯 Đề hỏi gì
 - **Câu ôn tập cuối bài:** GDP và tốc độ tăng trưởng phản ánh gì, chọn nước GDP cao tăng chậm hay GDP thấp tăng nhanh; 4 nhân tố quyết định năng suất; bằng đại học là dạng tư bản nào; vì sao tiết kiệm cao → mức sống cao và vì sao nhà hoạch định không muốn tăng tiết kiệm; tiết kiệm cao làm tăng trưởng tạm thời hay vĩnh viễn; tăng dân số ảnh hưởng GDP bình quân đầu người; hai cách chính phủ khuyến khích tri thức công nghệ.
@@ -296,21 +388,52 @@
 - Muốn tăng đầu tư và tăng trưởng, chính phủ nên: (i) **giảm thuế** đánh vào tiền lãi và cổ tức; (ii) **giảm thâm hụt ngân sách**; (iii) **giảm thuế đối với đầu tư** của doanh nghiệp.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Đồng nhất thức GDP (nền kinh tế đóng):** Y = C + I + G (bỏ xuất khẩu ròng).
-- **Tiết kiệm quốc dân:** **S = Y − C − G** = thu nhập còn lại sau khi chi cho tiêu dùng của dân và mua hàng của chính phủ. Suy ra **S = I**.
-- **Tách tiết kiệm quốc dân:** S = **(Y − T − C)** + **(T − G)**.
-  - **T** = **thuế ròng** = tổng thuế chính phủ thu **trừ trợ cấp** cho hộ gia đình.
-  - **Tiết kiệm tư nhân Sp = Y − T − C**: thu nhập hộ gia đình còn lại sau khi **nộp thuế và tiêu dùng**.
-  - **Tiết kiệm chính phủ Sg = T − G**: thu thuế còn lại sau khi **mua hàng của chính phủ**. Sg < 0 là **thâm hụt ngân sách**; Sg > 0 là **thặng dư ngân sách**. Thông thường Sg **mang dấu âm**.
-- **Cách viết thứ hai (góc độ tài chính):** (Y − T − C) = I + (G − T): cung vốn = tiết kiệm tư nhân; cầu vốn = đầu tư + vay của chính phủ. Kết quả cân bằng **không đổi**.
-- **Giá trị hiện tại (Hộp 3.1):** giá trị hiện tại của khoản X nhận sau t năm = X / (1 + r)^t, r là lãi suất danh nghĩa.
-  - Tình huống 1: $112 năm sau. r = 10% → 112/1,1 = **$101,8** > $100 → chọn $112 năm sau. r = 15% → 112/1,15 = **$97,4** < $100 → chọn $100 hôm nay.
-  - Tình huống 2 (giá trái phiếu): lãi $100/năm trong 3 năm, gốc $1.000 cuối năm 3. P_b = 100/(1+r) + 100/(1+r)² + 100/(1+r)³ + 1.000/(1+r)³. r = 8% → **$1.051,5**; r = 10% → **$1.000**; r = 12% → **$952**.
-  - Tình huống 3 (mô hình **chiết khấu cổ tức**): cổ tức $100/năm mãi mãi → **P₀ = 100/r**. r = 8% → **$1.250**; r = 12% → **$833**.
+- **Đồng nhất thức GDP (nền kinh tế đóng)** (bỏ xuất khẩu ròng):
+
+$$
+Y = C + I + G
+$$
+
+- **Tiết kiệm quốc dân** = thu nhập còn lại sau khi chi cho tiêu dùng của dân và mua hàng của chính phủ. Suy ra **$S = I$**.
+
+$$
+S = Y - C - G
+$$
+
+- **Tách tiết kiệm quốc dân:**
+
+$$
+S = (Y - T - C) + (T - G)
+$$
+
+  - **$T$** = **thuế ròng** = tổng thuế chính phủ thu **trừ trợ cấp** cho hộ gia đình.
+  - **Tiết kiệm tư nhân $S_{p} = Y - T - C$**: thu nhập hộ gia đình còn lại sau khi **nộp thuế và tiêu dùng**.
+  - **Tiết kiệm chính phủ $S_{g} = T - G$**: thu thuế còn lại sau khi **mua hàng của chính phủ**. $S_{g} < 0$ là **thâm hụt ngân sách**; $S_{g} > 0$ là **thặng dư ngân sách**. Thông thường $S_{g}$ **mang dấu âm**.
+- **Cách viết thứ hai (góc độ tài chính):** cung vốn = tiết kiệm tư nhân; cầu vốn = đầu tư + vay của chính phủ. Kết quả cân bằng **không đổi**.
+
+$$
+(Y - T - C) = I + (G - T)
+$$
+
+- **Giá trị hiện tại (Hộp 3.1)** của khoản $X$ nhận sau $t$ năm, $r$ là lãi suất danh nghĩa:
+
+$$
+\text{Giá trị hiện tại} = \dfrac{X}{(1 + r)^{t} }
+$$
+
+  - Tình huống 1: 112 USD năm sau. $r$ = 10% → $\dfrac{112}{1{,}1}$ = **101,8 USD** > 100 USD → chọn 112 USD năm sau. $r$ = 15% → $\dfrac{112}{1{,}15}$ = **97,4 USD** < 100 USD → chọn 100 USD hôm nay.
+  - Tình huống 2 (giá trái phiếu): lãi 100 USD/năm trong 3 năm, gốc 1.000 USD cuối năm 3:
+
+$$
+P_{b} = \dfrac{100}{1 + r} + \dfrac{100}{(1 + r)^{2} } + \dfrac{100}{(1 + r)^{3} } + \dfrac{1.000}{(1 + r)^{3} }
+$$
+
+  - Với giá trái phiếu ở trên: $r$ = 8% → **1.051,5 USD**; $r$ = 10% → **1.000 USD**; $r$ = 12% → **952 USD**.
+  - Tình huống 3 (mô hình **chiết khấu cổ tức**): cổ tức 100 USD/năm mãi mãi → **$P_{0} = \dfrac{100}{r}$**. $r$ = 8% → **1.250 USD**; $r$ = 12% → **833 USD**.
   - → Giá tài sản tài chính **quan hệ nghịch chiều** với lãi suất thị trường.
 - **Ví dụ trái phiếu:** mệnh giá 10 triệu, lãi 10%/năm, kỳ hạn 5 năm → mỗi năm nhận **1 triệu** lãi, cuối năm 5 nhận lại **10 triệu** gốc.
 - **Ví dụ cổ phiếu:** công ty phát hành 1.000 cổ phiếu, bạn giữ 10 → quyền với **1/100** tài sản và lợi nhuận ròng.
-- **Số trên đồ thị thị trường vốn:** cân bằng ban đầu **E₀: lãi suất 5%, lượng vốn 1.200**.
+- **Số trên đồ thị thị trường vốn:** cân bằng ban đầu **$E_{0}$: lãi suất 5%, lượng vốn 1.200**.
   - Giảm thuế tiền lãi tiết kiệm (Hình 3.2) và giảm thâm hụt ngân sách (Hình 3.4): cung vốn dịch phải → **4%, 1.600**.
   - Giảm thuế đầu tư (Hình 3.5): cầu vốn dịch phải → **6%, 1.600**.
 - **Chỉ số chứng khoán:** Dow Jones = **30** công ty lớn của Mỹ; S&P **500** công ty; **VN-Index** = tổng giá trị hiện hành cổ phiếu trên sàn TP.HCM / tổng giá trị kỳ gốc **28/07/2000**.
@@ -353,7 +476,7 @@
   - Tranh cãi: **giả thuyết thị trường hiệu quả** → khó "đánh bại thị trường"; giá cổ phiếu phản ánh đủ thông tin, chỉ đổi khi có tin mới nên **vận động ngẫu nhiên**.
 
 ### Tiết kiệm và đầu tư trong hệ thống tài khoản quốc gia ⭐⭐⭐
-- Giả định **nền kinh tế đóng**. Từ Y = C + I + G → **Y − C − G = I** → **S = I**.
+- Giả định **nền kinh tế đóng**. Từ $Y = C + I + G$ → **$Y - C - G = I$** → **$S = I$**.
 - **Tiết kiệm ≠ đầu tư** ở góc độ vĩ mô (đời thường dùng thay nhau).
   - Ví dụ: Tuấn thu nhập 10 triệu, sau thuế và chi tiêu còn **4 triệu**, mua trái phiếu công ty X → tăng tiết kiệm tư nhân và tiết kiệm quốc dân **4 triệu**. Về tài chính là "đầu tư", về vĩ mô **chỉ là tiết kiệm**.
   - Chỉ khi công ty X dùng 4 triệu **mua máy móc, mở rộng nhà xưởng** thì mới là **đầu tư**.
@@ -361,7 +484,7 @@
 
 ### Mô hình thị trường vốn ⭐⭐⭐
 - **Giả định:** chỉ một kênh giao dịch vốn là thị trường tài chính (thị trường vốn); **một mức lãi suất chung** cho mọi kỳ hạn, mọi tài sản. Lãi suất vừa là lợi tức của người tiết kiệm vừa là chi phí của người vay.
-- **Cung vốn = tiết kiệm quốc dân** (Sp + Sg). Đường cung **dốc lên**.
+- **Cung vốn = tiết kiệm quốc dân** ($S_{p} + S_{g}$). Đường cung **dốc lên**.
   - Tiết kiệm hộ gia đình (thành phần **quan trọng nhất**) phụ thuộc: **thu nhập hiện tại** (+); **dự tính thu nhập tương lai** (bi quan, bất định → tiết kiệm **tăng**); **lãi suất thực tế** (2 tác động ngược chiều; bài **giả định tác động tăng tiết kiệm trội hơn**); **chính sách thuế** (thuế tiền lãi, thuế TNCN).
   - Tiết kiệm chính phủ do **chính sách thuế khóa và chi tiêu** quyết định. Thâm hụt tăng → cung vốn **giảm**.
 - **Cầu vốn = đầu tư dự kiến** của doanh nghiệp (máy móc, hàng tồn kho, nhà ở). Đường cầu **dốc xuống**.
@@ -370,10 +493,14 @@
   - Dư cung vốn → lãi suất **giảm** → tiết kiệm giảm, đầu tư tăng → cân bằng.
   - Dư cầu vốn → lãi suất **tăng** → tiết kiệm tăng, đầu tư giảm → cân bằng.
 - Dùng **lãi suất thực** (danh nghĩa đã loại lạm phát), vì đó là lợi ích và chi phí thực sự.
-- **Vì sao mô hình cho phép S ≠ I trong khi đồng nhất thức S ≡ I?**
+- **Vì sao mô hình cho phép $S \neq I$ trong khi đồng nhất thức $S \equiv I$?**
   - Đồng nhất thức nói **tiết kiệm và đầu tư thực hiện**. Đầu tư thực hiện = đầu tư dự kiến + **hàng tồn kho ngoài dự kiến**.
   - Mô hình thị trường vốn nói **tiết kiệm và đầu tư dự kiến**. Chênh lệch cung cầu vốn = **đầu tư hàng tồn kho ngoài dự kiến**.
   - Dư cung vốn: tiêu dùng quá ít → tồn kho ngoài dự kiến **tăng**. Dư cầu vốn: tiêu dùng quá nhiều → tồn kho **giảm** ngoài dự kiến.
+
+![Hình 3.1. Cân bằng thị trường vốn (lãi suất 5%, lượng vốn 1200)](tai-lieu/hinh/h3-1-can-bang-thi-truong-von.png)
+
+_Hình 3.1. Cân bằng thị trường vốn (lãi suất 5%, lượng vốn 1200)_
 
 ### Chính sách của chính phủ tác động đến thị trường vốn ⭐⭐⭐
 
@@ -387,10 +514,22 @@
 - **Giảm thuế tiền lãi tiết kiệm:** VN (luật thuế 2011) **chưa đánh thuế** lãi tiền gửi, lãi trái phiếu; chỉ đánh thuế **cổ tức** và **chênh lệch giá** cổ phiếu. Mỹ đánh thuế tiền lãi, cổ tức → tỷ lệ tiết kiệm thấp, đang giảm; đề xuất giảm thuế hoặc thay bằng **thuế tiêu dùng**. Lãi suất giảm làm tiết kiệm hộ gia đình **giảm bớt một phần**, lượng cầu vốn tăng.
   - ⚠️ Bài giảng ghi "Trên Hình 3.3" ở mục 3.4.1, nhưng hình đúng là **Hình 3.2**.
 - **Giảm thâm hụt ngân sách:** thâm hụt tài trợ bằng **phát hành trái phiếu**; thâm hụt tích lũy thành **nợ công**. Thâm hụt kéo dài làm vốn khan hiếm, **lấn át đầu tư tư nhân**, kìm hãm tăng trưởng dài hạn.
-  - ⚡ Theo cách định nghĩa của bài, vay của chính phủ **làm giảm cung vốn** (Sg âm), **không làm tăng cầu vốn**. Cầu vốn chỉ đổi khi đầu tư mong muốn I đổi.
+  - ⚡ Theo cách định nghĩa của bài, vay của chính phủ **làm giảm cung vốn** ($S_{g}$ âm), **không làm tăng cầu vốn**. Cầu vốn chỉ đổi khi đầu tư mong muốn I đổi.
   - Bài chọn cách viết thứ nhất vì **chỉ rõ thay đổi đầu tư** trên đồ thị.
 - **Giảm thuế đầu tư:** doanh nghiệp muốn vay nhiều hơn tại mọi lãi suất. Lãi suất tăng làm tiết kiệm hộ gia đình tăng (trượt dọc cung vốn), lượng cầu vốn **giảm một phần**.
 - **Chọn chính sách nào?** Tùy **mức độ phản ứng** của tiết kiệm và đầu tư trước lãi suất (bài giảng để học viên tự suy ngẫm).
+
+![Hình 3.2. Giảm thuế tiền lãi tiết kiệm: cung vốn dịch phải, lãi suất 5% → 4%, lượng vốn 1200 → 1600](tai-lieu/hinh/h3-2-giam-thue-tien-lai-tiet-kiem.png)
+
+_Hình 3.2. Giảm thuế tiền lãi tiết kiệm: cung vốn dịch phải, lãi suất 5% → 4%, lượng vốn 1200 → 1600_
+
+![Hình 3.4. Cắt giảm thâm hụt ngân sách: tiết kiệm quốc dân tăng, cung vốn dịch phải, lãi suất 5% → 4%](tai-lieu/hinh/h3-4-cat-giam-tham-hut-ngan-sach.png)
+
+_Hình 3.4. Cắt giảm thâm hụt ngân sách: tiết kiệm quốc dân tăng, cung vốn dịch phải, lãi suất 5% → 4%_
+
+![Hình 3.5. Giảm thuế đầu tư: cầu vốn dịch phải, lãi suất 5% → 6%, lượng vốn 1200 → 1600](tai-lieu/hinh/h3-5-giam-thue-dau-tu.png)
+
+_Hình 3.5. Giảm thuế đầu tư: cầu vốn dịch phải, lãi suất 5% → 6%, lượng vốn 1200 → 1600_
 
 ### Cặp dễ nhầm
 - **Tiết kiệm ≠ đầu tư:** mua cổ phiếu, trái phiếu, gửi ngân hàng là **tiết kiệm**; mua máy móc, xây nhà xưởng, nhà ở mới, tăng tồn kho mới là **đầu tư**.
@@ -398,19 +537,19 @@
 - **Tài chính trực tiếp ≠ gián tiếp:** qua **thị trường tài chính** ≠ qua **trung gian tài chính**.
 - **Dịch chuyển đường ≠ trượt dọc đường:** chính sách làm **dịch** đường cung hoặc cầu vốn; lãi suất đổi làm lượng tiết kiệm, đầu tư **trượt dọc** đường còn lại.
 - **Thâm hụt ngân sách ≠ cầu vốn:** trong mô hình của bài, thâm hụt làm **cung vốn dịch trái**, không làm cầu vốn dịch phải.
-- **Đồng nhất thức S ≡ I (thực hiện) ≠ cân bằng thị trường vốn (dự kiến):** chênh lệch là **tồn kho ngoài dự kiến**.
+- **Đồng nhất thức $S \equiv I$ (thực hiện) ≠ cân bằng thị trường vốn (dự kiến):** chênh lệch là **tồn kho ngoài dự kiến**.
 - **Lãi suất thực ≠ lãi suất danh nghĩa:** mô hình thị trường vốn dùng **lãi suất thực**; Hộp 3.1 chiết khấu bằng **lãi suất danh nghĩa**.
 - **Quỹ mở ≠ quỹ đóng:** quỹ mở mua lại, phát hành thêm cuối mỗi ngày; quỹ đóng không (hoặc ít) phát hành thêm, không mua lại.
-- **Tiết kiệm tư nhân ≠ tiết kiệm chính phủ:** Sp = Y − T − C; Sg = T − G. ⚡ T là **thuế ròng** (đã trừ trợ cấp).
+- **Tiết kiệm tư nhân ≠ tiết kiệm chính phủ:** $S_{p} = Y - T - C$; $S_{g} = T - G$. ⚡ $T$ là **thuế ròng** (đã trừ trợ cấp).
 
 ### 🎯 Đề hỏi gì
-- **Câu ôn tập cuối bài:** vai trò và các định chế của hệ thống tài chính; vì sao trái phiếu trả lãi khác nhau; định nghĩa Sp, Sg, S, I và quan hệ; giảm thuế đầu tư tác động lãi suất, tiết kiệm, đầu tư; thâm hụt ngân sách tăng tác động lãi suất, tiết kiệm, đầu tư.
-- **Bài tập vận dụng:** Đúng/Sai lãi suất trái phiếu 5 năm của Chính phủ và Vietcombank bằng nhau (**Sai**, khác rủi ro tín dụng); phân loại 4 tình huống là tiết kiệm hay đầu tư; thâm hụt tăng 100 tỷ: đồ thị, thay đổi Sp, Sg, S, I, vai trò độ nhạy của đầu tư và tiết kiệm, kỳ vọng tăng thuế tương lai.
+- **Câu ôn tập cuối bài:** vai trò và các định chế của hệ thống tài chính; vì sao trái phiếu trả lãi khác nhau; định nghĩa $S_{p}$, $S_{g}$, $S$, $I$ và quan hệ; giảm thuế đầu tư tác động lãi suất, tiết kiệm, đầu tư; thâm hụt ngân sách tăng tác động lãi suất, tiết kiệm, đầu tư.
+- **Bài tập vận dụng:** Đúng/Sai lãi suất trái phiếu 5 năm của Chính phủ và Vietcombank bằng nhau (**Sai**, khác rủi ro tín dụng); phân loại 4 tình huống là tiết kiệm hay đầu tư; thâm hụt tăng 100 tỷ: đồ thị, thay đổi $S_{p}$, $S_{g}$, $S$, $I$, vai trò độ nhạy của đầu tư và tiết kiệm, kỳ vọng tăng thuế tương lai.
 - **Tình huống dẫn nhập:** khởi nghiệp công ty dự báo kinh tế: tài trợ bằng vay (nợ) hoặc góp vốn; đầu tư cuối cùng đều từ tiết kiệm của ai đó.
 - **Dạng đề thi (CTDH)** (suy từ cấu trúc đề, không phải đề thật):
   - **Đúng/Sai:** mua cổ phiếu là đầu tư (vĩ mô: tiết kiệm); thâm hụt ngân sách làm tăng cầu vốn (theo bài: giảm cung vốn); trái phiếu kỳ hạn dài luôn lãi cao hơn (không luôn, khi lạm phát kỳ vọng giảm); cổ phiếu rủi ro thấp hơn trái phiếu cùng công ty (Sai); giá trái phiếu tăng khi lãi suất tăng (Sai, nghịch chiều).
   - **Vận dụng mô hình:** dùng đồ thị cung cầu vốn phân tích giảm thuế tiền lãi, giảm/tăng thâm hụt, giảm thuế đầu tư, kỳ vọng bi quan, lợi nhuận kỳ vọng thay đổi: đường nào dịch, hướng nào, lãi suất thực, tiết kiệm, đầu tư thay đổi ra sao.
-  - **Tính toán:** cho Y, C, G, T → tính **S, Sp, Sg, I**; tính **giá trị hiện tại**, giá trái phiếu, giá cổ phiếu (P₀ = D/r) theo các lãi suất khác nhau.
+  - **Tính toán:** cho $Y$, $C$, $G$, $T$ → tính **$S$, $S_{p}$, $S_{g}$, $I$**; tính **giá trị hiện tại**, giá trái phiếu, giá cổ phiếu ($P_{0} = D/r$) theo các lãi suất khác nhau.
 
 ---
 
@@ -428,9 +567,24 @@
 - **Chính sách:** thông tin việc làm đầy đủ hơn; hạ mức và **rút ngắn thời gian trợ cấp thất nghiệp**; hỗ trợ **đào tạo nghề**; **giảm sức mạnh công đoàn**.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Lực lượng lao động (LLLĐ)** = **Số người có việc làm + Số người thất nghiệp**.
-- **Tỷ lệ tham gia LLLĐ** = **LLLĐ / Dân số trưởng thành × 100 (%)** → phần dân số **hoạt động kinh tế** trong dân số trưởng thành.
-- **Tỷ lệ thất nghiệp** = **Số người thất nghiệp / LLLĐ × 100 (%)**.
+- **Lực lượng lao động (LLLĐ):**
+
+$$
+\text{LLLĐ} = \text{Số người có việc làm} + \text{Số người thất nghiệp}
+$$
+
+- **Tỷ lệ tham gia LLLĐ** → phần dân số **hoạt động kinh tế** trong dân số trưởng thành:
+
+$$
+\text{Tỷ lệ tham gia LLLĐ} = \dfrac{\text{LLLĐ} }{\text{Dân số trưởng thành} } \times 100\%
+$$
+
+- **Tỷ lệ thất nghiệp:**
+
+$$
+\text{Tỷ lệ thất nghiệp} = \dfrac{\text{Số người thất nghiệp} }{\text{LLLĐ} } \times 100\%
+$$
+
   - ⚡ Mẫu số là **LLLĐ**, không phải dân số trưởng thành.
 - **Dân số trưởng thành:** từ **đủ 15 tuổi** trở lên.
 - **Người có việc làm (TCTK):** trong **7 ngày** trước điều tra đã làm việc **ít nhất 1 giờ** để tạo thu nhập hoặc làm cho gia đình không đòi tiền công.
@@ -438,7 +592,12 @@
 - **Ví dụ bài tập:** dân số trưởng thành 40 triệu, 5 triệu không có nhu cầu làm việc, 32 triệu có việc làm → LLLĐ = 35 triệu, thất nghiệp = 3 triệu → **tỷ lệ tham gia 87,5%**, **tỷ lệ thất nghiệp ≈ 8,57%**.
 - **Quy luật Ô-kun** (thực nghiệm, kinh tế Mỹ): thất nghiệp thực tế **cao hơn 1%** so với thất nghiệp tự nhiên → sản lượng thực tế **thấp hơn sản lượng tiềm năng 2,5%**.
 - **Công đoàn:** đoàn viên được lương cao hơn người ngoài công đoàn khoảng **10% đến 20%** (phương Tây).
-- **Thất nghiệp chu kỳ** = số người có thể có việc làm khi sản lượng ở mức **tiềm năng** − số người **đang làm việc**.
+- **Thất nghiệp chu kỳ:**
+
+$$
+\text{Thất nghiệp chu kỳ} = \text{số người có thể có việc làm khi sản lượng ở mức } \textbf{tiềm năng} - \text{số người } \textbf{đang làm việc}
+$$
+
 - **Hình 4.1:** tỷ lệ thất nghiệp Việt Nam **giảm dần** giai đoạn 2000–2016, từ khoảng 6,4% xuống khoảng 3,2% (đọc từ đồ thị, số gần đúng).
 
 ### Khái niệm thất nghiệp ⭐⭐⭐
@@ -466,7 +625,7 @@
   - Tăng trưởng làm đổi cơ cấu cầu lao động: tăng ở ngành mở rộng (lập trình viên, kỹ sư điện tử), giảm ở ngành thu hẹp (công nhân cơ khí). Đổi mới công nghệ, mở rộng dịch vụ có lợi cho người học vấn cao.
   - Xuất hiện khi điều chỉnh **diễn ra chậm chạp**; khó nhất với công nhân **tay nghề cao nhưng kỹ năng lạc hậu**.
 - **c. Thất nghiệp theo lý thuyết Cổ điển** ⭐⭐⭐: do **tiền lương thực tế cứng nhắc**, bị giữ **cao hơn mức cân bằng** bởi luật pháp, thể chế, truyền thống.
-  - **Đồ thị (Hình 4.3):** trục tung tiền lương, trục hoành số lao động. Tiền lương tối thiểu nằm **trên** W_E → lượng cung lao động tăng lên **L_S**, lượng cầu giảm xuống **L_D** → **dư cung lao động (L_S − L_D) = thất nghiệp**.
+  - **Đồ thị (Hình 4.3):** trục tung tiền lương, trục hoành số lao động. Tiền lương tối thiểu nằm **trên** $W_{E}$ → lượng cung lao động tăng lên **$L_{S}$**, lượng cầu giảm xuống **$L_{D}$** → **dư cung lao động ($L_{S} - L_{D}$) = thất nghiệp**.
   - **3 nguyên nhân:**
     1. **Luật tiền lương tối thiểu** ⭐⭐⭐: tăng thu nhập người có việc, giảm thu nhập người mất việc. **Không ràng buộc** với lao động có kỹ năng, kinh nghiệm (lương cân bằng cao hơn nhiều mức tối thiểu). Tác động **mạnh nhất** tới **lao động thanh niên**, ít kỹ năng và kinh nghiệm.
     2. **Công đoàn và thương lượng tập thể** ⭐⭐: công đoàn là **dạng các-ten**, có thể **đình công**. Đẩy lương trên mức cân bằng → thất nghiệp. Xung đột **người trong cuộc** (đoàn viên) và **người ngoài cuộc** (người thất nghiệp).
@@ -479,6 +638,14 @@
        - **Nỗ lực của công nhân:** giám sát tốn kém, không hoàn hảo; lương cao khiến công nhân cố giữ việc, **làm việc chăm chỉ**. Giống quan điểm **"đội quân thất nghiệp hậu bị" của C. Mác**.
        - **Chất lượng công nhân:** lương cao thu hút người **trình độ cao**, chọn được lao động ưu tú.
   - ⚡ **Khác biệt:** lương tối thiểu và công đoàn **ngăn** doanh nghiệp hạ lương; tiền lương hiệu quả là doanh nghiệp **tự nguyện** trả cao. Cả 3 đều gây thất nghiệp vì lương **cao hơn mức cân bằng**.
+
+![Hình 4.2. Thời gian thất nghiệp bình quân ở Mỹ 1990–2017 (số tuần)](tai-lieu/hinh/h4-2-thoi-gian-that-nghiep-my.png)
+
+_Hình 4.2. Thời gian thất nghiệp bình quân ở Mỹ 1990–2017 (số tuần)_
+
+![Hình 4.3. Thất nghiệp theo lý thuyết cổ điển: lương tối thiểu cao hơn W₀ gây dư cung lao động L_S − L_D](tai-lieu/hinh/h4-3-that-nghiep-co-dien.png)
+
+_Hình 4.3. Thất nghiệp theo lý thuyết cổ điển: lương tối thiểu cao hơn W₀ gây dư cung lao động L_S − L_D_
 
 ### Thất nghiệp chu kỳ ⭐⭐
 - **Khái niệm:** biến động của thất nghiệp từ năm này sang năm khác **xung quanh mức tự nhiên**, gắn với **biến động kinh tế ngắn hạn**.
@@ -507,7 +674,7 @@
 - ⚡ **Trợ cấp thất nghiệp** giúp ổn định thu nhập, giảm tổn thương cho người thất nghiệp, nhưng **làm tăng thất nghiệp tạm thời** (giảm sức ép tìm việc, từ chối việc kém hấp dẫn, nhất là khi trợ cấp cao).
 
 ### Cặp dễ nhầm
-- **Tỷ lệ thất nghiệp ≠ tỷ lệ tham gia LLLĐ:** U / LLLĐ ≠ LLLĐ / dân số trưởng thành.
+- **Tỷ lệ thất nghiệp ≠ tỷ lệ tham gia LLLĐ:** $U / \text{LLLĐ} \neq \text{LLLĐ} / \text{dân số trưởng thành}$.
 - **Thất nghiệp ≠ ngoài LLLĐ:** sinh viên học tập trung, nội trợ, nghỉ hưu **không phải** thất nghiệp; người không làm việc nhưng **sẵn sàng và đang tìm việc** mới là thất nghiệp.
 - **Thất nghiệp tạm thời ≠ cơ cấu:** cần **thời gian tìm việc** (có việc phù hợp, chỉ chưa gặp) ≠ **kỹ năng, ngành nghề, địa điểm không khớp** (phải đào tạo lại).
 - **Thất nghiệp tự nhiên ≠ chu kỳ:** tồn tại cả dài hạn (tạm thời + cơ cấu + cổ điển) ≠ biến động ngắn hạn quanh mức tự nhiên do tổng cầu.
@@ -522,7 +689,7 @@
 - **Tình huống dẫn nhập:** Cúc (nội trợ) → **ngoài LLLĐ**; Trúc (mới tốt nghiệp, đang tìm việc ưng ý) → **thất nghiệp tạm thời**; Mai (ngành học không còn được cần do công nghệ) → **thất nghiệp cơ cấu**, đáng lo ngại hơn vì phải đào tạo lại, chuyển đổi khó khăn (gợi ý soạn theo bài giảng). Tăng lương tối thiểu gây thất nghiệp vì lương trên mức cân bằng → dư cung lao động; người mất việc thuộc nhóm **kỹ năng thấp**.
 - **Dạng đề thi (CTDH)** (suy từ cấu trúc đề, không phải đề thật):
   - **Đúng/Sai:** sinh viên, nội trợ là người thất nghiệp (Sai); tỷ lệ thất nghiệp tính trên dân số trưởng thành (Sai); thất nghiệp tự nhiên là mức đáng mong muốn (Sai); trợ cấp thất nghiệp làm giảm thất nghiệp tạm thời (Sai); tăng lương tối thiểu ảnh hưởng mạnh tới lao động kỹ năng cao (Sai); khi thất nghiệp chu kỳ bằng 0 thì tỷ lệ thất nghiệp bằng 0 (Sai, bằng tỷ lệ tự nhiên).
-  - **Vận dụng mô hình:** đồ thị thị trường lao động với lương tối thiểu, công đoàn, tiền lương hiệu quả: lương trên W_E, lượng cung L_S, lượng cầu L_D, thất nghiệp L_S − L_D; phân loại tình huống vào thất nghiệp tạm thời, cơ cấu, cổ điển, chu kỳ và đề xuất chính sách.
+  - **Vận dụng mô hình:** đồ thị thị trường lao động với lương tối thiểu, công đoàn, tiền lương hiệu quả: lương trên $W_{E}$, lượng cung $L_{S}$, lượng cầu $L_{D}$, thất nghiệp $L_{S} - L_{D}$; phân loại tình huống vào thất nghiệp tạm thời, cơ cấu, cổ điển, chu kỳ và đề xuất chính sách.
   - **Tính toán:** từ dân số trưởng thành, số người có việc, số người ngoài LLLĐ → tính **LLLĐ, số thất nghiệp, tỷ lệ thất nghiệp, tỷ lệ tham gia**; quy luật **Ô-kun** (1% thất nghiệp vượt mức tự nhiên ↔ 2,5% sản lượng dưới tiềm năng).
 
 ---
@@ -533,24 +700,49 @@
 - **Mô hình AD–AS** giải thích hai biến: **sản lượng trong nước (Y)** và **mức giá chung (P)**. Trục tung là P, trục hoành là Y.
 - **Tổng cầu (AD)**: lượng hàng hóa và dịch vụ **được sản xuất trong nước** mà các tác nhân kinh tế **sẵn sàng và có khả năng mua** tại **mỗi mức giá**.
 - **Tổng cung (AS)**: lượng hàng hóa và dịch vụ mà **các doanh nghiệp sẵn sàng và có khả năng sản xuất** trong nước tại **mỗi mức giá**.
-- **Sản lượng tiềm năng (sản lượng tự nhiên, Y\*)**: mức sản lượng tạo ra khi **các nguồn lực được sử dụng đầy đủ**.
+- **Sản lượng tiềm năng (sản lượng tự nhiên, $Y^{\ast}$)**: mức sản lượng tạo ra khi **các nguồn lực được sử dụng đầy đủ**.
 - **Ngắn hạn**: AD dịch chuyển gây biến động **sản lượng và việc làm**. **Dài hạn**: AD dịch chuyển chỉ đổi **mức giá**, không đổi sản lượng.
 - **Cú sốc cung bất lợi**: AS dịch **lên trên, sang trái** → Y giảm, P tăng → **lạm phát đi kèm suy thoái (stagflation)**.
 - **Chính sách tài khóa** (thay đổi **G** và **T**) tác động vào AD. AD đổi nhiều hay ít phụ thuộc **hiệu ứng số nhân** và **hiệu ứng lấn át**.
 - Chính sách **mở rộng** chống suy thoái. Chính sách **thắt chặt** chống lạm phát.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **AD = C + I + G + NX** (tiêu dùng + đầu tư + chi tiêu chính phủ + xuất khẩu ròng). **NX = X − IM**.
-- **Xu hướng tiêu dùng biên MPC = ΔC/ΔYd**: phần thu nhập khả dụng tăng thêm mà hộ gia đình dùng để mua thêm hàng tiêu dùng.
-- **Thu nhập khả dụng Yd = Y − T**.
-- **Số nhân chi tiêu m = 1/(1 − MPC)**. Mỗi đồng chi tiêu chính phủ tăng thêm làm AD dịch phải m đồng. **MPC tăng → m tăng**.
-  - Ví dụ bài giảng: **MPC = 0,75 → m = 1/0,25 = 4**.
-  - Sân bay Long Thành: **ΔG = 16 tỷ USD → ΔY = m·ΔG = 4 × 16 = 64 tỷ USD** (chưa tính lấn át).
-- **Thuế**: giảm thuế 1 đồng → Yd tăng 1 đồng → tiêu dùng chỉ tăng **ΔC = −MPC·ΔT**.
-  - **ΔY = m·(−MPC·ΔT)**.
-  - **Số nhân thuế mT = ΔY/ΔT = −MPC·m** (số **âm**: thuế tác động **ngược chiều** sản lượng).
-  - MPC = 0,75 → **mT = −0,75 × 4 = −3**.
-- ⚡ |mT| < m: tăng G 1 đồng thì AD tăng ngay 1 đồng; giảm T 1 đồng thì chi tiêu ban đầu chỉ tăng MPC đồng.
+- **Tổng cầu** (tiêu dùng + đầu tư + chi tiêu chính phủ + xuất khẩu ròng):
+
+$$
+\mathrm{AD} = C + I + G + \mathrm{NX}, \qquad \mathrm{NX} = X - \mathrm{IM}
+$$
+
+- **Xu hướng tiêu dùng biên** $\mathrm{MPC}$: phần thu nhập khả dụng tăng thêm mà hộ gia đình dùng để mua thêm hàng tiêu dùng.
+
+$$
+\mathrm{MPC} = \dfrac{\Delta C}{\Delta Y_{d} }
+$$
+
+- **Thu nhập khả dụng:**
+
+$$
+Y_{d} = Y - T
+$$
+
+- **Số nhân chi tiêu:** mỗi đồng chi tiêu chính phủ tăng thêm làm AD dịch phải $m$ đồng. **MPC tăng → $m$ tăng**.
+
+$$
+m = \dfrac{1}{1 - \mathrm{MPC} }
+$$
+
+  - Ví dụ bài giảng: **$\mathrm{MPC} = 0{,}75 \Rightarrow m = \dfrac{1}{0{,}25} = 4$**.
+  - Sân bay Long Thành: **$\Delta G$ = 16 tỷ USD → $\Delta Y = m \cdot \Delta G = 4 \times 16 = 64$ tỷ USD** (chưa tính lấn át).
+- **Thuế**: giảm thuế 1 đồng → $Y_{d}$ tăng 1 đồng → tiêu dùng chỉ tăng **$\Delta C = -\mathrm{MPC} \cdot \Delta T$**.
+  - **$\Delta Y = m \cdot (-\mathrm{MPC} \cdot \Delta T)$**.
+  - **Số nhân thuế** (số **âm**: thuế tác động **ngược chiều** sản lượng):
+
+$$
+m_{T} = \dfrac{\Delta Y}{\Delta T} = -\mathrm{MPC} \cdot m
+$$
+
+  - $\mathrm{MPC} = 0{,}75$ → **$m_{T} = -0{,}75 \times 4 = -3$**.
+- ⚡ $\lvert m_{T} \rvert < m$: tăng G 1 đồng thì AD tăng ngay 1 đồng; giảm T 1 đồng thì chi tiêu ban đầu chỉ tăng MPC đồng.
 - Tình huống dẫn nhập: năm **2009** tăng trưởng GDP Việt Nam chỉ còn **5,4%** (khủng hoảng tài chính toàn cầu 2008–2009, xuất khẩu giảm).
 
 ### Tổng cầu (AD) ⭐⭐⭐
@@ -569,9 +761,17 @@
   - **G tăng**: chính phủ tăng chi tiêu để ngăn suy giảm.
   - **NX tăng**: thế giới tăng trưởng mạnh, mua nhiều hàng Việt Nam; **đồng Việt Nam giảm giá**.
 
+![Hình 5.1. Tốc độ tăng trưởng GDP Việt Nam 2006–2017](tai-lieu/hinh/h5-1-tang-truong-gdp-vn.png)
+
+_Hình 5.1. Tốc độ tăng trưởng GDP Việt Nam 2006–2017_
+
+![Hình 5.2–5.3. Đường AD dốc xuống và AD dịch chuyển](tai-lieu/hinh/h5-2-5-3-duong-tong-cau.png)
+
+_Hình 5.2–5.3. Đường AD dốc xuống và AD dịch chuyển_
+
 ### Tổng cung (AS) ⭐⭐⭐
-- **Đường tổng cung dài hạn (ASLR)**: **thẳng đứng** tại **Y\***. Sản lượng chỉ do cung quyết định. AD dịch chuyển thì chỉ P thay đổi.
-- **ASLR dịch chuyển** khi Y\* thay đổi, tức khi **lao động, tư bản, tài nguyên thiên nhiên, công nghệ** thay đổi:
+- **Đường tổng cung dài hạn (ASLR)**: **thẳng đứng** tại **$Y^{\ast}$**. Sản lượng chỉ do cung quyết định. AD dịch chuyển thì chỉ P thay đổi.
+- **ASLR dịch chuyển** khi $Y^{\ast}$ thay đổi, tức khi **lao động, tư bản, tài nguyên thiên nhiên, công nghệ** thay đổi:
   - **Lao động**: nhiều lao động ra nước ngoài → trái; nhập cư → phải.
   - **Tư bản**: tư bản tăng → phải. Áp dụng cả **vốn nhân lực** (thêm người tốt nghiệp đại học, cao đẳng, dạy nghề).
   - **Tài nguyên**: phát hiện mỏ mới → phải; thời tiết khắc nghiệt → trái.
@@ -582,10 +782,14 @@
   - **Giá các nhân tố sản xuất**: tăng lương, tăng giá nguyên, nhiên, vật liệu → chi phí tăng, lợi nhuận giảm → AS dịch **trái**. Giá đầu vào giảm → **phải**.
 - Ngắn hạn: kỳ vọng cố định, cân bằng tại giao AD và AS ngắn hạn. Dài hạn: kỳ vọng điều chỉnh, AS ngắn hạn dịch chuyển, đưa nền kinh tế về giao **AD và ASLR**.
 
+![Hình 5.4–5.6. AS dài hạn thẳng đứng tại Y*, AS ngắn hạn dốc lên](tai-lieu/hinh/h5-4-5-6-tong-cung.png)
+
+_Hình 5.4–5.6. AS dài hạn thẳng đứng tại Y*, AS ngắn hạn dốc lên_
+
 ### Cân bằng AD–AS ⭐⭐
-- Cân bằng **E0** = giao AD0 và AS0 → **Y0, P0**.
-- P thấp hơn P0: lượng cung < lượng cầu → người mua cạnh tranh → P tăng, doanh nghiệp sản xuất thêm. P cao hơn P0: người bán cạnh tranh → P giảm.
-- ⚡ **Cân bằng không nhất thiết tối ưu**: có thể là **quá nóng** (Y > Y\*, lạm phát cao) hoặc **suy thoái** (Y < Y\*).
+- Cân bằng **$E_{0}$** = giao $\mathrm{AD}_{0}$ và $\mathrm{AS}_{0}$ → **$Y_{0}$, $P_{0}$**.
+- P thấp hơn $P_{0}$: lượng cung < lượng cầu → người mua cạnh tranh → P tăng, doanh nghiệp sản xuất thêm. P cao hơn $P_{0}$: người bán cạnh tranh → P giảm.
+- ⚡ **Cân bằng không nhất thiết tối ưu**: có thể là **quá nóng** ($Y > Y^{\ast}$, lạm phát cao) hoặc **suy thoái** ($Y < Y^{\ast}$).
 
 ### Cú sốc cầu, cú sốc cung và chính sách ổn định ⭐⭐⭐
 - **Quy trình 3 bước**:
@@ -594,55 +798,67 @@
   3. Dùng đồ thị xem **P và Y cân bằng** thay đổi thế nào.
 - **Chu kỳ kinh doanh**: biến động của sản lượng **xung quanh mức tự nhiên**.
 - **Cú sốc cầu bất lợi** (Hình 5.8: nhà đầu tư, hộ gia đình bi quan, cắt chi tiêu):
-  - Ngắn hạn: AD0 → **AD1 (trái)**. Đi dọc AS0 từ **A đến B**: **Y giảm xuống Y1, P giảm xuống P1**. Suy thoái, thất nghiệp tăng.
-  - Chính sách: kích thích AD, đẩy AD về AD0, trở lại **A**.
-  - Không can thiệp (tự điều chỉnh): P giảm → **mức giá dự kiến giảm** → AS0 dịch **phải** tới AS1 → dần tới **C** (giao AD1 và ASLR): **Y về Y\***, **P thấp hơn**.
+  - Ngắn hạn: $\mathrm{AD}_{0}$ → **$\mathrm{AD}_{1}$ (trái)**. Đi dọc $\mathrm{AS}_{0}$ từ **A đến B**: **Y giảm xuống $Y_{1}$, P giảm xuống $P_{1}$**. Suy thoái, thất nghiệp tăng.
+  - Chính sách: kích thích AD, đẩy AD về $\mathrm{AD}_{0}$, trở lại **A**.
+  - Không can thiệp (tự điều chỉnh): P giảm → **mức giá dự kiến giảm** → $\mathrm{AS}_{0}$ dịch **phải** tới $\mathrm{AS}_{1}$ → dần tới **C** (giao $\mathrm{AD}_{1}$ và ASLR): **Y về $Y^{\ast}$**, **P thấp hơn**.
   - **Hai bài học**: ngắn hạn AD dịch chuyển gây biến động **sản lượng, việc làm**; dài hạn AD chỉ ảnh hưởng **mức giá**.
 - **Cú sốc cung**: do thay đổi **giá đầu vào** hoặc **nguồn lực**. Giảm tổng cung = **bất lợi**; tăng tổng cung = **có lợi**.
 - **Cú sốc cung bất lợi** (Hình 5.9):
-  - AS0 → **AS1 (trái, lên trên)**. Đi dọc AD0 từ **A đến B**: **Y giảm từ Y\* xuống Y1, P tăng từ P0 lên P1** → **stagflation**.
-  - **Ổn định sản lượng** (thích ứng): **tăng AD** tới AD1 → điểm **C**: Y về **Y\***, P tăng tiếp lên **P2**. Chi phí tăng ảnh hưởng giá **lâu dài**.
-  - **Ổn định giá**: **cắt giảm AD** tới AD2 → điểm **D**: P về **P0**, Y giảm tiếp xuống **Y2**.
+  - $\mathrm{AS}_{0}$ → **$\mathrm{AS}_{1}$ (trái, lên trên)**. Đi dọc $\mathrm{AD}_{0}$ từ **A đến B**: **Y giảm từ $Y^{\ast}$ xuống $Y_{1}$, P tăng từ $P_{0}$ lên $P_{1}$** → **stagflation**.
+  - **Ổn định sản lượng** (thích ứng): **tăng AD** tới $\mathrm{AD}_{1}$ → điểm **C**: Y về **$Y^{\ast}$**, P tăng tiếp lên **$P_{2}$**. Chi phí tăng ảnh hưởng giá **lâu dài**.
+  - **Ổn định giá**: **cắt giảm AD** tới $\mathrm{AD}_{2}$ → điểm **D**: P về **$P_{0}$**, Y giảm tiếp xuống **$Y_{2}$**.
   - **Hai hàm ý**: AS dịch chuyển có thể gây **lạm phát kèm suy thoái**; chính sách tác động AD **không thể đồng thời triệt tiêu cả hai** ảnh hưởng bất lợi.
+
+![Hình 5.8. Suy giảm tổng cầu](tai-lieu/hinh/h5-8-suy-giam-tong-cau.png)
+
+_Hình 5.8. Suy giảm tổng cầu_
+
+![Hình 5.9. Cú sốc cung bất lợi và phản ứng chính sách](tai-lieu/hinh/h5-9-soc-cung-bat-loi.png)
+
+_Hình 5.9. Cú sốc cung bất lợi và phản ứng chính sách_
 
 ### Chính sách tài khóa: số nhân và lấn át ⭐⭐⭐
 - **Chính sách ổn định**: mọi nỗ lực của chính phủ để bình ổn nền kinh tế. Hai chính sách chính: **tài khóa** và **tiền tệ** (Bài 6).
 - **Chính sách tài khóa**: thay đổi **chi tiêu chính phủ (G)** và **thuế (T)**. Ngắn hạn chủ yếu ảnh hưởng **tổng cầu**.
-  - **Mở rộng (lỏng)**: tăng G và/hoặc giảm T. Dùng khi **Y < Y\***.
+  - **Mở rộng (lỏng)**: tăng G và/hoặc giảm T. Dùng khi **$Y < Y^{\ast}$**.
   - **Thắt chặt**: giảm G và/hoặc tăng T. Dùng khi tổng chi tiêu vượt năng lực sản xuất, **quá nóng**, để **kiềm chế lạm phát**.
-- **Hiệu ứng số nhân**: G tăng → thu nhập công nhân, lợi nhuận tăng → chi tiêu tiêu dùng tăng → thu nhập doanh nghiệp khác tăng → … → **AD tăng nhiều hơn ΔG**. Áp dụng cả cho cú sốc C, I, NX.
+- **Hiệu ứng số nhân**: G tăng → thu nhập công nhân, lợi nhuận tăng → chi tiêu tiêu dùng tăng → thu nhập doanh nghiệp khác tăng → … → **AD tăng nhiều hơn $\Delta G$**. Áp dụng cả cho cú sốc C, I, NX.
 - **Gia tốc đầu tư**: G tăng làm doanh nghiệp tăng đầu tư thiết bị mới → AD phản ứng mạnh hơn → số nhân **lớn hơn**.
 - **Hiệu ứng lấn át**: ngược chiều số nhân.
-  - **G↑ → AD↑ → Y↑ → lãi suất (i)↑ → I↓ → AD lại giảm**.
-  - AD dịch phải **ít hơn** ΔG nếu lấn át mạnh.
-  - AD dịch nhiều hay ít hơn ΔG tùy **độ lớn tương đối** giữa số nhân và lấn át. Số nhân > lấn át → AD dịch nhiều hơn ΔG.
-- **Thuế**: giảm thuế → Yd tăng → C tăng → AD dịch **phải**; tăng thuế → **trái**.
+  - **$G \uparrow \to \mathrm{AD} \uparrow \to Y \uparrow \to \text{lãi suất } (i) \uparrow \to I \downarrow \to \text{AD lại giảm}$**.
+  - AD dịch phải **ít hơn** $\Delta G$ nếu lấn át mạnh.
+  - AD dịch nhiều hay ít hơn $\Delta G$ tùy **độ lớn tương đối** giữa số nhân và lấn át. Số nhân > lấn át → AD dịch nhiều hơn $\Delta G$.
+- **Thuế**: giảm thuế → $Y_{d}$ tăng → C tăng → AD dịch **phải**; tăng thuế → **trái**.
   - Giảm thuế được nhận thức là **lâu dài** mới tác động mạnh. Giảm thuế **tạm thời** ít làm tăng AD.
 - **Cơ chế tự ổn định** ⭐⭐: thay đổi trong ngân sách **tự động** kích thích AD khi suy thoái, cắt giảm AD khi quá nóng, **không cần** nhà hoạch định điều chỉnh.
   - Quan trọng nhất: **hệ thống thuế** (thuế thu nhập cá nhân, thuế thu nhập doanh nghiệp tự giảm khi suy thoái).
   - Chi tiêu: **trợ cấp thất nghiệp, bảo hiểm xã hội**, hỗ trợ thu nhập tự tăng khi suy thoái.
   - **Không đủ mạnh** để loại bỏ hoàn toàn biến động, nhưng thu hẹp biên độ chu kỳ kinh doanh.
 
+![Hình 5.10. Hiệu ứng số nhân m = 1/(1 − MPC)](tai-lieu/hinh/h5-10-hieu-ung-so-nhan.png)
+
+_Hình 5.10. Hiệu ứng số nhân m = 1/(1 − MPC)_
+
 ### Cặp dễ nhầm
 - **Di chuyển dọc AD ≠ dịch chuyển AD**: P thay đổi → đi dọc đường (3 hiệu ứng). C, I, G, NX thay đổi **tại mức giá cho trước** → dịch chuyển cả đường.
 - **Hiệu ứng lãi suất ≠ NHTW tăng cung tiền**: hiệu ứng lãi suất do **P giảm** (đi dọc AD). NHTW tăng cung tiền làm giảm lãi suất là **dịch chuyển** AD sang phải.
-- **ASLR ≠ AS ngắn hạn**: ASLR thẳng đứng tại Y\*, dịch do L, K, tài nguyên, công nghệ. AS ngắn hạn dốc lên, dịch do **mức giá dự kiến** và **giá đầu vào**.
+- **ASLR ≠ AS ngắn hạn**: ASLR thẳng đứng tại $Y^{\ast}$, dịch do L, K, tài nguyên, công nghệ. AS ngắn hạn dốc lên, dịch do **mức giá dự kiến** và **giá đầu vào**.
 - **Cú sốc cầu ≠ cú sốc cung**: sốc cầu làm **Y và P cùng chiều**. Sốc cung bất lợi làm **Y giảm, P tăng** (ngược chiều).
-- **Số nhân chi tiêu m = 1/(1 − MPC) > 0 ≠ số nhân thuế mT = −MPC·m < 0**.
+- **Số nhân chi tiêu $m = \dfrac{1}{1 - \mathrm{MPC} } > 0$ ≠ số nhân thuế $m_{T} = -\mathrm{MPC} \cdot m < 0$**.
 - **Số nhân ≠ lấn át ≠ gia tốc đầu tư**: số nhân và gia tốc **khuếch đại** AD; lấn át **thu hẹp** AD qua lãi suất tăng, I giảm.
 - **Chính sách tài khóa chủ động ≠ cơ chế tự ổn định**: chủ động do chính phủ quyết định; tự ổn định **tự động**, không cần điều chỉnh.
 - **Cân bằng ≠ tối ưu**: cân bằng có thể ở trạng thái suy thoái hoặc quá nóng.
-- **Sản lượng tiềm năng = sản lượng tự nhiên = Y\*** (cùng một khái niệm).
+- **Sản lượng tiềm năng = sản lượng tự nhiên = $Y^{\ast}$** (cùng một khái niệm).
 
 ### 🎯 Đề hỏi gì
 - **Câu ôn tập cuối bài:** tổng cầu là gì, nhân tố ảnh hưởng; tổng cung là gì, nhân tố ảnh hưởng; các thành tố của tổng cầu; thành phần đầu tư tư nhân; sản lượng tiềm năng.
 - **Bài tập vận dụng:**
   - Đúng/Sai: hộ gia đình bi quan → cả tiêu dùng và tiết kiệm đều giảm (**Sai**: C giảm, S tăng).
-  - Chính sách tài khóa khi gặp cú sốc cung bất lợi; MPC = 0,75, muốn Y tăng 1.000 tỷ → **giảm thuế ≈ 333,33 tỷ**.
+  - Chính sách tài khóa khi gặp cú sốc cung bất lợi; $\mathrm{MPC} = 0{,}75$, muốn $Y$ tăng 1.000 tỷ → **giảm thuế ≈ 333,33 tỷ**.
   - Dùng AD–AS phân tích ngắn hạn: tăng đầu tư công hạ tầng (AD phải); xuất khẩu tăng mạnh (AD phải); giá dầu thế giới tăng mạnh (AS trái, stagflation).
 - **Dạng đề thi (CTDH):**
-  - **Đúng/Sai**: độ dốc AD và 3 hiệu ứng; ASLR thẳng đứng; AD dịch chuyển dài hạn chỉ đổi P; cú sốc cung bất lợi gây stagflation; chính sách tác động AD không xử lý được cả Y và P; số nhân thuế nhỏ hơn số nhân chi tiêu; lấn át làm AD tăng ít hơn ΔG; tự ổn định.
-  - **Tính toán**: m, mT từ MPC; ΔY khi biết ΔG hoặc ΔT; ΔG hoặc ΔT cần thiết để đạt ΔY (đổi Y về Y\*).
+  - **Đúng/Sai**: độ dốc AD và 3 hiệu ứng; ASLR thẳng đứng; AD dịch chuyển dài hạn chỉ đổi P; cú sốc cung bất lợi gây stagflation; chính sách tác động AD không xử lý được cả Y và P; số nhân thuế nhỏ hơn số nhân chi tiêu; lấn át làm AD tăng ít hơn $\Delta G$; tự ổn định.
+  - **Tính toán**: $m$, $m_{T}$ từ MPC; $\Delta Y$ khi biết $\Delta G$ hoặc $\Delta T$; $\Delta G$ hoặc $\Delta T$ cần thiết để đạt $\Delta Y$ (đổi Y về $Y^{\ast}$).
   - **Vận dụng mô hình**: một sự kiện → AD hay AS dịch, hướng nào → Y, P, thất nghiệp ngắn hạn → tự điều chỉnh dài hạn → chính sách ổn định (kết hợp Bài 6 khi hỏi chính sách tiền tệ).
 
 ---
@@ -652,23 +868,52 @@
 ### Tóm tắt
 - **Tiền**: phương tiện thanh toán được mọi người **chấp nhận và sử dụng rộng rãi** khi mua hàng hóa, dịch vụ hoặc hoàn trả các khoản nợ.
 - Ngân hàng thương mại **dự trữ một phần** và cho vay phần còn lại → **tạo ra tiền**. Số tiền tạo thêm từ 1 đồng cơ sở tiền là **số nhân tiền**.
-- **Cung tiền = số nhân tiền × cơ sở tiền**. Số nhân tiền phụ thuộc **âm** vào **tỷ lệ dự trữ (rr)** và **tỷ lệ tiền mặt so với tiền gửi (cr)**.
+- **Cung tiền = số nhân tiền × cơ sở tiền**. Số nhân tiền phụ thuộc **âm** vào **tỷ lệ dự trữ ($rr$)** và **tỷ lệ tiền mặt so với tiền gửi ($cr$)**.
 - NHTW kiểm soát cung tiền bằng 3 công cụ: **nghiệp vụ thị trường mở**, **tỷ lệ dự trữ bắt buộc**, **lãi suất chiết khấu**.
 - **Lý thuyết ưa thích thanh khoản (Keynes)**: lãi suất điều chỉnh để **cân bằng cung tiền và cầu tiền**.
-- **Cơ chế chính sách tiền tệ**: **MS↑ → i↓ → I↑ → AD↑ → Y↑**. Mở rộng tiền tệ dùng **chống suy thoái**.
+- **Cơ chế chính sách tiền tệ**: **$\mathrm{MS} \uparrow \to i \downarrow \to I \uparrow \to \mathrm{AD} \uparrow \to Y \uparrow$**. Mở rộng tiền tệ dùng **chống suy thoái**.
 - Hai chính sách tiền tệ và tài khóa **phối hợp** để đạt nhiều mục tiêu cùng lúc.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Cơ sở tiền (tiền mạnh): B = Cu + R** (tiền mặt ngoài ngân hàng + dự trữ).
-- **Cung tiền: MS = Cu + D** (tiền mặt ngoài ngân hàng + tiền gửi).
-- **cr = Cu/D**: tỷ lệ tiền mặt ngoài ngân hàng so với tiền gửi. **rr = R/D**: tỷ lệ dự trữ thực tế.
-- **Số nhân tiền mM = MS/B = (cr + 1)/(cr + rr)**. **MS = mM × B**; **ΔMS = mM × ΔB**.
-- **cr = 0** (không rò rỉ tiền mặt) → **mM = 1/rr**.
-- Ví dụ bài giảng (cr = 0, rr = 10%, tiền gửi mới 1.000 đồng do NHTW phát hành):
+- **Cơ sở tiền (tiền mạnh)** (tiền mặt ngoài ngân hàng + dự trữ):
+
+$$
+B = \mathrm{Cu} + R
+$$
+
+- **Cung tiền** (tiền mặt ngoài ngân hàng + tiền gửi):
+
+$$
+\mathrm{MS} = \mathrm{Cu} + D
+$$
+
+- **$cr$**: tỷ lệ tiền mặt ngoài ngân hàng so với tiền gửi. **$rr$**: tỷ lệ dự trữ thực tế.
+
+$$
+cr = \dfrac{\mathrm{Cu} }{D}, \qquad rr = \dfrac{R}{D}
+$$
+
+- **Số nhân tiền:**
+
+$$
+\begin{aligned}
+m_{M} &= \dfrac{\mathrm{MS} }{B} = \dfrac{cr + 1}{cr + rr} \\
+\mathrm{MS} &= m_{M} \times B \\
+\Delta \mathrm{MS} &= m_{M} \times \Delta B
+\end{aligned}
+$$
+
+- **$cr = 0$** (không rò rỉ tiền mặt) → **$m_{M} = \dfrac{1}{rr}$**.
+- Ví dụ bài giảng ($cr = 0$, $rr$ = 10%, tiền gửi mới 1.000 đồng do NHTW phát hành):
   - **Ngân hàng 1**: Δdự trữ 100, Δcho vay 900 | Δtiền gửi 1.000. Cung tiền tăng **1.900** (1.000 tiền gửi + 900 tiền mặt người vay giữ).
   - **Ngân hàng 2**: Δdự trữ 90, Δcho vay 810 | Δtiền gửi 900.
-  - Tổng: 1.000 + 900 + 810 + … = **10.000** → **mM = 1/0,1 = 10**.
-- Suy ra từ định nghĩa: **D = MS/(1 + cr)**, **Cu = cr·D**, **R = rr·D**. Dùng để kiểm tra bài tính.
+  - Tổng: $1.000 + 900 + 810 + \dots$ = **10.000** → **$m_{M} = \dfrac{1}{0{,}1} = 10$**.
+- Suy ra từ định nghĩa (dùng để kiểm tra bài tính):
+
+$$
+D = \dfrac{\mathrm{MS} }{1 + cr}, \qquad \mathrm{Cu} = cr \cdot D, \qquad R = rr \cdot D
+$$
+
 - **Chi phí cơ hội giữ tiền** = lãi suất danh nghĩa. Ví dụ: tiền gửi viết séc không trả lãi, tiền gửi kỳ hạn và trái phiếu trả **8%/năm** → chi phí cơ hội giữ tiền **8%/năm**.
 
 ### Tiền và đo lường tiền ⭐⭐
@@ -686,16 +931,16 @@
 ### Cung tiền và quá trình tạo tiền ⭐⭐⭐
 - **Dự trữ 100%**: ngân hàng chỉ nhận gửi, không cho vay → **không** thay đổi cung tiền.
 - **Dự trữ một phần**: ngân hàng giữ một phần làm dự trữ, cho vay phần còn lại → mỗi lần tiền quay lại ngân hàng lại được cho vay một phần → cung tiền tăng, lượng bổ sung **giảm dần**, không vô hạn.
-- **Cung tiền tăng** khi B tăng và/hoặc mM tăng.
+- **Cung tiền tăng** khi $B$ tăng và/hoặc $m_{M}$ tăng.
 - **Cơ sở tiền**: NHTW kiểm soát cung tiền **chủ yếu qua B**. Cung tiền **tỷ lệ thuận** với B.
-- **Tỷ lệ dự trữ (rr)** do 2 nhân tố quyết định:
-  - **Tỷ lệ dự trữ bắt buộc (rrr)**: mức tối thiểu NHTW quy định.
+- **Tỷ lệ dự trữ ($rr$)** do 2 nhân tố quyết định:
+  - **Tỷ lệ dự trữ bắt buộc ($rrr$)**: mức tối thiểu NHTW quy định.
   - **Hành vi ngân hàng**: giữ thêm **dự trữ dôi ra**. Dự trữ dôi ra cao khi gửi, rút tiền **thất thường**. Lãi suất thị trường tăng → ngân hàng giữ ít dự trữ hơn (thường bỏ qua khi lập mô hình).
-  - rr giảm → ngân hàng cho vay nhiều hơn → mM tăng → MS tăng.
-- **Tỷ lệ tiền mặt so với tiền gửi (cr)**: cr thấp → gửi nhiều hơn → cho vay nhiều hơn → mM và MS tăng.
+  - $rr$ giảm → ngân hàng cho vay nhiều hơn → $m_{M}$ tăng → MS tăng.
+- **Tỷ lệ tiền mặt so với tiền gửi ($cr$)**: $cr$ thấp → gửi nhiều hơn → cho vay nhiều hơn → $m_{M}$ và MS tăng.
   - Phụ thuộc **thói quen thanh toán**, chi phí và sự thuận tiện để nhận tiền mặt.
   - Có **tính thời vụ**: rất cao vào **lễ, Tết, hội hè**.
-- ⚡ cr do **công chúng** quyết định, phần dự trữ dôi ra do **ngân hàng thương mại** quyết định → NHTW **không kiểm soát hoàn toàn** cung tiền.
+- ⚡ $cr$ do **công chúng** quyết định, phần dự trữ dôi ra do **ngân hàng thương mại** quyết định → NHTW **không kiểm soát hoàn toàn** cung tiền.
 
 ### Công cụ điều tiết cung tiền của NHTW ⭐⭐⭐
 - **Hai nhiệm vụ** của NHTW: (1) điều tiết hoạt động ngân hàng, đảm bảo hệ thống lành mạnh, là **người cho vay cuối cùng**; (2) **quan trọng hơn**: **kiểm soát lượng tiền cung ứng** (chính sách tiền tệ).
@@ -704,10 +949,10 @@
 |---|---|---|---|
 | **Nghiệp vụ thị trường mở** | NHTW **mua** chứng khoán (trái phiếu) | **B tăng** | Tăng |
 | | NHTW **bán** chứng khoán | **B giảm** | Giảm |
-| **Tỷ lệ dự trữ bắt buộc** | **Tăng** rrr | rr tăng → **mM giảm** | Giảm |
-| | Giảm rrr | mM tăng | Tăng |
-| **Lãi suất chiết khấu** | **Tăng** | Ngân hàng vay NHTW ít hơn → **B giảm**; tự giữ dự trữ cao hơn → **mM giảm** | Giảm |
-| | Giảm | B tăng, mM tăng | Tăng |
+| **Tỷ lệ dự trữ bắt buộc** | **Tăng** $rrr$ | $rr$ tăng → **$m_{M}$ giảm** | Giảm |
+| | Giảm $rrr$ | $m_{M}$ tăng | Tăng |
+| **Lãi suất chiết khấu** | **Tăng** | Ngân hàng vay NHTW ít hơn → **B giảm**; tự giữ dự trữ cao hơn → **$m_{M}$ giảm** | Giảm |
+| | Giảm | $B$ tăng, $m_{M}$ tăng | Tăng |
 
 - ⚡ Giao dịch chứng khoán **giữa tổ chức tài chính, doanh nghiệp, cá nhân** chỉ phân phối lại B, **không làm thay đổi** tổng B.
 - NHTW **rất ít khi** thay đổi rrr vì làm gián đoạn kinh doanh ngân hàng (ngân hàng bỗng thiếu dự trữ, phải từ chối cho vay).
@@ -720,26 +965,34 @@
   - **Đầu cơ**: tiền là một phần danh mục tài sản tối ưu, lợi tức danh nghĩa an toàn; bắt nguồn từ chức năng **cất trữ giá trị**.
 - **Nhân tố quyết định cầu tiền**:
   - **Lãi suất danh nghĩa**: là **chi phí cơ hội** của giữ tiền → lãi suất tăng, lượng cầu tiền **giảm** (đường Md dốc xuống).
-  - **Thu nhập danh nghĩa (P × Y)**: cầu tiền giao dịch tăng **tỷ lệ thuận**. Giá tăng gấp đôi → cần lượng tiền gấp đôi.
+  - **Thu nhập danh nghĩa ($P \times Y$)**: cầu tiền giao dịch tăng **tỷ lệ thuận**. Giá tăng gấp đôi → cần lượng tiền gấp đôi.
 - ⚡ **Lãi suất danh nghĩa**, không phải lãi suất thực tế, quyết định lượng cầu tiền.
 
 ### Cân bằng thị trường tiền tệ ⭐⭐⭐
 - Đồ thị (Hình 6.4): trục tung **lãi suất danh nghĩa i**, trục hoành **lượng tiền M**. **MS thẳng đứng** (NHTW kiểm soát, không phụ thuộc lãi suất). **Md dốc xuống**.
-- **Lãi suất cân bằng i0**: lượng cầu tiền = lượng cung tiền.
-- **i1 > i0**: lượng cầu tiền M1 < cung tiền → **dư cung tiền** → mua trái phiếu → **giá trái phiếu tăng, lãi suất giảm** về i0.
-- **i2 < i0**: lượng cầu tiền M2 > cung tiền → **dư cầu tiền** → bán trái phiếu → **giá trái phiếu giảm, lãi suất tăng** về i0.
+- **Lãi suất cân bằng $i_{0}$**: lượng cầu tiền = lượng cung tiền.
+- **$i_{1} > i_{0}$**: lượng cầu tiền $M_{1}$ < cung tiền → **dư cung tiền** → mua trái phiếu → **giá trái phiếu tăng, lãi suất giảm** về $i_{0}$.
+- **$i_{2} < i_{0}$**: lượng cầu tiền $M_{2}$ > cung tiền → **dư cầu tiền** → bán trái phiếu → **giá trái phiếu giảm, lãi suất tăng** về $i_{0}$.
 - ⚡ **Giá trái phiếu và lãi suất ngược chiều**.
+
+![Hình 6.4. Cân bằng thị trường tiền tệ](tai-lieu/hinh/h6-4-can-bang-thi-truong-tien-te.png)
+
+_Hình 6.4. Cân bằng thị trường tiền tệ_
 
 ### Cơ chế tác động của chính sách tiền tệ ⭐⭐⭐
 - **Mở rộng** (Hình 6.5, 3 đồ thị):
-  1. **Thị trường tiền tệ**: MS0 dịch **phải** tới MS1. Tại i0 dư cung tiền → mua trái phiếu → **i giảm từ i0 xuống i1**.
-  2. **Đầu tư**: đường I(r) dốc xuống. i giảm → chi phí đầu tư nhỏ, lợi nhuận kỳ vọng lớn → **I tăng từ I0 lên I1**.
-  3. **AD–AS**: I tăng → **AD dịch phải** từ AD(MS0) tới AD(MS1) → tại P0, **Y tăng từ Y0 lên Y1**.
-- **Thắt chặt**: MS0 → MS2 (trái) → **i tăng lên i2** → **I giảm xuống I2** → AD dịch trái → **Y giảm xuống Y2**.
-- **Điều kiện chính sách tiền tệ hiệu quả** (AD đổi nhiều với ΔMS cho trước):
+  1. **Thị trường tiền tệ**: $\mathrm{MS}_{0}$ dịch **phải** tới $\mathrm{MS}_{1}$. Tại $i_{0}$ dư cung tiền → mua trái phiếu → **i giảm từ $i_{0}$ xuống $i_{1}$**.
+  2. **Đầu tư**: đường $I(r)$ dốc xuống. i giảm → chi phí đầu tư nhỏ, lợi nhuận kỳ vọng lớn → **I tăng từ $I_{0}$ lên $I_{1}$**.
+  3. **AD–AS**: I tăng → **AD dịch phải** từ $\mathrm{AD}(\mathrm{MS}_{0})$ tới $\mathrm{AD}(\mathrm{MS}_{1})$ → tại $P_{0}$, **Y tăng từ $Y_{0}$ lên $Y_{1}$**.
+- **Thắt chặt**: $\mathrm{MS}_{0}$ → $\mathrm{MS}_{2}$ (trái) → **i tăng lên $i_{2}$** → **I giảm xuống $I_{2}$** → AD dịch trái → **Y giảm xuống $Y_{2}$**.
+- **Điều kiện chính sách tiền tệ hiệu quả** (AD đổi nhiều với $\Delta \mathrm{MS}$ cho trước):
   - **Đầu tư rất nhạy cảm** với lãi suất.
   - **Cầu tiền ít nhạy cảm** với lãi suất (để i thay đổi nhiều khi MS thay đổi).
-- ⚡ Bài giảng dùng ký hiệu không thống nhất: Hình 6.4 có i1 **trên** i0, Hình 6.5 có i1 **dưới** i0; phần chữ 6.4.2 viết r0, r1. Đọc theo ngữ cảnh.
+- ⚡ Bài giảng dùng ký hiệu không thống nhất: Hình 6.4 có $i_{1}$ **trên** $i_{0}$, Hình 6.5 có $i_{1}$ **dưới** $i_{0}$; phần chữ 6.4.2 viết $r_{0}$, $r_{1}$. Đọc theo ngữ cảnh.
+
+![Hình 6.5. Cơ chế tác động của chính sách tiền tệ: MS tăng → i giảm → I tăng → AD tăng](tai-lieu/hinh/h6-5-co-che-chinh-sach-tien-te.png)
+
+_Hình 6.5. Cơ chế tác động của chính sách tiền tệ: MS tăng → i giảm → I tăng → AD tăng_
 
 ### Phối hợp chính sách tiền tệ và tài khóa ⭐⭐⭐
 
@@ -753,14 +1006,14 @@
 - Lý do kết hợp: chính phủ có **đa mục tiêu** (sản lượng, lãi suất, lạm phát, cân bằng ngân sách, mục tiêu xã hội), một chính sách chỉ đạt một hoặc vài mục tiêu.
 
 ### Cặp dễ nhầm
-- **Cơ sở tiền B = Cu + R ≠ cung tiền MS = Cu + D**. Khác nhau ở **R** (dự trữ) và **D** (tiền gửi).
-- **Dự trữ R ≠ dự trữ bắt buộc**: R = dự trữ bắt buộc + **dự trữ dôi ra**. **rr ≠ rrr** (rr ≥ rrr; rr = rrr khi ngân hàng dự trữ đúng mức bắt buộc).
+- **Cơ sở tiền $B = \mathrm{Cu} + R$ ≠ cung tiền $\mathrm{MS} = \mathrm{Cu} + D$**. Khác nhau ở **R** (dự trữ) và **D** (tiền gửi).
+- **Dự trữ R ≠ dự trữ bắt buộc**: R = dự trữ bắt buộc + **dự trữ dôi ra**. **$rr \neq rrr$** ($rr \geq rrr$; $rr = rrr$ khi ngân hàng dự trữ đúng mức bắt buộc).
 - **Tiền mặt ngoài ngân hàng (Cu) ≠ tiền mặt trong két ngân hàng** (thuộc **R**).
 - **M0 ≠ M1 ≠ M2**: M1 thêm tiền gửi **không kỳ hạn**; M2 thêm tiền gửi **có kỳ hạn**.
 - **NHTW mua trái phiếu** (B tăng, MS tăng) **≠ NHTW bán trái phiếu** (B giảm). Giao dịch giữa tư nhân **không đổi B**.
 - **Lãi suất chiết khấu** (NHTW cho ngân hàng thương mại vay) **≠ lãi suất thị trường**.
 - **Lãi suất danh nghĩa** (quyết định cầu tiền, Bài 6) **≠ lãi suất thực** (quyết định cung, cầu vốn vay, Bài 3).
-- **Đi dọc Md** (i thay đổi) **≠ dịch chuyển Md** (thu nhập danh nghĩa, P × Y thay đổi).
+- **Đi dọc Md** (i thay đổi) **≠ dịch chuyển Md** (thu nhập danh nghĩa, $P \times Y$ thay đổi).
 - **Hiệu quả chính sách tiền tệ**: đầu tư **nhạy** với i → hiệu quả **cao**; cầu tiền **nhạy** với i → hiệu quả **thấp**.
 - **Tiền hàng hóa** (giá trị cố hữu) **≠ tiền pháp định** (không có giá trị cố hữu).
 
@@ -769,11 +1022,11 @@
 - **Bài tập vận dụng:**
   - Đúng/Sai: chính sách tiền tệ hiệu quả hơn khi đầu tư kém nhạy cảm với lãi suất (**Sai**).
   - Kết hợp chính sách để vừa phát triển hạ tầng vừa ổn định giá → **tài khóa mở rộng + tiền tệ thắt chặt**.
-  - Tính toán: B = 40 tỷ, cr = 30%, rr = 2% → **mM = 4,0625, MS = 162,5 tỷ**; muốn MS tăng 2 tỷ → NHTW **mua trái phiếu ≈ 0,49 tỷ**.
+  - Tính toán: $B$ = 40 tỷ, $cr$ = 30%, $rr$ = 2% → **$m_{M} = 4{,}0625$, $\mathrm{MS} = 162{,}5$ tỷ**; muốn MS tăng 2 tỷ → NHTW **mua trái phiếu ≈ 0,49 tỷ**.
 - **Dạng đề thi (CTDH):**
-  - **Đúng/Sai**: mua trái phiếu làm tăng/giảm cung tiền; tăng rrr, tăng lãi suất chiết khấu làm giảm cung tiền; cr hoặc rr tăng làm giảm số nhân tiền; NHTW kiểm soát hoàn toàn cung tiền (Sai); lãi suất thực quyết định cầu tiền (Sai); điều kiện hiệu quả chính sách tiền tệ; giá trái phiếu và lãi suất.
-  - **Tính toán**: mM, MS, D, Cu, R từ B, cr, rr; lượng trái phiếu NHTW phải mua/bán để đạt ΔMS; tác động khi rrr hoặc cr thay đổi.
-  - **Vận dụng mô hình**: thị trường tiền tệ (MS, Md dịch chuyển → i) nối với AD–AS (Bài 5); tình huống khủng hoảng ngân hàng (cr, rr tăng → mM giảm → MS giảm); chọn kết hợp tài khóa – tiền tệ cho từng mục tiêu.
+  - **Đúng/Sai**: mua trái phiếu làm tăng/giảm cung tiền; tăng $rrr$, tăng lãi suất chiết khấu làm giảm cung tiền; $cr$ hoặc $rr$ tăng làm giảm số nhân tiền; NHTW kiểm soát hoàn toàn cung tiền (Sai); lãi suất thực quyết định cầu tiền (Sai); điều kiện hiệu quả chính sách tiền tệ; giá trái phiếu và lãi suất.
+  - **Tính toán**: $m_{M}$, $\mathrm{MS}$, $D$, $\mathrm{Cu}$, $R$ từ $B$, $cr$, $rr$; lượng trái phiếu NHTW phải mua/bán để đạt $\Delta \mathrm{MS}$; tác động khi $rrr$ hoặc $cr$ thay đổi.
+  - **Vận dụng mô hình**: thị trường tiền tệ (MS, Md dịch chuyển → i) nối với AD–AS (Bài 5); tình huống khủng hoảng ngân hàng ($cr$, $rr$ tăng → $m_{M}$ giảm → MS giảm); chọn kết hợp tài khóa – tiền tệ cho từng mục tiêu.
 
 ---
 
@@ -794,43 +1047,70 @@
 - ⚡ Quan niệm "lạm phát làm ta nghèo đi vì giá hàng tăng" là **sai lầm**, vì lạm phát thường cũng làm **tăng thu nhập danh nghĩa**.
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Tỷ lệ lạm phát** thời kỳ t:
-  - **πt = (Pt − Pt−1) / Pt−1 × 100%**
-  - πt: tỷ lệ lạm phát thời kỳ t (tháng, quý, năm). Pt: mức giá thời kỳ t. Pt−1: mức giá thời kỳ trước.
+- **Tỷ lệ lạm phát** thời kỳ $t$:
+
+$$
+\pi_{t} = \dfrac{P_{t} - P_{t-1} }{P_{t-1} } \times 100\%
+$$
+
+  - $\pi_{t}$: tỷ lệ lạm phát thời kỳ $t$ (tháng, quý, năm). $P_{t}$: mức giá thời kỳ $t$. $P_{t-1}$: mức giá thời kỳ trước.
   - Mức giá đo bằng **chỉ số điều chỉnh GDP (D)** hoặc **CPI**. Để đánh giá ảnh hưởng tới **mức sống** thì **CPI** thích hợp hơn. Số liệu lạm phát công bố chính thức trên thế giới đều tính theo **CPI**.
-- **Phương trình số lượng**: **M.V = P.Y**
-  - M: lượng tiền cung ứng. V: **tốc độ chu chuyển** (số lần trung bình một tờ tiền được dùng mua hàng trong năm). P: mức giá. Y: sản lượng. **P.Y = GDP danh nghĩa**.
-  - M tăng thì phải có một trong ba: **P tăng**, **Y tăng**, hoặc **V giảm**.
-  - V tương đối ổn định → lạm phát chỉ xảy ra khi **M tăng nhanh hơn Y**. Tốc độ tăng cung tiền càng cao thì lạm phát càng cao.
-  - Dạng tốc độ tăng: **%ΔM + %ΔV ≈ %ΔP + %ΔY**, nếu V không đổi thì **π ≈ %ΔM − %ΔY**. ⚠️ Ngoài bài giảng (bài giảng chỉ nêu bằng lời, không ghi dạng này).
-- **Lãi suất thực tế = lãi suất danh nghĩa − tỷ lệ lạm phát** (gợi ý bài tập, Bài 1). Ví dụ bài tập: 7% − 5% = **2%**.
-  - ⚠️ Công thức chính xác (1 + i)/(1 + π) − 1 = 1,07/1,05 − 1 ≈ 1,9%. Ngoài bài giảng, chỉ dùng khi đề yêu cầu.
-- **Lãi suất thực tế sau thuế = (1 − t) × i − π** (ví dụ trong bài, thuế 30% tiền lãi):
-  - i = 10%, π = 5%: trước thuế 5%, sau thuế (1 − 0,3) × 10% − 5% = **2%**.
-  - π lên 10%, i điều chỉnh hoàn toàn lên 15%: trước thuế vẫn 5%, sau thuế (1 − 0,3) × 15% − 10% = **0,5%**.
+- **Phương trình số lượng:**
+
+$$
+M \cdot V = P \cdot Y
+$$
+
+  - $M$: lượng tiền cung ứng. $V$: **tốc độ chu chuyển** (số lần trung bình một tờ tiền được dùng mua hàng trong năm). $P$: mức giá. $Y$: sản lượng. **$P \cdot Y$ = GDP danh nghĩa**.
+  - $M$ tăng thì phải có một trong ba: **$P$ tăng**, **$Y$ tăng**, hoặc **$V$ giảm**.
+  - $V$ tương đối ổn định → lạm phát chỉ xảy ra khi **$M$ tăng nhanh hơn $Y$**. Tốc độ tăng cung tiền càng cao thì lạm phát càng cao.
+  - Dạng tốc độ tăng (dòng 1), nếu $V$ không đổi thì có dòng 2. ⚠️ Ngoài bài giảng (bài giảng chỉ nêu bằng lời, không ghi dạng này).
+
+$$
+\begin{aligned}
+\%\Delta M + \%\Delta V &\approx \%\Delta P + \%\Delta Y \\
+\pi &\approx \%\Delta M - \%\Delta Y
+\end{aligned}
+$$
+
+- **Lãi suất thực tế** (gợi ý bài tập, Bài 1). Ví dụ bài tập: 7% − 5% = **2%**.
+
+$$
+\text{Lãi suất thực tế} = \text{lãi suất danh nghĩa} - \text{tỷ lệ lạm phát}
+$$
+
+  - ⚠️ Công thức chính xác $\dfrac{1 + i}{1 + \pi} - 1 = \dfrac{1{,}07}{1{,}05} - 1$ ≈ 1,9%. Ngoài bài giảng, chỉ dùng khi đề yêu cầu.
+- **Lãi suất thực tế sau thuế** (ví dụ trong bài, thuế 30% tiền lãi):
+
+$$
+\text{Lãi suất thực tế sau thuế} = (1 - t) \times i - \pi
+$$
+
+  - $i$ = 10%, $\pi$ = 5%: trước thuế 5%, sau thuế $(1 - 0{,}3) \times$ 10% − 5% = **2%**.
+  - $\pi$ lên 10%, $i$ điều chỉnh hoàn toàn lên 15%: trước thuế vẫn 5%, sau thuế $(1 - 0{,}3) \times$ 15% − 10% = **0,5%**.
 - **Lãi vốn** (ví dụ cổ phiếu): mua 20, bán 50, mức giá tăng gấp đôi → lãi danh nghĩa **30** (bị đánh thuế), lãi thực tế chỉ **10** (vì phải bán 40 mới hòa vốn).
 - **Bảng 7.1** (một cú sốc ở thời kỳ 3, mức giá trước đó 100):
   - TH1: giá 100 → 200 → 100: lạm phát 100% rồi −50%, sau đó 0. Giá trở lại mức cũ.
   - TH2: giá 100 → 200 rồi đứng yên: lạm phát 100% rồi 0.
   - TH3: giá 100 → 150 → 175 → 187,5 → 193,75: lạm phát **50% → 16,7% → 7,1% → 3,3%**. Giá tăng liên tục, lạm phát **kéo dài nhưng giảm dần** (mọi người điều chỉnh một phần theo sai số dự báo).
-- **Hình 7.6** (giá năm 2010 = 100): AD thấp → điểm A (Y = 500, P = 105, U = 7%, **π = 5%**). AD cao → điểm B (Y = 600, P = 108, U = 4%, **π = 8%**).
-- **Hình 7.5** (đường Phillips minh họa): A (U = 7%, π = 2%), B (U = 4%, π = 6%).
+- **Hình 7.6** (giá năm 2010 = 100): AD thấp → điểm A ($Y = 500$, $P = 105$, $U$ = 7%, **$\pi$ = 5%**). AD cao → điểm B ($Y = 600$, $P = 108$, $U$ = 4%, **$\pi$ = 8%**).
+- **Hình 7.5** (đường Phillips minh họa): A ($U$ = 7%, $\pi$ = 2%), B ($U$ = 4%, $\pi$ = 6%).
 - Tình huống dẫn nhập: lạm phát Việt Nam 2017 theo Tổng cục Thống kê là **3,53%**.
 
 ### Nguyên nhân lạm phát trong ngắn hạn ⭐⭐⭐
 | | **Cầu kéo** | **Chi phí đẩy** | **Lạm phát ỳ** |
 |---|---|---|---|
-| Nguồn gốc | Tổng cầu tăng, nhất là khi Y đã đạt hoặc vượt Y* | Chi phí sản xuất đồng loạt tăng | Lạm phát quá khứ → kỳ vọng → tiền lương, giá cả ấn định |
+| Nguồn gốc | Tổng cầu tăng, nhất là khi Y đã đạt hoặc vượt $Y^{\ast}$ | Chi phí sản xuất đồng loạt tăng | Lạm phát quá khứ → kỳ vọng → tiền lương, giá cả ấn định |
 | Đồ thị AS-AD | **AD dịch phải** | **AS dịch lên trên, sang trái** | **AS và AD cùng dịch lên** với tốc độ như nhau |
-| Sản lượng | **Tăng** | **Giảm** | Giữ ở **Y*** |
+| Sản lượng | **Tăng** | **Giảm** | Giữ ở **$Y^{\ast}$** |
 | Thất nghiệp | Giảm | **Tăng** | Ở mức tự nhiên |
 | Mức giá | Tăng | Tăng | Tăng với tỷ lệ ổn định |
 
 - **Cầu kéo** (Hình 7.1):
   - Nguồn: tiêu dùng, đầu tư tăng đột biến (làn sóng mua sắm, nhà đầu tư lạc quan); **chi tiêu chính phủ** tăng quá mức; **nhu cầu xuất khẩu** tăng (lượng còn lại cung ứng trong nước giảm); xuất khẩu và **luồng vốn vào** trong chế độ **tỷ giá cố định** làm tăng cung tiền.
-  - Còn nhiều nguồn lực chưa dùng (AD0 → AD1): lạm phát **thấp**, sản lượng và việc làm tăng **đáng kể** → không phải vấn đề, còn có lợi.
-  - Nguồn lực đã dùng hết, AS rất dốc (AD1 → AD2): chủ yếu đẩy **lạm phát cao**, sản lượng tăng rất ít → vấn đề thực sự.
-- **Chi phí đẩy** (Hình 7.2): AS0 → AS1, cân bằng E0 → E1, giá P0 → P1, sản lượng giảm từ Y* xuống Y1.
+  - Còn nhiều nguồn lực chưa dùng ($\mathrm{AD}_{0}$ → $\mathrm{AD}_{1}$): lạm phát **thấp**, sản lượng và việc làm tăng **đáng kể** → không phải vấn đề, còn có lợi.
+  - Nguồn lực đã dùng hết, AS rất dốc ($\mathrm{AD}_{1}$ → $\mathrm{AD}_{2}$): chủ yếu đẩy **lạm phát cao**, sản lượng tăng rất ít → vấn đề thực sự.
+- **Chi phí đẩy** (Hình 7.2): $\mathrm{AS}_{0}$ → $\mathrm{AS}_{1}$, cân bằng $E_{0}$ → $E_{1}$, giá $P_{0}$ → $P_{1}$, sản lượng giảm từ $Y^{\ast}$ xuống $Y_{1}$.
   - Gọi là **lạm phát đi kèm suy thoái (stagflation)**: sản lượng giảm, cả thất nghiệp và lạm phát đều tăng.
   - **Ba loại chi phí**: **tiền lương**, **thuế gián thu**, **giá nguyên liệu nhập khẩu**.
   - Tiền lương: công đoàn đẩy lương → doanh nghiệp tăng giá → **vòng xoáy lương – giá**, nặng hơn nếu chính phủ mở rộng tiền tệ để tránh suy thoái.
@@ -838,6 +1118,18 @@
   - Nguyên liệu nhập khẩu thiết yếu: giá thế giới tăng hoặc **nội tệ giảm giá mạnh** → chi phí tăng mạnh → lạm phát bùng nổ.
   - Chính phủ phản ứng quá mạnh bằng chính sách thích ứng → lạm phát có thể mất kiểm soát (các nước công nghiệp thập niên 1970, đầu 1980).
 - **Lạm phát ỳ** (Hình 7.3): lạm phát **vừa phải**, ổn định theo thời gian, **hoàn toàn được dự tính trước**. Mọi người tính đến khi thỏa thuận các biến danh nghĩa. Ý của R. Solow: có lạm phát vì dự kiến lạm phát, và dự kiến lạm phát vì đang có nó.
+
+![Hình 7.1. Lạm phát do cầu kéo](tai-lieu/hinh/h7-1-lam-phat-cau-keo.png)
+
+_Hình 7.1. Lạm phát do cầu kéo_
+
+![Hình 7.2. Lạm phát do chi phí đẩy](tai-lieu/hinh/h7-2-lam-phat-chi-phi-day.png)
+
+_Hình 7.2. Lạm phát do chi phí đẩy_
+
+![Hình 7.3. Lạm phát ỳ](tai-lieu/hinh/h7-3-lam-phat-y.png)
+
+_Hình 7.3. Lạm phát ỳ_
 
 ### Cách tiếp cận tiền tệ (dài hạn) ⭐⭐⭐
 - Friedman: lạm phát ở đâu và bao giờ cũng là **hiện tượng tiền tệ**, chỉ xuất hiện khi **cung tiền tăng nhanh hơn sản lượng**.
@@ -857,33 +1149,45 @@
   4. **Thay đổi nghĩa vụ nộp thuế** trái ý định người làm luật: thuế đánh trên **lãi vốn danh nghĩa** và **tiền lãi danh nghĩa** → giảm lợi tức thực tế sau thuế → **không khuyến khích tiết kiệm**, không có lợi cho tăng trưởng. Giải pháp: **chỉ số trượt giá** trong hệ thống thuế.
   5. **Nhầm lẫn và bất tiện**: tiền là **đơn vị hạch toán**, lạm phát làm méo mó "thước đo" (ví dụ 1 m = 100 cm). Khó tính lợi nhuận, khó phân biệt doanh nghiệp hiệu quả với kém hiệu quả.
 - **Lạm phát không được dự tính trước** thêm một tác hại: **phân phối lại thu nhập, của cải tùy tiện**.
-  - π thực tế **>** π dự tính → lãi suất thực tế thực hiện **<** dự tính → **người đi vay lợi, người cho vay thiệt**. Ngược lại khi π thực tế < dự tính.
-  - Người có **thu nhập danh nghĩa cố định** hoặc chậm điều chỉnh bị thiệt. Hợp đồng lương dài hạn: π cao hơn dự kiến → **công nhân thiệt**. π thấp hơn dự kiến → **doanh nghiệp thiệt**.
+  - $\pi$ thực tế **>** $\pi$ dự tính → lãi suất thực tế thực hiện **<** dự tính → **người đi vay lợi, người cho vay thiệt**. Ngược lại khi $\pi$ thực tế < dự tính.
+  - Người có **thu nhập danh nghĩa cố định** hoặc chậm điều chỉnh bị thiệt. Hợp đồng lương dài hạn: $\pi$ cao hơn dự kiến → **công nhân thiệt**. $\pi$ thấp hơn dự kiến → **doanh nghiệp thiệt**.
 - Lạm phát cao thường **biến động mạnh, khó dự đoán** → rủi ro cho tiết kiệm, đầu tư dài hạn. Vì vậy **ổn định lạm phát ở mức thấp** là mục tiêu quan trọng.
 - Tóm lược bài giảng gom thành **6 tác hại**: mòn giày; thực đơn; biến động giá tương đối; gánh nặng thuế (luật thuế không có chỉ số trượt giá); nhầm lẫn, bất tiện do đơn vị hạch toán thay đổi; tái phân phối tùy tiện giữa người vay và người cho vay. Siêu lạm phát thì các chi phí này lớn; lạm phát vừa phải thì quy mô không rõ ràng.
 
 ### Đường Phillips ⭐⭐⭐
 - **Phillips (1958)**: số liệu Anh 1861–1957, tương quan **ngược chiều** giữa thất nghiệp và **tỷ lệ lạm phát tiền lương**.
 - **Samuelson và Solow** (số liệu Mỹ) gọi quan hệ **tỷ lệ nghịch giữa lạm phát và thất nghiệp** là **đường Phillips**. Lý do: thất nghiệp thấp gắn với tổng cầu cao, tổng cầu cao đẩy lương và giá tăng.
-- **Ngắn hạn**: đường Phillips **dốc xuống** (trục tung π, trục hoành U). Đây là **"thực đơn"** cho nhà hoạch định chính sách.
-  - Chính sách **mở rộng** (tăng cung tiền, tăng G, giảm thuế) → AD tăng → nền kinh tế **đi lên dọc** đường Phillips: U thấp hơn, π cao hơn.
-  - Chính sách **thắt chặt** → **đi xuống dọc** đường Phillips: U cao hơn, π thấp hơn.
-  - Chính sách quản lý tổng cầu chỉ **chọn điểm** trên đường, **không cải thiện được sự đánh đổi**. Không thể có cả U và π cùng thấp.
-- **Liên hệ AS-AD** (Hình 7.6): AD dịch chuyển → nền kinh tế đi dọc **AS ngắn hạn** dốc lên → Y cao hơn (U thấp hơn) đi kèm P cao hơn (π cao hơn).
-- **Dài hạn** (Hình 7.7): **AS dài hạn thẳng đứng** tại Y* → **đường Phillips dài hạn (PCLR) thẳng đứng** tại U*.
-  - Tăng cung tiền: AD1 → AD2, P1 → P2, Y giữ Y*. Trên PCLR: π tăng (A → B), U vẫn bằng U*.
+- **Ngắn hạn**: đường Phillips **dốc xuống** (trục tung $\pi$, trục hoành U). Đây là **"thực đơn"** cho nhà hoạch định chính sách.
+  - Chính sách **mở rộng** (tăng cung tiền, tăng G, giảm thuế) → AD tăng → nền kinh tế **đi lên dọc** đường Phillips: U thấp hơn, $\pi$ cao hơn.
+  - Chính sách **thắt chặt** → **đi xuống dọc** đường Phillips: U cao hơn, $\pi$ thấp hơn.
+  - Chính sách quản lý tổng cầu chỉ **chọn điểm** trên đường, **không cải thiện được sự đánh đổi**. Không thể có cả U và $\pi$ cùng thấp.
+- **Liên hệ AS-AD** (Hình 7.6): AD dịch chuyển → nền kinh tế đi dọc **AS ngắn hạn** dốc lên → Y cao hơn (U thấp hơn) đi kèm P cao hơn ($\pi$ cao hơn).
+- **Dài hạn** (Hình 7.7): **AS dài hạn thẳng đứng** tại $Y^{\ast}$ → **đường Phillips dài hạn (PCLR) thẳng đứng** tại $U^{\ast}$.
+  - Tăng cung tiền: $\mathrm{AD}_{1}$ → $\mathrm{AD}_{2}$, $P_{1}$ → $P_{2}$, Y giữ $Y^{\ast}$. Trên PCLR: $\pi$ tăng (A → B), U vẫn bằng $U^{\ast}$.
   - Kết luận: dài hạn **chính sách tiền tệ chỉ tác động biến danh nghĩa** (mức giá, lạm phát), **không tác động biến thực tế** (sản lượng, thất nghiệp).
+
+![Hình 7.5. Đường Phillips: A (U = 7%, lạm phát 2%), B (U = 4%, lạm phát 6%)](tai-lieu/hinh/h7-5-duong-phillips.png)
+
+_Hình 7.5. Đường Phillips: A (U = 7%, lạm phát 2%), B (U = 4%, lạm phát 6%)_
+
+![Hình 7.6. Đường Phillips và mô hình AS–AD](tai-lieu/hinh/h7-6-phillips-va-ad-as.png)
+
+_Hình 7.6. Đường Phillips và mô hình AS–AD_
+
+![Hình 7.7. Đường Phillips dài hạn thẳng đứng tại tỷ lệ thất nghiệp tự nhiên](tai-lieu/hinh/h7-7-phillips-dai-han.png)
+
+_Hình 7.7. Đường Phillips dài hạn thẳng đứng tại tỷ lệ thất nghiệp tự nhiên_
 
 ### Cặp dễ nhầm
 - **Lạm phát ≠ tăng giá một lần**: phải **tăng liên tục**. Cú sốc một lần có thể gây lạm phát nếu ảnh hưởng **kéo dài** (TH3 Bảng 7.1).
-- **Giảm phát ≠ lạm phát giảm**: giảm phát là **mức giá giảm** (π < 0). Lạm phát giảm dần (TH3: 50% → 3,3%) thì **giá vẫn tăng**.
+- **Giảm phát ≠ lạm phát giảm**: giảm phát là **mức giá giảm** ($\pi < 0$). Lạm phát giảm dần (TH3: 50% → 3,3%) thì **giá vẫn tăng**.
 - **Thu nhập danh nghĩa ≠ thu nhập thực tế**: thực tế = danh nghĩa chia mức giá chung (sức mua). Tăng lương danh nghĩa chưa chắc cải thiện đời sống.
 - **Thuế lạm phát ≠ thuế đúc tiền**: **thuế đúc tiền** là thu nhập **chính phủ** nhận được nhờ in tiền. **Thuế lạm phát** là cái **người giữ tiền** phải trả khi tiền mất giá do in tiền.
 - **Cầu kéo ≠ chi phí đẩy**: cầu kéo Y **tăng**, U giảm. Chi phí đẩy Y **giảm**, U tăng (stagflation). Cả hai P đều tăng.
-- **Lạm phát ỳ ≠ lạm phát không dự tính**: lạm phát ỳ **hoàn toàn dự tính trước**, Y ở Y*.
+- **Lạm phát ỳ ≠ lạm phát không dự tính**: lạm phát ỳ **hoàn toàn dự tính trước**, Y ở $Y^{\ast}$.
 - **Dự tính trước ≠ không dự tính trước**: chỉ loại **không dự tính** mới **phân phối lại** giữa người vay và cho vay.
-- **π thực tế > π dự tính**: người **đi vay** và **doanh nghiệp** (trả lương cố định) **lợi**. Người **cho vay**, người làm công **thiệt**.
-- **Phillips ngắn hạn ≠ dài hạn**: ngắn hạn dốc xuống (có đánh đổi). Dài hạn thẳng đứng tại U* (không đánh đổi).
+- **$\pi$ thực tế > $\pi$ dự tính**: người **đi vay** và **doanh nghiệp** (trả lương cố định) **lợi**. Người **cho vay**, người làm công **thiệt**.
+- **Phillips ngắn hạn ≠ dài hạn**: ngắn hạn dốc xuống (có đánh đổi). Dài hạn thẳng đứng tại $U^{\ast}$ (không đánh đổi).
 - **Di chuyển dọc đường Phillips** (do chính sách tổng cầu) **≠ cải thiện sự đánh đổi** (chính sách tổng cầu không làm được).
 - **CPI ≠ chỉ số điều chỉnh GDP**: lạm phát chính thức dùng **CPI** (phản ánh mức sống).
 
@@ -892,7 +1196,7 @@
 - **Bài tập vận dụng:** (1) Đúng/Sai "thu nhập thực tế tăng thì mức sống cải thiện"; (2) người Mỹ thích hàng Việt Nam hơn thì lạm phát Việt Nam ra sao; (3) lãi suất thực tế khi gửi 7%, lạm phát 5%.
 - **Dạng đề thi (CTDH):**
   - **Đúng/Sai**: định nghĩa lạm phát (tăng giá một lần, giảm phát vs lạm phát giảm), thu nhập thực tế, cầu kéo vs chi phí đẩy, ai lợi ai thiệt khi lạm phát bất ngờ, đường Phillips dài hạn, chính sách tiền tệ dài hạn chỉ tác động biến danh nghĩa.
-  - **Tính toán**: tỷ lệ lạm phát từ mức giá/CPI; lãi suất thực tế (trước và sau thuế); lãi vốn danh nghĩa vs thực tế; phương trình số lượng M.V = P.Y.
+  - **Tính toán**: tỷ lệ lạm phát từ mức giá/CPI; lãi suất thực tế (trước và sau thuế); lãi vốn danh nghĩa vs thực tế; phương trình số lượng $M \cdot V = P \cdot Y$.
   - **Vận dụng mô hình**: dùng AS-AD phân tích cú sốc gây lạm phát cầu kéo (AD dịch phải) hoặc chi phí đẩy (AS dịch trái: giá dầu, tăng lương, nội tệ mất giá); chuyển kết quả sang đường Phillips.
 
 ---
@@ -909,32 +1213,52 @@
 - Tỷ giá ảnh hưởng **cán cân thương mại**, qua đó tới **tăng trưởng** và **lạm phát**. Cần **thời gian** để tác động tới cán cân thương mại (**đường cong J**).
 
 ### Công thức và con số cần thuộc ⭐⭐⭐
-- **Tỷ giá thực tế**: **Er = En × Pf / Pd**
-  - Er: tỷ giá thực tế. En: tỷ giá danh nghĩa (số nội tệ đổi một ngoại tệ). Pf: chỉ số giá nước ngoài. Pd: chỉ số giá trong nước.
+- **Tỷ giá thực tế:**
+
+$$
+E_{r} = E_{n} \times \dfrac{P_{f} }{P_{d} }
+$$
+
+  - $E_{r}$: tỷ giá thực tế. $E_{n}$: tỷ giá danh nghĩa (số nội tệ đổi một ngoại tệ). $P_{f}$: chỉ số giá nước ngoài. $P_{d}$: chỉ số giá trong nước.
   - Ý nghĩa: tỷ lệ giá hàng nước ngoài so với giá hàng trong nước, hay **bao nhiêu hàng trong nước đổi được một hàng nước ngoài**.
-  - **Er tăng** → hàng trong nước **rẻ tương đối** → **sức cạnh tranh hàng nội tăng**.
-  - Quan trọng là **sự thay đổi** của Er theo thời gian, không phải con số cụ thể.
-  - Dạng tốc độ: **%ΔEr ≈ %ΔEn + πf − πd**. ⚠️ Ngoài bài giảng (suy ra từ công thức Er, bài giảng không ghi). Muốn Er không đổi thì **%ΔEn ≈ πd − πf**.
-- **Ví dụ áo sơ mi**: áo Việt Nam 300 nghìn VND, áo Mỹ 30 USD, En = 20.000 VND/USD → áo Mỹ quy ra 600 nghìn → **Er = 20.000 × 30 / 300.000 = 2** (2 áo Việt Nam đổi 1 áo Mỹ; áo Việt Nam cạnh tranh hơn).
+  - **$E_{r}$ tăng** → hàng trong nước **rẻ tương đối** → **sức cạnh tranh hàng nội tăng**.
+  - Quan trọng là **sự thay đổi** của $E_{r}$ theo thời gian, không phải con số cụ thể.
+  - Dạng tốc độ (dòng 1); muốn $E_{r}$ không đổi thì dòng 2. ⚠️ Ngoài bài giảng (suy ra từ công thức $E_{r}$, bài giảng không ghi).
+
+$$
+\begin{aligned}
+\%\Delta E_{r} &\approx \%\Delta E_{n} + \pi_{f} - \pi_{d} \\
+\%\Delta E_{n} &\approx \pi_{d} - \pi_{f}
+\end{aligned}
+$$
+
+- **Ví dụ áo sơ mi**: áo Việt Nam 300 nghìn VND, áo Mỹ 30 USD, $E_{n}$ = 20.000 VND/USD → áo Mỹ quy ra 600 nghìn → **$E_{r} = \dfrac{20.000 \times 30}{300.000} = 2$** (2 áo Việt Nam đổi 1 áo Mỹ; áo Việt Nam cạnh tranh hơn).
 - **Ví dụ mất giá**: áo 800 nghìn VND, tỷ giá 20 nghìn → bán tại Mỹ **40 USD**; tỷ giá 25 nghìn → **32 USD**.
 - **Tỷ giá mua, bán**: 15/01/2011 Vietcombank mua USD **21.000**, bán **21.500** VND (chênh lệch bù chi phí và tạo lợi nhuận cho ngân hàng).
 - **Cấu trúc cán cân thanh toán** (Bảng 8.1, IMF, đơn vị triệu USD):
-  - **Tài khoản vãng lai (CA)** = cán cân thương mại + dịch vụ phi nhân tố ròng + thu nhập đầu tư ròng + chuyển khoản ròng.
-  - **Tài khoản vốn (KA)** = FDI ròng + cho vay trung, dài hạn ròng + cho vay ngắn hạn ròng + đầu tư danh mục.
-  - **Cán cân tổng thể = CA + KA + sai số và bỏ sót**.
-  - **Tài khoản điều chỉnh chính thức = − cán cân tổng thể** (ghi "thay đổi tài sản ròng của NHTƯ", **dấu − là tăng**).
+  - **Tài khoản vãng lai (CA)**, **Tài khoản vốn (KA)**, **Cán cân tổng thể**, **Tài khoản điều chỉnh chính thức** (ghi "thay đổi tài sản ròng của NHTƯ", **dấu − là tăng**):
+
+$$
+\begin{aligned}
+\mathrm{CA} &= \text{cán cân thương mại} + \text{dịch vụ phi nhân tố ròng} + \text{thu nhập đầu tư ròng} + \text{chuyển khoản ròng} \\
+\mathrm{KA} &= \text{FDI ròng} + \text{cho vay trung, dài hạn ròng} + \text{cho vay ngắn hạn ròng} + \text{đầu tư danh mục} \\
+\text{Cán cân tổng thể} &= \mathrm{CA} + \mathrm{KA} + \text{sai số và bỏ sót} \\
+\text{Tài khoản điều chỉnh chính thức} &= -\,\text{cán cân tổng thể}
+\end{aligned}
+$$
+
   - "Ròng" = nhận trừ chi trả.
 - **Số liệu năm 2007** (kiểm tra lại đều khớp bảng):
-  - Cán cân thương mại: 48.561 − 58.921 = **−10.360** (thâm hụt).
-  - Dịch vụ phi nhân tố ròng: 6.030 − 6.924 = **−894**.
-  - Thu nhập đầu tư ròng: 1.093 − 3.261 = **−2.168** (Việt Nam nhận đầu tư nhiều hơn đầu tư ra).
+  - Cán cân thương mại: $48.561 - 58.921$ = **−10.360** (thâm hụt).
+  - Dịch vụ phi nhân tố ròng: $6.030 - 6.924$ = **−894**.
+  - Thu nhập đầu tư ròng: $1.093 - 3.261$ = **−2.168** (Việt Nam nhận đầu tư nhiều hơn đầu tư ra).
   - Chuyển khoản ròng: 6.180 (tư nhân) + 250 (chính thức) = **6.430**.
-  - CA = −10.360 − 894 − 2.168 + 6.430 = **−6.992**.
-  - KA = 6.550 (FDI) + 2.045 (trung, dài hạn: 3.397 giải ngân − 1.352 hoàn trả) + 2.702 (ngắn hạn: 2.623 tiền gửi + 79 tín dụng thương mại) + 6.243 (danh mục) = **17.540** → Việt Nam là **nước đi vay**.
-  - Cán cân tổng thể = −6.992 + 17.540 − 349 = **10.199** (thặng dư) → tài khoản điều chỉnh chính thức **−10.199** (dự trữ NHTƯ tăng).
+  - $\mathrm{CA} = -10.360 - 894 - 2.168 + 6.430$ = **−6.992**.
+  - $\mathrm{KA}$ = 6.550 (FDI) + 2.045 (trung, dài hạn: 3.397 giải ngân − 1.352 hoàn trả) + 2.702 (ngắn hạn: 2.623 tiền gửi + 79 tín dụng thương mại) + 6.243 (danh mục) = **17.540** → Việt Nam là **nước đi vay**.
+  - Cán cân tổng thể = $-6.992 + 17.540 - 349$ = **10.199** (thặng dư) → tài khoản điều chỉnh chính thức **−10.199** (dự trữ NHTƯ tăng).
   - Năm 2008: đầu tư danh mục **−400** (nhà đầu tư nước ngoài rút vốn).
-  - ⚠️ Một số năm khác lệch ±1 do làm tròn (ví dụ 2008: −9.238 + 9.175 − 100 = −163, bảng ghi −162).
-- **Can thiệp tỷ giá cố định** (Hình 8.3): mua ngoại tệ lượng AB → dự trữ tăng **AB**, cơ sở tiền tệ tăng **AB × Ef**.
+  - ⚠️ Một số năm khác lệch ±1 do làm tròn (ví dụ 2008: $-9.238 + 9.175 - 100 = -163$, bảng ghi −162).
+- **Can thiệp tỷ giá cố định** (Hình 8.3): mua ngoại tệ lượng AB → dự trữ tăng **AB**, cơ sở tiền tệ tăng **$AB \times E_{f}$**.
 - Tình huống dẫn nhập: 11/2/2011 NHNN điều chỉnh tỷ giá VND/USD tăng **9,3%**; FDI vào Việt Nam 2017 **35,88 tỷ USD**.
 
 ### Cán cân thanh toán ⭐⭐⭐
@@ -955,12 +1279,12 @@
 ### Tỷ giá hối đoái ⭐⭐⭐
 - **Danh nghĩa**: hai cách niêm yết là **nghịch đảo** nhau. Việt Nam và phần lớn các nước: số nội tệ / 1 ngoại tệ. Mỹ, Anh, khu vực euro: số ngoại tệ / 1 nội tệ.
 - ⚡ Với cách niêm yết VND/USD: **tỷ giá tăng = VND mất giá, USD lên giá**. Tỷ giá giảm = VND lên giá.
-- **Thực tế**: Er = En × Pf / Pd. Sức cạnh tranh hàng nội tăng khi (i) **nội tệ mất giá** (En tăng) và/hoặc (ii) **lạm phát trong nước thấp hơn nước ngoài**.
+- **Thực tế**: $E_{r} = E_{n} \times \dfrac{P_{f} }{P_{d} }$. Sức cạnh tranh hàng nội tăng khi (i) **nội tệ mất giá** ($E_{n}$ tăng) và/hoặc (ii) **lạm phát trong nước thấp hơn nước ngoài**.
 
 ### Thị trường ngoại hối và các nhân tố ảnh hưởng tỷ giá ⭐⭐⭐
-- **Đồ thị** (Hình 8.1): trục tung **tỷ giá** (giá ngoại tệ), trục hoành **lượng ngoại tệ**. Cầu ngoại tệ dốc xuống, cung ngoại tệ dốc lên. Cân bằng tại E0, Q0.
-  - Tỷ giá E1 < E0 (nội tệ lên giá) → **dư cầu ngoại tệ** → tỷ giá tăng về E0.
-  - Tỷ giá E2 > E0 (nội tệ mất giá) → **dư cung ngoại tệ** → tỷ giá giảm về E0.
+- **Đồ thị** (Hình 8.1): trục tung **tỷ giá** (giá ngoại tệ), trục hoành **lượng ngoại tệ**. Cầu ngoại tệ dốc xuống, cung ngoại tệ dốc lên. Cân bằng tại $E_{0}$, $Q_{0}$.
+  - Tỷ giá $E_{1}$ < $E_{0}$ (nội tệ lên giá) → **dư cầu ngoại tệ** → tỷ giá tăng về $E_{0}$.
+  - Tỷ giá $E_{2}$ > $E_{0}$ (nội tệ mất giá) → **dư cung ngoại tệ** → tỷ giá giảm về $E_{0}$.
 - **Cung ngoại tệ** đến từ:
   - **Xuất khẩu**: phụ thuộc thu nhập nước ngoài, giá tương đối, tỷ giá. Nội tệ mất giá → hàng Việt Nam rẻ hơn tính theo ngoại tệ. Giả định cầu nước ngoài **co giãn > 1** nên doanh thu ngoại tệ tăng → cung ngoại tệ dốc lên.
   - **Đầu tư nước ngoài vào**: FDI (quy mô thị trường, thuế, vị trí, nguồn lực), cho vay chính thức, đầu tư danh mục (tỷ suất sinh lời tương đối, rủi ro).
@@ -971,9 +1295,17 @@
   - **Nắm giữ tài sản nước ngoài**: lợi tức và rủi ro tương đối, quy định của chính phủ.
   - **NHTƯ mua ngoại tệ** → tỷ giá tăng, nội tệ giảm giá (cải thiện cán cân thương mại).
 - **Ví dụ dịch chuyển** (Hình 8.2):
-  - Đối tác suy thoái → xuất khẩu giảm → **cung USD dịch trái** → tỷ giá tăng lên E1 → **VND mất giá**.
-  - Tăng thuế nhập khẩu → nhập khẩu giảm → **cầu USD dịch trái** → tỷ giá giảm xuống E2 → **VND lên giá**.
+  - Đối tác suy thoái → xuất khẩu giảm → **cung USD dịch trái** → tỷ giá tăng lên $E_{1}$ → **VND mất giá**.
+  - Tăng thuế nhập khẩu → nhập khẩu giảm → **cầu USD dịch trái** → tỷ giá giảm xuống $E_{2}$ → **VND lên giá**.
   - Chứng khoán Việt Nam hấp dẫn, an toàn → cung USD dịch phải **và** cầu USD dịch trái → **VND lên giá** chắc chắn.
+
+![Hình 8.1. Xác định tỷ giá cân bằng](tai-lieu/hinh/h8-1-ty-gia-can-bang.png)
+
+_Hình 8.1. Xác định tỷ giá cân bằng_
+
+![Hình 8.2. Biến động tỷ giá khi cung hoặc cầu USD giảm](tai-lieu/hinh/h8-2-bien-dong-ty-gia.png)
+
+_Hình 8.2. Biến động tỷ giá khi cung hoặc cầu USD giảm_
 
 ### Các chế độ tỷ giá ⭐⭐⭐
 | | **Thả nổi hoàn toàn** | **Cố định** |
@@ -985,9 +1317,13 @@
 - Tỷ giá cố định làm mất tự chủ tiền tệ: tăng cung tiền → lạm phát, áp lực mất giá → NHTƯ phải bán ngoại tệ, mua nội tệ → cung tiền giảm trở lại. Thắt chặt → lãi suất tăng, vốn vào → NHTƯ phải mua ngoại tệ → cung tiền tăng trở lại.
 - Thả nổi: tăng cung tiền gây lạm phát nhưng nội tệ cũng mất giá → **tỷ giá thực tế, sức cạnh tranh không bị ảnh hưởng**.
 - Thả nổi: thâm hụt thương mại → dư cầu ngoại tệ → nội tệ giảm giá → X tăng, IM giảm → cán cân thương mại tự cân bằng.
-- **Can thiệp trong chế độ cố định** (Hình 8.3, trục tung E VND/USD, trục hoành lượng USD):
-  - (a) Tại Ef **dư cung ngoại tệ** (đoạn AB), không can thiệp thì tỷ giá giảm về E1. NHTƯ **mua USD, bán VND** → cầu USD dịch phải. **Dự trữ tăng** AB, **cơ sở tiền tệ tăng** AB × Ef. Nội tệ đang được **định giá quá thấp**.
-  - (b) Tại Ef **dư cầu ngoại tệ** (đoạn CD). NHTƯ **bán USD, mua VND** → cung USD dịch phải. **Dự trữ giảm**, **cơ sở tiền tệ giảm**. Nội tệ đang được **định giá quá cao**.
+- **Can thiệp trong chế độ cố định** (Hình 8.3, trục tung $E$ VND/USD, trục hoành lượng USD):
+  - (a) Tại $E_{f}$ **dư cung ngoại tệ** (đoạn AB), không can thiệp thì tỷ giá giảm về $E_{1}$. NHTƯ **mua USD, bán VND** → cầu USD dịch phải. **Dự trữ tăng** AB, **cơ sở tiền tệ tăng** $AB \times E_{f}$. Nội tệ đang được **định giá quá thấp**.
+  - (b) Tại $E_{f}$ **dư cầu ngoại tệ** (đoạn CD). NHTƯ **bán USD, mua VND** → cung USD dịch phải. **Dự trữ giảm**, **cơ sở tiền tệ giảm**. Nội tệ đang được **định giá quá cao**.
+
+![Hình 8.3. NHTW can thiệp trong chế độ tỷ giá cố định](tai-lieu/hinh/h8-3-ty-gia-co-dinh.png)
+
+_Hình 8.3. NHTW can thiệp trong chế độ tỷ giá cố định_
 
 ### Tác động của tỷ giá đến nền kinh tế ⭐⭐
 - WB và IMF thường khuyến nghị **phá giá** khi khó khăn cán cân thanh toán: hàng nhập khẩu đắt hơn trong nước, hàng xuất khẩu rẻ hơn trên thị trường quốc tế → **sức cạnh tranh tăng**.
@@ -999,10 +1335,14 @@
   3. **Điều chỉnh giá đi kèm**: nhà xuất khẩu nước ngoài giảm giá để giữ thị phần; hàng nước ngoài giảm giá cạnh tranh.
 - Kênh tổng cầu (liên hệ Bài 5): nội tệ giảm giá → **NX tăng** → **AD dịch phải**; nội tệ lên giá thì ngược lại. Kênh chi phí (liên hệ Bài 7): nội tệ giảm giá mạnh → nguyên liệu nhập khẩu đắt → **lạm phát chi phí đẩy**.
 
+![Hình 8.4. Hiệu ứng đường cong J](tai-lieu/hinh/h8-4-duong-cong-j.png)
+
+_Hình 8.4. Hiệu ứng đường cong J_
+
 ### Cặp dễ nhầm
 - **Tỷ giá tăng ≠ nội tệ lên giá**: với VND/USD, tỷ giá tăng là **VND mất giá**.
 - **Tỷ giá danh nghĩa ≠ thực tế**: danh nghĩa là tỷ lệ đổi **tiền**; thực tế là tỷ lệ đổi **hàng** (đã tính giá hai nước).
-- **Er tăng ≠ hàng nội đắt lên**: Er tăng thì hàng nội **rẻ tương đối**, cạnh tranh hơn.
+- **$E_{r}$ tăng ≠ hàng nội đắt lên**: $E_{r}$ tăng thì hàng nội **rẻ tương đối**, cạnh tranh hơn.
 - **Cán cân thương mại ≠ tài khoản vãng lai ≠ cán cân tổng thể**: thương mại chỉ là hàng hóa; vãng lai thêm dịch vụ, thu nhập đầu tư, chuyển khoản; tổng thể = vãng lai + vốn + sai số.
 - **Tài khoản vốn ≠ tài khoản điều chỉnh chính thức**: vốn là của **khu vực tư nhân** (không tính NHTƯ); điều chỉnh chính thức là của **NHTƯ**.
 - ⚡ **Dấu tài khoản điều chỉnh chính thức**: **âm = dự trữ tăng** (2007: −10.199 nghĩa là dự trữ tăng).
@@ -1018,5 +1358,5 @@
 - **Bài tập vận dụng:** (1) Đúng/Sai "thặng dư cán cân thanh toán có xu hướng khiến nội tệ mất giá"; (2) người Việt Nam thích du lịch nước ngoài hơn, tác động tỷ giá VND/USD; (3) lạm phát trong nước 4%, nước ngoài 2%, NHTƯ phải làm gì để giữ tỷ giá thực tế.
 - **Dạng đề thi (CTDH):**
   - **Đúng/Sai**: chiều của tỷ giá (tăng = nội tệ mất giá), thặng dư/thâm hụt cán cân thanh toán và dự trữ, NHTƯ mua/bán ngoại tệ, tỷ giá thực tế và sức cạnh tranh, phá giá chắc chắn cải thiện cán cân thương mại (bẫy đường cong J).
-  - **Tính toán**: tỷ giá thực tế Er = En × Pf / Pd; thay đổi En cần thiết để giữ Er; các khoản mục cán cân thanh toán (thương mại, vãng lai, vốn, tổng thể, điều chỉnh chính thức) từ bảng số liệu.
+  - **Tính toán**: tỷ giá thực tế $E_{r} = E_{n} \times \dfrac{P_{f} }{P_{d} }$; thay đổi $E_{n}$ cần thiết để giữ $E_{r}$; các khoản mục cán cân thanh toán (thương mại, vãng lai, vốn, tổng thể, điều chỉnh chính thức) từ bảng số liệu.
   - **Vận dụng mô hình**: thị trường ngoại hối (đường cung/cầu ngoại tệ dịch chuyển do xuất khẩu, nhập khẩu, thuế nhập khẩu, du lịch, FDI, kiều hối, đầu tư danh mục) → tỷ giá; can thiệp NHTƯ trong chế độ cố định; nối sang AS-AD qua NX.

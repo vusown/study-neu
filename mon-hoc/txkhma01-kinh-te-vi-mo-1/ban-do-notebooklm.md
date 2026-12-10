@@ -39,6 +39,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-6-tien-te-va-chinh-sach-tien-te.pdf` | Bài 6 — Tiền tệ và chính sách tiền tệ | Tài liệu gốc |
 | `tai-lieu/bai-7-lam-phat.pdf` | Bài 7 — Lạm phát | Tài liệu gốc |
 | `tai-lieu/bai-8-kinh-te-vi-mo-cua-nen-kinh-te-mo.pdf` | Bài 8 — Kinh tế vĩ mô của nền kinh tế mở | Tài liệu gốc |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
