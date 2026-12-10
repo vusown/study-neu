@@ -85,6 +85,9 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 - [x] [Đề mẫu 3 — Từ xa](tai-lieu/00-de-mau-3-tu-xa.docx)
 - [x] [Đề thi thật 29/11/2026 — mã 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf)
 - [x] [Đề thi thật 29/11/2026 — mã 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf)
+- [x] [Đáp án tham khảo đề 29/11/2026 — mã 26723](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf) (trung tâm luyện thi, không phải đáp án chính thức)
+- [x] [Đáp án tham khảo đề 29/11/2026 — mã 26724](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf) (trung tâm luyện thi, không phải đáp án chính thức)
+- [x] [Đáp án tham khảo đề 29/11/2026 — mã 26725](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf) (trung tâm luyện thi, không phải đáp án chính thức)
 
 **Bài giảng** (slide dạng ảnh, công thức không copy được)
 

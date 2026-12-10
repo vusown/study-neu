@@ -1,7 +1,7 @@
 # Đề thi thật — Toán cho các nhà kinh tế
 
 > **Nguồn:** ảnh chụp 2 mã đề thi ngày **29/11/2026, ca 6**, hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, **60 phút**, không dùng tài liệu: [mã 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf), [mã 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf). Cấu trúc đúng như đề cương: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**.
-> - Chưa có đáp án chính thức của trường. Bài làm mẫu dưới đây do repo tự giải, đã đối chiếu **khớp toàn bộ** (8 câu trắc nghiệm và 3 câu tự luận của cả hai mã đề) với đáp án tham khảo của một trung tâm luyện thi; bản đáp án đó ghi bản quyền nên không lưu vào repo (tiêu đề bản đáp án ghi nhầm "tuyển sinh cao học 01/02/2025"). Trình bày như bài viết tay trên giấy thi: đề bài in trong khung trích dẫn, phần chữ thường bên dưới là bài làm.
+> - Chưa có đáp án chính thức của trường. Bài làm mẫu dưới đây do repo tự giải, đã đối chiếu **khớp toàn bộ** (8 câu trắc nghiệm và 3 câu tự luận của cả hai mã đề) với đáp án tham khảo của một trung tâm luyện thi ([đáp án mã 26723](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf), [đáp án mã 26724](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf), [đáp án mã 26725](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf); tiêu đề bản đáp án ghi nhầm "tuyển sinh cao học 01/02/2025"). Trình bày như bài viết tay trên giấy thi: đề bài in trong khung trích dẫn, phần chữ thường bên dưới là bài làm.
 > - Hai mã đề **cùng dạng từng câu, chỉ đổi số** (câu 1 trắc nghiệm giống hệt nhau). Lời giải có ghi bước và lỗi hay gặp: câu 296–318 trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md).
 
 ---
@@ -222,7 +222,7 @@ Vậy hàm số đạt cực tiểu tại M(−7/8; −3/8), w_CT = w(−7/8; �
 
 ## Mã đề 26725 (chưa có ảnh đề)
 
-> Chỉ có đáp án tham khảo, chưa có ảnh đề nên phần trắc nghiệm chưa chép được câu hỏi. Đáp án trắc nghiệm 1–8: C B B C C D D C. Câu tự luận 3 giống hệt mã 26724.
+> Chỉ có [đáp án mã 26725](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf), chưa có ảnh đề nên phần trắc nghiệm chưa chép được câu hỏi. Đáp án trắc nghiệm 1–8: C B B C C D D C. Câu tự luận 3 giống hệt mã 26724.
 
 ### Phần II. Tự luận (mỗi câu 2 điểm)
 

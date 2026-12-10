@@ -30,6 +30,9 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
 | `de-thi-that.md` | Đề thi thật: nhận xét đề, đáp án từng mã đề, trỏ về số câu ngân hàng | Luyện đề, đáp án câu X của mã đề Y |
+| `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26723 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26724 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26725 | Tài liệu gốc |
 | `tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf` | Đề cương chi tiết học phần | Tài liệu gốc |
 | `tai-lieu/00-de-mau-1-tu-xa.docx` | Đề mẫu 1 — Từ xa | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-mau-2-tu-xa.docx` | Đề mẫu 2 — Từ xa | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |

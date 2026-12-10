@@ -4294,7 +4294,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 ## Đề thi thật 29/11/2026 — Mã đề 26723
 
-> Nguồn: [ảnh mã đề 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf). Hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, ca 6, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. Lời giải do repo tự giải, đã đối chiếu **khớp toàn bộ** với đáp án tham khảo của một trung tâm luyện thi (không phải đáp án chính thức của trường; bản đáp án có ghi bản quyền nên không lưu vào repo). Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
+> Nguồn: [ảnh mã đề 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf). Hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, ca 6, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. Lời giải do repo tự giải, đã đối chiếu **khớp toàn bộ** với đáp án tham khảo của một trung tâm luyện thi (không phải đáp án chính thức của trường): [đáp án mã 26723](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf), [đáp án mã 26724](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf). Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
 
 **Câu 296.** Giả sử hàm lợi ích của người tiêu dùng khi mua x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U = x^(2/3)y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: _(Đề thi 29/11/2026 — mã 26723 câu 1; mã 26724 câu 1)_
 
@@ -4565,7 +4565,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 ## Đề thi thật 29/11/2026 — Mã đề 26725 (tự luận, câu mới)
 
-> Chưa có ảnh đề mã 26725. Hai câu dưới chép từ phần tự luận trong đáp án tham khảo của trung tâm luyện thi; câu 3 trùng câu 316. Phần trắc nghiệm mới có đáp án C B B C C D D C, chưa có đề nên chưa nạp.
+> Chưa có ảnh đề mã 26725. Hai câu dưới chép từ phần tự luận trong [đáp án mã 26725](tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf) của trung tâm luyện thi; câu 3 trùng câu 316. Phần trắc nghiệm mới có đáp án C B B C C D D C, chưa có đề nên chưa nạp.
 
 **Câu 317.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (1 − 2x)²(1 + 3x)³ _(Đề thi 29/11/2026 — mã 26725 tự luận câu 1)_
 
