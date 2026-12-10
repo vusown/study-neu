@@ -165,6 +165,8 @@ def build(d):
           "| `de-cuong.md` | Tóm tắt kiến thức theo bài, mức ⭐, mục 🎯 Đề hỏi gì | Giải thích kiến thức, vì sao đáp án đúng |",
           "| `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |",
           "| `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |"]
+    if (d / "de-thi-that.md").exists():
+        L.append("| `de-thi-that.md` | Đề thi thật: nhận xét đề, đáp án từng mã đề, trỏ về số câu ngân hàng | Luyện đề, đáp án câu X của mã đề Y |")
     tl = d / "tai-lieu"
     if tl.is_dir():
         for f in sorted(tl.iterdir()):
