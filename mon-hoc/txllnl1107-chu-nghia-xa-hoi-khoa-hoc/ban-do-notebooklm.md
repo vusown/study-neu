@@ -58,15 +58,17 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** 7 bài giảng dạng text trong [`tai-lieu/`](tai-lieu/), đối chiếu với đề cương chi tiết học phần (mã `LLNL1107`) và CTDH (mã `TXLLNL1107`).
+> **Nguồn:** 7 bài giảng trong [`tai-lieu/`](tai-lieu/) (`bai-1` … `bai-7`), đối chiếu với đề cương chi tiết học phần (mã `LLNL1107`) và CTDH (mã `TXLLNL1107`). Bài giảng chỉ có chữ: ảnh trên mỗi trang là logo NEU làm hình mờ, **không có sơ đồ, hình vẽ hay công thức** — các danh sách phân cấp trong bài giảng được trình bày lại thành bảng bên dưới.
 >
-> **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra.
+> **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Căn cứ: số câu trong ngân hàng (214 câu hệ thống) và ma trận đề thi (chương 3, 4, 7 có câu Vận dụng).
 >
-> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, lấy từ LTTN hệ thống và câu ôn tập. Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
+> **Đề thi cuối kỳ:** 60 phút, 2 câu trắc nghiệm có giải thích (2đ/câu) + 2 câu tự luận (3đ/câu) — xem [README.md](README.md). Phần tự luận thường lấy từ **câu hỏi ôn tập cuối mỗi bài giảng** (ghi ở mục 🎯 từng chương).
 >
-> ⚡ là chỗ **đáp án hệ thống khác bài giảng**. Làm trên hệ thống thì theo đáp án hệ thống.
+> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, lấy từ LTTN hệ thống và câu ôn tập bài giảng. Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
 >
-> ⚠️ Đề cương chi tiết (LLNL1107) chia 7 chương thành **9 Bài/Lecture** khi luyện tập trắc nghiệm (chương 3 → Bài 3+4, chương 4 → Bài 5+6); CTDH (TXLLNL1107) gom thành **3 LTTN** (chương 1-2, 3-4, 5-7, mỗi lần 20 câu). Dưới đây đánh số theo **chương** (khớp tên file bài giảng gốc); ghi chú cách chia LTTN khi có câu hỏi thực tế.
+> ⚡ là chỗ **đáp án hệ thống khác bài giảng**. Làm trên hệ thống thì theo đáp án hệ thống. ⚠️ là ý **không có trong bài giảng** (lấy từ đáp án hệ thống), cần xác minh với giáo trình.
+>
+> ⚠️ Đề cương chi tiết (LLNL1107) chia 7 chương thành **9 Bài/Lecture** khi luyện tập trắc nghiệm (chương 3 → Bài 3+4, chương 4 → Bài 5+6); CTDH (TXLLNL1107) gom thành **3 LTTN** (chương 1-2, 3-4, 5-7, mỗi lần 20 câu). Dưới đây đánh số theo **chương** (khớp tên file bài giảng gốc).
 
 ## 3. Các phần của `ngan-hang-cau-hoi.md`
 
@@ -157,31 +159,53 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 - Chương 1: Nhập môn chủ nghĩa xã hội khoa học — ⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Hai nghĩa của CNXHKH
+  - 2. Hoàn cảnh ra đời — 2 điều kiện
+  - 3. Các giai đoạn phát triển (3 giai đoạn)
+  - 4. Đối tượng, phương pháp, ý nghĩa
   - 🎯 Đề hỏi gì
 - Chương 2: Sứ mệnh lịch sử của giai cấp công nhân — ⭐⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Khái niệm, đặc điểm GCCN
+  - 2. Nội dung sứ mệnh lịch sử
+  - 3. Điều kiện quy định sứ mệnh lịch sử
+  - 4. GCCN hiện nay
+  - 5. GCCN Việt Nam
   - 🎯 Đề hỏi gì
 - Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Chủ nghĩa xã hội
+  - 2. Thời kỳ quá độ lên CNXH
+  - 3. Quá độ lên CNXH ở Việt Nam
   - 🎯 Đề hỏi gì
 - Chương 4: Dân chủ xã hội chủ nghĩa và Nhà nước xã hội chủ nghĩa — ⭐⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Dân chủ
+  - 2. Dân chủ XHCN
+  - 3. Nhà nước XHCN
+  - 4. Dân chủ XHCN và Nhà nước pháp quyền XHCN ở Việt Nam
   - 🎯 Đề hỏi gì
-- Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐
+- Chương 5: Cơ cấu xã hội - giai cấp và liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Cơ cấu xã hội và cơ cấu xã hội - giai cấp
+  - 2. Biến đổi có tính quy luật trong TKQĐ
+  - 3. Liên minh giai cấp, tầng lớp trong TKQĐ
+  - 4. Cơ cấu xã hội - giai cấp và liên minh ở Việt Nam
   - 🎯 Đề hỏi gì
 - Chương 6: Vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Dân tộc
+  - 2. Dân tộc và quan hệ dân tộc ở Việt Nam
+  - 3. Tôn giáo
+  - 4. Quan hệ dân tộc và tôn giáo ở Việt Nam
   - 🎯 Đề hỏi gì
-- Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐
+- Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội — ⭐⭐⭐
   - Tóm tắt
-  - Khái niệm / danh sách / con số cần thuộc
+  - 1. Khái niệm
+  - 2. Vị trí của gia đình
+  - 3. Bốn chức năng cơ bản
+  - 4. Bốn cơ sở xây dựng gia đình trong TKQĐ
+  - 5. Gia đình Việt Nam trong TKQĐ
   - 🎯 Đề hỏi gì
 
 ## 6. Mục lục `cach-hoc-thuoc.md` (Cách học thuộc)

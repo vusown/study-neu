@@ -24,8 +24,8 @@
 | Chuyên cần | LTTN mỗi bài | Trắc nghiệm | Từng chương |
 
 **Ưu tiên học** (theo mức ⭐ ở [de-cuong.md](de-cuong.md)):
-1. Chương 2, 3, 4 (⭐⭐⭐)
-2. Chương 1, 5, 6, 7 (⭐⭐)
+1. Chương 2, 3, 4, 5, 7 (⭐⭐⭐; chương 5 và 7 nhiều câu nhất trong ngân hàng)
+2. Chương 1, 6 (⭐⭐)
 
 ## 2. Cách học thuộc
 
