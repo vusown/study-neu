@@ -44,6 +44,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-5-luat-hinh-su.pdf` | Bài 5 — Luật hình sự | Tài liệu gốc |
 | `tai-lieu/bai-6-phap-luat-quoc-te-slide.pdf` | Bài 6 — Pháp luật quốc tế (đọc thêm) — slide | Tài liệu gốc |
 | `tai-lieu/bai-6-phap-luat-quoc-te.pdf` | Bài 6 — Pháp luật quốc tế (đọc thêm) | Tài liệu gốc |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
@@ -166,6 +167,7 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 ## 5. Mục lục `de-cuong.md` (Đề cương)
 
+- Đề thi ra gì → đọc phần nào
 - Bài 1
   - Tóm tắt
   - Khái niệm / danh sách / con số cần thuộc

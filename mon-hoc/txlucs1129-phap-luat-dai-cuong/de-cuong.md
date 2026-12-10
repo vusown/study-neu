@@ -10,8 +10,22 @@
 >
 > File bài giảng gốc đánh số chương lệch với đề cương chi tiết (vd file dân sự tự ghi "Chương 5", slide ghi "Chương 4", CTDH lại xếp dân sự và hình sự đảo thứ tự so với đề cương chi tiết — xem bảng đối chiếu trong [README.md](README.md)). Repo đánh số 6 "Bài" theo file bài giảng.
 
+## Đề thi ra gì → đọc phần nào
+
+Đề thi tự luận 60 phút, **4 câu cố định** (6 đề mẫu: Đề 41 đến 46, file [tai-lieu/00-de-thi-mau.pdf](tai-lieu/00-de-thi-mau.pdf)). Được mang văn bản quy phạm pháp luật bản giấy.
+
+| Câu | Dạng | Đề mẫu đã ra | Đọc phần nào |
+|---|---|---|---|
+| **Câu 1 (3đ)** | Lý thuyết: phân tích khái niệm, đặc điểm, phân biệt | Chức năng Quốc hội (46); phân biệt cơ quan quyền lực với cơ quan quản lý (45); pháp nhân (44); dấu hiệu VPPL (43); QPPL và phân biệt với quy phạm xã hội (42); TNPL và căn cứ áp dụng (41) | [Bài 1](#bài-1) mục 1.2 (Quốc hội, Chính phủ, bảng quyền lực / hành chính); [Bài 2](#bài-2) mục 2 (QPPL), 3 (chủ thể, pháp nhân), 5 (VPPL, TNPL) |
+| **Câu 2 (3đ)** | Tình huống hành chính: gửi đơn khiếu nại đến đâu, làm gì để bảo vệ quyền; hoặc chịu những loại TNPL nào | Hải quan sân bay phạt bà A (46, 44, 42); Chi cục thuế truy thu (45); Chủ tịch UBND quận phạt công ty (41); công ty xả thải (43) | [Bài 3](#bài-3) mục VI (VPHC, TNHC), VII (khiếu nại, Điều 7 Luật Khiếu nại 2011), X (tố tụng hành chính); [Bài 2](#bài-2) mục 5 (4 loại TNPL); [Bài 4](#bài-4) mục 4 (BTTH ngoài hợp đồng, ô nhiễm môi trường) |
+| **Câu 3 (3đ)** | Tình huống: xác định sự kiện pháp lý, QHPL, chủ thể, mặt chủ quan (lỗi); hoặc loại TNPL + quyền khiếu nại | Lái xe B gây tai nạn (46); bác sĩ tiêm thuốc (45); ném mìn (44); hút thuốc gây cháy kho (43, 42); giáo viên bị buộc thôi việc (41) | [Bài 2](#bài-2) mục 3 (QHPL, sự kiện pháp lý), 5 (cấu thành VPPL, 4 loại lỗi); [Bài 4](#bài-4) mục 4 (pháp nhân bồi thường do người của mình gây ra); [Bài 5](#bài-5) mục 3 (lỗi, tội phạm); [Bài 3](#bài-3) mục IV, VII (kỷ luật, khiếu nại kỷ luật) |
+| **Câu 4 (1đ)** | Nhận định Đúng/Sai, giải thích | Thủ tướng có cần CTN bổ nhiệm (46); ai lập cơ quan thuộc CP (45); CTN cách chức Bộ trưởng (44); mọi việc trên lãnh thổ VN đều áp dụng luật VN (43); mọi văn bản của cơ quan NN đều là VBQPPL (42); chỉ QH quy định tội phạm, hình phạt (41) | [Bài 1](#bài-1) bảng "ai bầu, ai bổ nhiệm, ai thành lập"; [Bài 2](#bài-2) mục 6 (VBQPPL); [Bài 5](#bài-5) mục 1; [Bài 6](#bài-6) (miễn trừ, điều ước, tư pháp quốc tế) |
+
+Thứ tự ưu tiên khi ôn: **Bài 2 (mục 3, 5) → Bài 3 (mục VI, VII) → Bài 1 (mục 1.2) → Bài 4 (mục 4, pháp nhân) → Bài 5 (lỗi, tội phạm) → Bài 6**.
+
 ## Mục lục
 
+- [Đề thi ra gì → đọc phần nào](#đề-thi-ra-gì--đọc-phần-nào)
 - [Bài 1: Đại cương về nhà nước](#bài-1)
 - [Bài 2: Những vấn đề cơ bản về pháp luật](#bài-2)
 - [Bài 3: Luật hành chính](#bài-3)
@@ -94,6 +108,29 @@
   - **UBND** (Điều 114): do **HĐND cùng cấp bầu**, **cơ quan chấp hành của HĐND, cơ quan hành chính nhà nước ở địa phương**; chịu trách nhiệm trước HĐND và cơ quan hành chính cấp trên; có cơ quan chuyên môn (cấp tỉnh, huyện) chịu sự chỉ đạo, quản lý của UBND, đồng thời chịu sự chỉ đạo, kiểm tra nghiệp vụ của cơ quan quản lý ngành, lĩnh vực cấp trên.
 - **Hội đồng bầu cử quốc gia** (Điều 117) và **Kiểm toán nhà nước** (Điều 118): đều **do Quốc hội thành lập**; HĐBCQG tổ chức bầu cử ĐBQH, chỉ đạo bầu cử HĐND; KTNN hoạt động độc lập, kiểm toán tài chính, tài sản công, Tổng KTNN do Quốc hội bầu.
 
+**Sơ đồ bộ máy nhà nước** (slide 16 liệt kê các cơ quan; quan hệ bầu, thành lập lấy từ bài giảng mục 1.2.4):
+
+![Sơ đồ các cơ quan trong bộ máy nhà nước CHXHCN Việt Nam theo Hiến pháp 2013](tai-lieu/hinh/bo-may-nha-nuoc.png)
+
+_Cử tri cả nước chỉ trực tiếp bầu Quốc hội; nhân dân địa phương bầu HĐND. Các cơ quan còn lại ở trung ương đều do Quốc hội bầu hoặc thành lập; UBND do HĐND cùng cấp bầu. Bài giảng không nói ai bầu Chánh án TANDTC, Viện trưởng VKSNDTC nên sơ đồ không vẽ mũi tên tới hai cơ quan này._
+
+**Hệ thống Tòa án nhân dân** (slide 25):
+
+![Hệ thống các Tòa án nhân dân theo slide Bài 1](tai-lieu/hinh/he-thong-toa-an.png)
+
+_Theo HP 2013 và bài giảng: TANDTC, TAND cấp cao, cấp tỉnh, cấp huyện và Tòa án quân sự (trung ương, quân khu và tương đương, khu vực). Viện kiểm sát tổ chức tương ứng: VKSNDTC, cấp cao, cấp tỉnh, cấp huyện, VKS quân sự._
+
+**Bảng phân biệt hệ thống cơ quan quyền lực và hệ thống cơ quan quản lý (hành chính) nhà nước** (Đề 45 câu 1; tổng hợp từ bài giảng Bài 1 mục 1.2.4 và Bài 3 mục II):
+
+| Tiêu chí | Cơ quan quyền lực nhà nước (Quốc hội, HĐND) | Cơ quan quản lý (hành chính) nhà nước (Chính phủ, Bộ, cơ quan ngang bộ, UBND) |
+|---|---|---|
+| Cơ sở hình thành | **Do Nhân dân trực tiếp bầu**: Quốc hội do cử tri cả nước bầu; HĐND do nhân dân địa phương bầu | **Do cơ quan quyền lực lập ra**: Chính phủ do Quốc hội thành lập (QH bầu Thủ tướng, phê chuẩn PTT, Bộ trưởng); UBND do HĐND cùng cấp bầu; Bộ, cơ quan ngang bộ do QH quyết định thành lập |
+| Vị trí | QH: cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất (Đ.69); HĐND: cơ quan quyền lực nhà nước ở địa phương (Đ.113) | Chính phủ: cơ quan hành chính nhà nước cao nhất, cơ quan chấp hành của Quốc hội (Đ.94); UBND: cơ quan chấp hành của HĐND, cơ quan hành chính nhà nước ở địa phương (Đ.114) |
+| Chức năng | QH: lập hiến, lập pháp; quyết định vấn đề quan trọng; giám sát tối cao. HĐND: quyết định vấn đề của địa phương, giám sát | Thực hiện quyền **hành pháp**: quản lý hành chính nhà nước (**chấp hành, điều hành**) trên phạm vi cả nước (CP) hoặc địa phương (UBND) |
+| Quan hệ | Chịu trách nhiệm trước Nhân dân (cử tri) | Báo cáo, chịu trách nhiệm trước cơ quan quyền lực cùng cấp (CP trước QH, UBND trước HĐND) và cơ quan hành chính cấp trên |
+
+_⚠️ Chức năng của HĐND ("quyết định vấn đề của địa phương, giám sát") bài giảng không viết thành mục riêng; ý này suy ra từ vị trí "cơ quan quyền lực nhà nước ở địa phương" và các Ban của HĐND có nhiệm vụ thẩm tra, giám sát._
+
 > ⚠️ Lưu ý luật mới (không có trong bài giảng): từ 01/7/2025, theo Hiến pháp sửa đổi năm 2025 và các luật tổ chức sửa đổi, chính quyền địa phương còn 2 cấp (tỉnh, xã), bỏ cấp huyện; hệ thống Tòa án và Viện kiểm sát bỏ cấp cao và cấp huyện, lập cấp khu vực. Khi thi vẫn trình bày theo bài giảng (HP 2013), có thể ghi chú thêm.
 
 ### Khái niệm / danh sách / con số cần thuộc
@@ -165,6 +202,24 @@
   - **Quy định:** nêu cách xử sự được phép/buộc phải làm, là mệnh lệnh của nhà nước; trả lời **Được làm gì? Phải làm gì? Không được làm gì? Làm như thế nào?** Có 3 dạng: **quy định bắt buộc**, **quy định cấm đoán**, **quy định tùy nghi**.
   - **Chế tài:** biện pháp áp dụng khi chủ thể không thực hiện đúng phần quy định; trả lời **sẽ phải gánh chịu hậu quả gì?** Có **4 loại chế tài: hành chính, hình sự, dân sự, kỷ luật**.
 
+**Sơ đồ cơ cấu QPPL** (slide 8, ví dụ lấy từ bài giảng):
+
+| Bộ phận | Trả lời câu hỏi | Ví dụ trong bài giảng |
+|---|---|---|
+| **Giả định** | Ai? Khi nào? Trong điều kiện, hoàn cảnh nào? | K1 Đ108 BLHS 2015: "Công dân Việt Nam nào câu kết với nước ngoài nhằm gây nguy hại cho độc lập, chủ quyền… tiềm lực quốc phòng, an ninh" |
+| **Quy định** (bắt buộc / cấm đoán / tùy nghi) | Được làm gì? Phải làm gì? Không được làm gì? Làm như thế nào? | Bắt buộc: Đ8 BLTTHS 2015 ("phải tôn trọng và bảo vệ quyền con người…"); cấm đoán: K2 Đ160 BLDS 2015 ("không được trái với quy định của luật…"); tùy nghi: K1 Đ28 Luật HNGĐ 2014 ("có quyền lựa chọn áp dụng chế độ tài sản…") |
+| **Chế tài** (hành chính / hình sự / dân sự / kỷ luật) | Không làm đúng thì phải gánh chịu hậu quả gì? | K1 Đ108 BLHS: "thì bị phạt tù từ 12 năm đến 20 năm, tù chung thân hoặc tử hình"; K1 Đ52 Luật Viên chức 2010: "phải chịu một trong các hình thức kỷ luật: khiển trách, cảnh cáo, cách chức, buộc thôi việc" |
+
+**Phân biệt QPPL với quy phạm xã hội** (Đề 42 câu 1):
+
+| Tiêu chí | Quy phạm pháp luật | Quy phạm xã hội khác (đạo đức, phong tục, tập quán, điều lệ tổ chức…) |
+|---|---|---|
+| Con đường hình thành | Do **nhà nước ban hành hoặc thừa nhận** | Hình thành bằng **nhiều con đường khác nhau** trong đời sống |
+| Bảo đảm thực hiện | Bằng **quyền lực nhà nước** (có thể cưỡng chế) — bài giảng: "điểm khác biệt đặc thù" | ⚠️ Bằng dư luận xã hội, lương tâm, kỷ luật nội bộ tổ chức (suy luận, bài giảng không viết) |
+| Tính bắt buộc | **Bắt buộc chung**, mọi chủ thể ở vào hoàn cảnh giả định, **không có ngoại lệ** | ⚠️ Chỉ ràng buộc trong cộng đồng, tổ chức nhất định |
+| Hình thức | **Xác định về hình thức** (VBQPPL, tập quán pháp, tiền lệ pháp) | ⚠️ Thường không thành văn hoặc ghi trong điều lệ, hương ước |
+| Giống nhau | Đều là quy tắc xử sự chung, khuôn mẫu đánh giá hành vi, dùng lặp đi lặp lại | (như cột bên) |
+
 **3. Quan hệ pháp luật (QHPL) và sự kiện pháp lý**
 - **Khái niệm:** QHPL là quan hệ xã hội **được QPPL điều chỉnh**, trong đó các bên có **quyền và nghĩa vụ pháp lý** được nhà nước bảo đảm thực hiện.
 - **Đặc điểm (4):** là quan hệ xã hội đặc biệt được pháp luật điều chỉnh; mang **tính ý chí**; có **tính cụ thể, xác định**; nội dung là **quyền và nghĩa vụ pháp lý** được nhà nước bảo đảm.
@@ -197,6 +252,19 @@
   - **Mặt chủ quan:** **lỗi, động cơ, mục đích**. Lỗi: **cố ý** (cố ý trực tiếp, cố ý gián tiếp) và **vô ý** (vô ý vì quá tự tin, vô ý do cẩu thả).
 - **4 loại TNPL:** hình sự, hành chính, dân sự, kỷ luật (tương ứng 4 loại VPPL). Slide: áp dụng TNPL vừa **trừng phạt** vừa **giáo dục, cải tạo**.
 
+![Sơ đồ phân loại vi phạm pháp luật và trách nhiệm pháp lý tương ứng](tai-lieu/hinh/phan-loai-vppl.png)
+
+_Slide 17 "Phân loại vi phạm pháp luật" và mục 2.6.2.3 bài giảng. Nội dung từng loại học ở bài sau: vi phạm và trách nhiệm hành chính, kỷ luật ở Bài 3; dân sự (bồi thường thiệt hại) ở Bài 4; hình sự (tội phạm, hình phạt) ở Bài 5._
+
+**Bảng 4 yếu tố cấu thành VPPL — khung làm câu 3 "mặt chủ quan"** (bài giảng mục 2.6.2.2; định nghĩa lỗi ở Bài 5):
+
+| Yếu tố | Gồm | Câu hỏi để xác định trong tình huống |
+|---|---|---|
+| Khách thể | QHXH được pháp luật bảo vệ bị xâm hại | Hành vi xâm hại cái gì (tính mạng, sức khỏe, tài sản, trật tự quản lý…)? |
+| Mặt khách quan | Hành vi; hậu quả; quan hệ nhân quả; điều kiện, hoàn cảnh, công cụ, phương tiện | Làm gì, gây hậu quả gì, hậu quả có do hành vi đó gây ra không? |
+| Chủ thể | Cá nhân, tổ chức có năng lực trách nhiệm pháp lý | Ai làm, đủ tuổi, đủ năng lực không? |
+| Mặt chủ quan | **Lỗi** (cố ý trực tiếp / cố ý gián tiếp / vô ý vì quá tự tin / vô ý do cẩu thả), động cơ, mục đích | Có thấy trước hậu quả không? Có mong muốn hậu quả không? |
+
 **6. Hình thức pháp luật và văn bản QPPL**
 - **Khái niệm:** hình thức pháp luật là **biểu hiện ra bên ngoài**, **phương thức tồn tại** của pháp luật; còn gọi là **nguồn của pháp luật**. Slide chia: **hình thức bên trong** (liên kết QPPL, chế định, ngành luật) và **hình thức bên ngoài** (phương thức tồn tại, biểu hiện ra ngoài).
 - **3 hình thức:**
@@ -208,6 +276,10 @@
   - **6 nguyên tắc xây dựng, ban hành (Điều 5):** hợp hiến, hợp pháp, thống nhất; đúng thẩm quyền, hình thức, trình tự, thủ tục; minh bạch; khả thi, tiết kiệm, hiệu quả, kịp thời, lồng ghép bình đẳng giới, cải cách thủ tục hành chính; bảo đảm quốc phòng, an ninh, môi trường, không cản trở điều ước quốc tế; công khai, dân chủ.
   - **Hệ thống VBQPPL (Điều 4):** Hiến pháp, luật, nghị quyết QH; lệnh, quyết định CTN; nghị định CP; quyết định TTg; nghị quyết HĐTP TANDTC, thông tư Chánh án TANDTC; thông tư Viện trưởng VKSNDTC; thông tư Bộ trưởng, Thủ trưởng cơ quan ngang bộ; quyết định Tổng KTNN; nghị quyết liên tịch; thông tư liên tịch; VBQPPL của HĐND, UBND.
   - Slide: hiệu lực VBQPPL theo **thời gian, không gian, đối tượng**.
+
+![Hệ thống văn bản quy phạm pháp luật theo Điều 4 Luật Ban hành VBQPPL 2015](tai-lieu/hinh/he-thong-vbqppl.png)
+
+_Thứ tự như bài giảng liệt kê Điều 4. Bài giảng (mục hệ thống pháp luật) chỉ khẳng định Hiến pháp có hiệu lực cao nhất, luật và văn bản thấp hơn luật đều phải phù hợp Hiến pháp. Câu Đ/S Đề 42: văn bản của cơ quan nhà nước chỉ là VBQPPL khi **có chứa QPPL** và ban hành **đúng thẩm quyền, hình thức, trình tự, thủ tục**; quyết định xử phạt, quyết định kỷ luật… là văn bản áp dụng pháp luật (cá biệt), không phải VBQPPL (xem Bài 3 mục III)._
 
 **7. Hệ thống pháp luật**
 - **Khái niệm:** tổng hợp các QPPL có mối quan hệ chặt chẽ, tạo thành **chỉnh thể thống nhất**, gồm các **ngành luật/chế định pháp luật** điều chỉnh các nhóm QHXH cùng loại.
@@ -249,7 +321,7 @@
   - Đề 42 câu 3: xác định chủ thể của từng QHPL (vụ cháy kho công ty X, X yêu cầu bồi thường).
   - Đề 42 câu 4: Đ/S "Mọi văn bản do cơ quan nhà nước có thẩm quyền ban hành đều là VBQPPL" (Sai).
   - Đề 41 câu 1: khái niệm, đặc điểm TNPL; căn cứ áp dụng TNPL.
-  - Dạng chắc chắn ra: **Câu 3 (3đ) của mọi đề** là tình huống xác định sự kiện pháp lý / QHPL / chủ thể / mặt chủ quan; Câu 1 lý thuyết hay hỏi QPPL, VPPL, TNPL.
+  - Dạng chắc chắn ra: **Câu 3 (3đ) của 5/6 đề** (trừ Đề 41, câu 3 hỏi trách nhiệm kỷ luật) là tình huống xác định sự kiện pháp lý / QHPL / chủ thể / mặt chủ quan; Câu 1 lý thuyết hay hỏi QPPL, VPPL, TNPL.
 - **Câu ôn tập:** 7 câu tự luận (nguồn gốc, bản chất, đặc trưng pháp luật và phân biệt với quy phạm khác; QPPL; QHPL và chủ thể; VPPL; TNPL; hình thức pháp luật; hệ thống pháp luật); 6 câu Đúng/Sai (chế tài khác TNPL; mọi VPPL đều bị TNPL; không phải mọi cá nhân VPPL bị áp dụng hình phạt; mọi cá nhân, tổ chức làm trái pháp luật đều bị hình phạt; công dân đủ 18 tuổi có tư cách pháp nhân; không phải mọi sự việc là sự kiện pháp lý); 6 câu trắc nghiệm (cơ cấu QPPL, QHPL, năng lực chủ thể, hệ thống pháp luật, chế tài, TNPL); 5 bài tập vận dụng (TNPL của người vi phạm giao thông, phân tích QPPL, ưu và hạn chế của VBQPPL).
 - **Trắc nghiệm hệ thống (0 câu):** chưa nạp.
 
@@ -321,6 +393,14 @@
 - Đặc trưng CB,CC: quan hệ lao động với Nhà nước qua tuyển dụng, bổ nhiệm, bầu, cử; thực hiện **công vụ**, chỉ hành động trong phạm vi quyền hạn; không trực tiếp sản xuất của cải; lương từ ngân sách; **ý chí Nhà nước là yếu tố quyết định**, không được từ chối công việc được giao.
 - 5 nội dung quy chế CB,CC: công vụ và nguyên tắc công vụ; bầu cử, tuyển dụng, sử dụng; quản lý; nghĩa vụ, quyền lợi, nhiệm vụ, quyền hạn; **khen thưởng và kỷ luật**.
 - **Viên chức** (Luật Viên chức 2010): công dân Việt Nam **tuyển dụng theo vị trí việc làm**, làm việc tại **đơn vị sự nghiệp công lập** theo **chế độ hợp đồng làm việc**, lương từ **quỹ lương của đơn vị sự nghiệp công lập**.
+  - Giáo viên trường công lập (Đề 41 câu 3: cô H, trường Tiểu học X) là **viên chức**. Hình thức kỷ luật viên chức (K1 Đ52 Luật Viên chức 2010, ví dụ chế tài trong bài giảng Bài 2): **khiển trách, cảnh cáo, cách chức, buộc thôi việc** (4 hình thức; công chức có 6 hình thức, xem mục VII).
+
+| | Cán bộ | Công chức | Viên chức |
+|---|---|---|---|
+| Cách vào | **Bầu cử, phê chuẩn, bổ nhiệm** giữ chức vụ **theo nhiệm kỳ** | **Tuyển dụng, bổ nhiệm vào ngạch**, chức vụ, chức danh | **Tuyển dụng theo vị trí việc làm**, ký **hợp đồng làm việc** |
+| Nơi làm việc | Cơ quan Đảng, Nhà nước, tổ chức chính trị - xã hội (TW, tỉnh, huyện) | Cơ quan Đảng, Nhà nước, tổ chức CT-XH, quân đội, công an, bộ máy lãnh đạo đơn vị sự nghiệp công lập | **Đơn vị sự nghiệp công lập** (trường học, bệnh viện…) |
+| Lương | Ngân sách nhà nước | Ngân sách nhà nước | **Quỹ lương của đơn vị sự nghiệp công lập** |
+| Căn cứ | Đ4 Luật CB,CC 2008 | Đ4 Luật CB,CC 2008 | Đ2 Luật Viên chức 2010 |
 
 **V. Quy chế pháp lý hành chính với tổ chức xã hội, công dân, người nước ngoài, người không quốc tịch**
 - **Tổ chức xã hội**: hình thức tổ chức **tự nguyện**; tham gia quản lý **nhân danh tổ chức mình** (chỉ nhân danh Nhà nước khi được trao quyền); **tự quản** theo điều lệ; bảo vệ quyền lợi thành viên. Gồm: tổ chức chính trị (**duy nhất: Đảng Cộng sản Việt Nam**), tổ chức chính trị - xã hội (Mặt trận Tổ quốc, Tổng Liên đoàn lao động, Đoàn Thanh niên, Hội Phụ nữ, Hội Nông dân, Hội Cựu chiến binh), tổ chức chính trị xã hội - nghề nghiệp, xã hội - nghề nghiệp, tổ chức khác.
@@ -337,7 +417,7 @@
 - **Hình thức xử lý** (4 nhóm): (1) **xử phạt vi phạm hành chính** (Đ21-27); (2) **biện pháp khắc phục hậu quả** (Đ28-37); (3) **biện pháp xử lý hành chính khác** (Đ89-96); (4) **biện pháp ngăn chặn và bảo đảm xử lý** (Đ119-132).
   - Khoản 3 Điều 21: mỗi vi phạm chỉ bị **một hình thức xử phạt chính**, có thể **một hoặc nhiều hình thức bổ sung**; hình thức bổ sung chỉ áp dụng **kèm** hình thức chính.
   - Khoản 2 Điều 28: ngoài xử phạt, có thể bị áp dụng một hoặc nhiều biện pháp khắc phục hậu quả.
-- **Đối tượng bị xử phạt** (Điều 5): người **từ 14 đến dưới 16 tuổi**: chỉ bị xử phạt về vi phạm **do cố ý**, **không bị phạt tiền**; người **từ đủ 16 tuổi**: mọi vi phạm; **16 đến dưới 18** bị phạt tiền thì **không quá 1/2** mức của người thành niên (không có tiền thì cha mẹ, người giám hộ nộp thay); **tổ chức**: mọi vi phạm, sau đó xác định cá nhân có lỗi; **cá nhân, tổ chức nước ngoài** vi phạm trên lãnh thổ, vùng đặc quyền kinh tế, thềm lục địa Việt Nam bị xử phạt theo pháp luật Việt Nam (trừ điều ước quốc tế có quy định khác).
+- **Đối tượng bị xử phạt** (Điều 5): người **từ 14 đến dưới 16 tuổi**: chỉ bị xử phạt về vi phạm **do cố ý**, **không bị phạt tiền** (K2 Đ134); người **từ đủ 16 tuổi**: mọi vi phạm; **16 đến dưới 18** bị phạt tiền thì **không quá 1/2** mức của người thành niên (không có tiền thì cha mẹ, người giám hộ nộp thay); **tổ chức**: mọi vi phạm, sau đó xác định cá nhân có lỗi; **cá nhân, tổ chức nước ngoài** vi phạm trên lãnh thổ, vùng đặc quyền kinh tế, thềm lục địa Việt Nam bị xử phạt theo pháp luật Việt Nam (trừ điều ước quốc tế có quy định khác).
 - **Thủ tục xử phạt**: **không lập biên bản** (Đ56): cảnh cáo hoặc phạt tiền **đến 250.000đ (cá nhân), 500.000đ (tổ chức)**, ra quyết định tại chỗ; nếu phát hiện bằng phương tiện kỹ thuật thì phải lập biên bản. **Có lập biên bản** (Đ57, 58): các trường hợp còn lại, lập hồ sơ (biên bản, quyết định, tài liệu, đánh bút lục).
 
 **VII. Khiếu nại, tố cáo**
@@ -350,6 +430,20 @@
   - Đặc điểm: chỉ **công dân nhân danh cá nhân**; đối tượng là hành vi vi phạm pháp luật của **mọi** chủ thể; **không vì lợi ích bản thân**.
   - Xử lý đơn: thuộc thẩm quyền thì thụ lý; không thuộc thì chuyển trong **10 ngày**; tố cáo tội phạm thì chuyển cơ quan tiến hành tố tụng.
   - Thời hạn giải quyết **không quá 60 ngày**, phức tạp **không quá 90 ngày** kể từ thụ lý; giải quyết không đúng thì tố cáo lên cấp trên trực tiếp.
+
+**Sơ đồ đường đi của đơn khiếu nại** (slide 35, Điều 7 Luật Khiếu nại 2011 — khung trả lời Câu 2):
+
+| Bước | Gửi cho ai | Ví dụ đề mẫu |
+|---|---|---|
+| Khiếu nại **lần 1** | **Người đã ra quyết định hành chính** hoặc cơ quan có người có hành vi hành chính | Bà A gửi Chi cục trưởng Chi cục Hải quan sân bay N; Công ty Tân Phát gửi Chi cục trưởng Chi cục thuế quận H; Công ty A gửi Chủ tịch UBND quận T |
+| Không được giải quyết / không đồng ý | **Khiếu nại lần 2** lên **cấp trên trực tiếp** của người đã giải quyết lần 1 **hoặc khởi kiện vụ án hành chính** tại Tòa án | Cục trưởng Cục Hải quan TP H (cấp trên trực tiếp của Chi cục); Cục trưởng Cục thuế TP Hà Nội; Chủ tịch UBND TP Hà Nội (vận dụng Điều 7, đáp án gợi ý, đề không cho sẵn) |
+| Không đồng ý lần 2 | **Khởi kiện vụ án hành chính** tại Tòa án | |
+
+| | Khiếu nại | Tố cáo |
+|---|---|---|
+| Ai có quyền | Công dân, cơ quan, tổ chức, CB,CC | Chỉ **công dân** (nhân danh cá nhân) |
+| Đối tượng | QĐHC, HVHC, quyết định kỷ luật CB,CC | **Hành vi vi phạm pháp luật** của bất kỳ cơ quan, tổ chức, cá nhân nào |
+| Mục đích | Bảo vệ quyền, lợi ích hợp pháp **của mình** | Bảo vệ lợi ích Nhà nước, xã hội, người khác (**không vì lợi ích bản thân**) |
 
 **VIII. Thực hành tiết kiệm, chống lãng phí** (Luật 2013; Điều 56 HP 2013)
 - **Tiết kiệm**: giảm hao phí vốn, tài sản, lao động, thời gian, tài nguyên mà **vẫn đạt mục tiêu**; với lĩnh vực có định mức: dùng **thấp hơn định mức** mà đạt mục tiêu, hoặc đúng định mức mà **vượt mục tiêu**.
@@ -369,6 +463,12 @@
 - **Thẩm quyền**: Đ30; **sơ thẩm 2 cấp**: **Tòa án cấp huyện (Đ31)** và **Tòa án cấp tỉnh (Đ32)**. Vừa có đơn khiếu nại vừa có đơn khởi kiện (Đ33): Tòa yêu cầu **người khởi kiện lựa chọn**; chọn Tòa thì Tòa thụ lý, yêu cầu chuyển hồ sơ khiếu nại; chọn khiếu nại thì Tòa trả lại đơn. Chuyển vụ án (Đ34), nhập, tách vụ án (Đ35).
 - **Các giai đoạn**: khởi kiện và thụ lý (Đ115-129, phải nộp **tạm ứng án phí**, gửi đúng Tòa có thẩm quyền); đối thoại và chuẩn bị xét xử (Đ130-147); sơ thẩm (Đ148-197, công khai; bản án có hiệu lực khi hết hạn kháng cáo, kháng nghị); phúc thẩm (Đ203-244; sơ thẩm cấp huyện thì phúc thẩm **Tòa hành chính TAND cấp tỉnh**; sơ thẩm cấp tỉnh thì phúc thẩm **Tòa phúc thẩm TANDTC**; phúc thẩm **có hiệu lực ngay**); thủ tục rút gọn (Đ245-253); **giám đốc thẩm** (vi phạm nghiêm trọng thủ tục; quyết định không phù hợp tình tiết khách quan; sai lầm nghiêm trọng áp dụng pháp luật) và **tái thẩm** (tình tiết mới; lời khai, giám định, dịch sai hoặc giả mạo chứng cứ; người tiến hành tố tụng cố ý làm sai lệch hồ sơ; bản án, quyết định làm căn cứ bị hủy) (Đ254-286).
 - ⚠️ Lưu ý luật mới (không có trong bài giảng): từ 01/7/2025 không còn đơn vị hành chính cấp huyện (chính quyền địa phương 2 cấp: tỉnh và xã) và Tòa án nhân dân cấp huyện được thay bằng Tòa án nhân dân khu vực. Khi thi vẫn trả lời theo bài giảng.
+
+![Các bước giải quyết vụ án hành chính, dân sự, hình sự theo slide](tai-lieu/hinh/thu-tuc-to-tung.png)
+
+_Hàng trên là sơ đồ slide 39 Bài 3 (thủ tục giải quyết vụ án hành chính); hai hàng dưới vẽ cùng kiểu để so sánh với tố tụng dân sự (slide 47 Bài 4) và tố tụng hình sự (slide 23 Bài 5). Điểm khác: tố tụng hình sự có **khởi tố, điều tra, truy tố** trước khi xét xử (do cơ quan điều tra, Viện kiểm sát tiến hành); tố tụng hành chính, dân sự bắt đầu bằng **đơn khởi kiện** của đương sự._
+
+**Cơ quan hành chính ra quyết định bị khiếu nại** (slide 15 và mục II): cơ quan hiến định là Chính phủ; Bộ, cơ quan ngang bộ; UBND các cấp; cơ quan lập theo luật, văn bản dưới luật là tổng cục, cục, vụ, viện, sở, phòng, ban. Người đứng đầu cơ quan đã ra QĐHC là người giải quyết khiếu nại lần đầu (Điều 7 Luật Khiếu nại 2011).
 
 ### Khái niệm / danh sách / con số cần thuộc
 - **4** nhóm đối tượng điều chỉnh; phương pháp **mệnh lệnh** (hành chính).
@@ -481,6 +581,7 @@
   - **15 đến dưới 18**: **tự bồi thường** bằng tài sản của mình, thiếu thì cha mẹ bù;
   - có người giám hộ: dùng tài sản người được giám hộ, thiếu thì người giám hộ bù (không lỗi thì không phải bù);
   - nhiều người cùng gây: **liên đới**, theo mức độ lỗi, không xác định được thì chia đều.
+  - Slide 27 xếp thành 5 nhóm chủ thể: **pháp nhân**; người **từ đủ 18 tuổi**; người **chưa đủ 15 tuổi**; người **từ đủ 15 đến chưa đủ 18 tuổi**; người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi (có người giám hộ).
 - **Trường hợp cụ thể** (Điều 594 đến 608): vượt quá phòng vệ chính đáng, tình thế cấp thiết; dùng chất kích thích; **người của pháp nhân** gây ra khi thực hiện nhiệm vụ (pháp nhân bồi thường rồi đòi hoàn trả, Điều 597); người thi hành công vụ (Nhà nước bồi thường, Điều 598); người dưới 15 tuổi, mất NLHVDS khi trường học, bệnh viện quản lý (Điều 599); người làm công, học nghề (Điều 600); **nguồn nguy hiểm cao độ** (phương tiện giao thông cơ giới, tải điện, nhà máy, vũ khí, chất nổ, chất độc, thú dữ...: bồi thường **cả khi không có lỗi**, Điều 601); **ô nhiễm môi trường** (bồi thường cả khi không có lỗi, Điều 602); súc vật, cây cối, nhà cửa, công trình (Điều 603 đến 605); xâm phạm thi thể, mồ mả (Điều 606, 607); vi phạm quyền lợi người tiêu dùng (Điều 608).
 
 **5. Pháp luật thừa kế (mục 5.5)**
@@ -500,6 +601,24 @@
 - **Diện thừa kế**: quan hệ **hôn nhân, huyết thống, nuôi dưỡng**. Nguyên tắc: **cùng hàng hưởng bằng nhau**; hàng sau chỉ hưởng khi **không còn ai ở hàng trước** (chết, không có quyền hưởng, bị truất quyền, từ chối).
 - **Thừa kế thế vị** (Điều 652): con chết trước hoặc cùng lúc với người để lại di sản thì **cháu** hưởng phần cha/mẹ cháu lẽ ra được hưởng; cháu cũng chết trước thì **chắt** hưởng. Nhiều cháu (chắt) thì chia đều phần đó.
 - **Thứ tự thanh toán** (Điều 658, trước khi chia): mai táng → cấp dưỡng còn thiếu → bảo quản di sản → trợ cấp người sống nương nhờ → tiền công lao động → bồi thường thiệt hại → thuế, khoản nộp ngân sách → nợ khác → tiền phạt → chi phí khác.
+
+**Sơ đồ hàng thừa kế** (bài giảng mục 5.5.3.2, slide 39; thế vị: slide 40, Điều 652):
+
+![Sơ đồ ba hàng thừa kế theo pháp luật và thừa kế thế vị](tai-lieu/hinh/hang-thua-ke.png)
+
+_Màu xanh dương: hàng 1; xanh lá: hàng 2; cam: hàng 3. "Cháu ruột" xuất hiện ở hai hàng: cháu gọi người chết là ông, bà thuộc hàng 2; cháu gọi người chết là bác, chú, cậu, cô, dì thuộc hàng 3. Thế vị chỉ đi theo đường thẳng xuống (cháu thay con, chắt thay cháu)._
+
+**Công thức chia** (tổng hợp từ nguyên tắc "cùng hàng hưởng bằng nhau" và quy định 2/3 suất):
+
+$$
+\text{1 suất thừa kế theo pháp luật} = \frac{\text{di sản (sau khi thanh toán nghĩa vụ)} }{\text{số người cùng hàng được hưởng} }
+$$
+
+$$
+\text{Phần tối thiểu của người không phụ thuộc di chúc} = \frac{2}{3} \times \text{1 suất}
+$$
+
+_Khi tính "1 suất" để lấy 2/3, giả định **toàn bộ di sản chia theo pháp luật** (bài giảng: "nếu di sản được chia theo pháp luật"). Cháu thế vị không tính là một suất riêng: các cháu chia đều suất của cha/mẹ mình. ⚠️ Bài giảng không có bài tập chia thừa kế có số liệu; công thức trên chỉ là cách viết gọn quy định._
 
 **6. Luật tố tụng dân sự (mục 5.6)**
 - **Vụ việc dân sự** = **vụ án dân sự** (có tranh chấp) + **việc dân sự** (không tranh chấp, chỉ yêu cầu công nhận/không công nhận sự kiện pháp lý). Tố tụng dân sự: khởi kiện, lập hồ sơ, hòa giải, sơ thẩm, phúc thẩm, xét lại bản án đã có hiệu lực.
@@ -566,6 +685,13 @@
   - Phạm tội ngoài lãnh thổ VN: công dân VN (nguyên tắc quốc tịch); người không quốc tịch thường trú ở VN (K1 Đ6); người nước ngoài nếu tội phạm được quy định trong điều ước quốc tế VN tham gia (vd tội phá hoại hòa bình, chống loài người, tội phạm chiến tranh, lính đánh thuê, Chương XXVI).
 - **Hiệu lực theo thời gian, hồi tố:** nguyên tắc **không hồi tố** điều luật bất lợi cho người phạm tội (tội mới, hình phạt nặng hơn, tình tiết tăng nặng mới, hạn chế án treo, miễn TNHS...); **được hồi tố** điều luật có lợi (không phải chịu TNHS, hình phạt nhẹ hơn, được án treo...) (K2, K3 Đ7 BLHS 2015).
 
+**Sơ đồ slide 2 — ranh giới tội phạm với vi phạm khác:**
+
+| Vi phạm | Mức nguy hiểm cho xã hội | Biện pháp xử lý |
+|---|---|---|
+| Vi phạm hành chính, dân sự… | **Nguy hiểm ít** | Biện pháp hành chính, luật dân sự… (Bài 3, Bài 4) |
+| Tội phạm | **Nguy hiểm lớn** | Biện pháp hình sự (hình phạt) |
+
 **2. Tội phạm**
 - **Khái niệm (K1 Đ8 BLHS 2015):** hành vi **nguy hiểm cho xã hội**, được **quy định trong BLHS**, do **người có năng lực TNHS hoặc pháp nhân thương mại** thực hiện **cố ý hoặc vô ý**, xâm phạm các quan hệ xã hội được luật hình sự bảo vệ và theo BLHS phải bị xử lý hình sự.
 - **4 dấu hiệu (đặc điểm) của tội phạm:**
@@ -597,6 +723,7 @@
     - **Vô ý do cẩu thả:** **không thấy trước** hậu quả, mặc dù **phải thấy trước và có thể thấy trước**.
     - ⚠️ Bài giảng ghi phần nhận thức là "ý trí" và phần mong muốn là "lý trí"; cách gọi thông dụng ngược lại: **lý trí = nhận thức**, **ý chí = mong muốn**. Bài giảng cũng ghi nhầm điều luật (cố ý ghi Đ11, vô ý ghi Đ12); đúng là **lỗi cố ý Đ10, lỗi vô ý Đ11** BLHS 2015 (bài giảng cũng ghi đúng như vậy ở mục dấu hiệu có lỗi).
 - **Các giai đoạn thực hiện tội phạm** (chỉ có trong slide): các mức độ thực hiện **tội phạm cố ý**: **chuẩn bị phạm tội**, **phạm tội chưa đạt**, **tội phạm hoàn thành**.
+  - Sơ đồ mũi tên slide 8: Chuẩn bị phạm tội (CBPT) → Phạm tội chưa đạt (PTCĐ) → Tội phạm hoàn thành (TPHT).
 - **Đồng phạm (K1 Đ17):** **hai người trở lên cố ý cùng thực hiện một tội phạm**. 2 dấu hiệu: khách quan (từ 2 người trở lên cùng tham gia), chủ quan (cùng cố ý). 4 loại người đồng phạm:
   - **Người thực hành:** trực tiếp thực hiện tội phạm (kể cả lợi dụng, sử dụng người khác).
   - **Người tổ chức:** chủ mưu, cầm đầu, chỉ huy.
@@ -611,6 +738,29 @@
   - **Rủi ro trong nghiên cứu, thử nghiệm, áp dụng tiến bộ KH-KT, công nghệ (Đ25):** được phép, tuân thủ quy trình, áp dụng đủ biện pháp phòng ngừa.
   - **Thi hành mệnh lệnh của người chỉ huy, cấp trên** trong lực lượng vũ trang (bài giảng ghi Đ25; ⚠️ đúng là **Đ26** BLHS 2015): đã báo cáo đủ quy trình mà người ra lệnh vẫn yêu cầu thì người thi hành không chịu TNHS, **người ra mệnh lệnh** chịu TNHS.
 - **Trách nhiệm hình sự** (slide): trách nhiệm mà người phạm tội phải chịu những hậu quả pháp lý bất lợi về hành vi phạm tội của mình.
+
+**Bảng phân biệt 4 loại lỗi** (dùng cho câu 3 "mặt chủ quan"; Đ10, Đ11 BLHS 2015):
+
+| Loại lỗi | Nhận thức hành vi nguy hiểm? | Thấy trước hậu quả? | Thái độ với hậu quả | Đề mẫu tương tự |
+|---|---|---|---|---|
+| Cố ý trực tiếp | Nhận thức rõ | Thấy trước | **Mong muốn** hậu quả xảy ra | A ném mìn vào nhà B vì mâu thuẫn (Đề 44); bác sĩ A tiêm thuốc chống chỉ định cho B vì mâu thuẫn (Đề 45) |
+| Cố ý gián tiếp | Nhận thức rõ | Thấy trước hậu quả **có thể** xảy ra | Không mong muốn nhưng **có ý thức để mặc** | |
+| Vô ý vì quá tự tin | | Thấy trước **có thể** xảy ra | **Cho rằng sẽ không xảy ra hoặc ngăn ngừa được** | Lái xe B không làm chủ tốc độ gây tai nạn (Đề 46) |
+| Vô ý do cẩu thả | | **Không thấy trước** | Dù **phải thấy trước và có thể thấy trước** | A hút thuốc làm tàn rơi gây cháy kho (Đề 43, 42) |
+
+_Cột "Đề mẫu tương tự" là đáp án gợi ý, đề không cho sẵn loại lỗi. ⚠️ Đề 44: thương tích của người nhà B có thể lập luận là cố ý gián tiếp nếu A chỉ nhắm phá nhà; Đề 46, 43, 42: nếu người vi phạm không thấy trước hậu quả thì là vô ý do cẩu thả, nếu đã thấy trước nhưng cho rằng không xảy ra thì là vô ý vì quá tự tin (cùng cách xếp như ngân hàng câu hỏi). Khi làm bài, nêu rõ căn cứ chọn loại lỗi._
+
+**Hình phạt chính đối với cá nhân** (slide 12 đến 19, bài giảng mục 5.3.2.1):
+
+| Hình phạt | Điều BLHS 2015 | Nội dung, mức |
+|---|---|---|
+| Cảnh cáo | Đ34 | Khiển trách công khai của Nhà nước do Tòa án áp dụng; tội ít nghiêm trọng, nhiều tình tiết giảm nhẹ, chưa đến mức miễn hình phạt |
+| Phạt tiền | | Nộp khoản tiền sung công quỹ; **không thấp hơn 1.000.000 đồng** |
+| Cải tạo không giam giữ | Đ36 | **06 tháng đến 03 năm**; tội ít nghiêm trọng, nghiêm trọng, có nơi làm việc ổn định hoặc nơi cư trú rõ ràng |
+| Trục xuất | Đ37 | Buộc **người nước ngoài** rời lãnh thổ VN; là hình phạt chính hoặc bổ sung |
+| Tù có thời hạn | Đ38 | **03 tháng đến 20 năm** (một tội); 1 ngày tạm giữ, tạm giam = 1 ngày tù |
+| Tù chung thân | Đ39 | Không thời hạn; tội đặc biệt nghiêm trọng; **không áp dụng với người dưới 18 tuổi** |
+| Tử hình | Đ40 | Hình phạt đặc biệt; không áp dụng với người dưới 18 tuổi khi phạm tội, phụ nữ có thai, nuôi con dưới 36 tháng, người đủ 75 tuổi trở lên |
 
 **4. Hình phạt và biện pháp tư pháp**
 - **Khái niệm (Đ30):** biện pháp cưỡng chế **nghiêm khắc nhất** của Nhà nước, **quy định trong BLHS**, do **Tòa án** quyết định áp dụng đối với người hoặc PNTM phạm tội nhằm **tước bỏ hoặc hạn chế** quyền, lợi ích của họ.
