@@ -1,6 +1,6 @@
 # Ngân hàng câu hỏi theo chủ đề — Toán cho các nhà kinh tế
 
-> Gồm đúng 295 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các dạng bài giống nhau cùng lúc.
+> Gồm đúng 316 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các dạng bài giống nhau cùng lúc.
 > - Mỗi chủ đề mở đầu bằng 🔑 **Ghi nhớ**: công thức, các bước giải và bẫy của cả nhóm câu.
 > - _(câu N)_ là số câu trong file ngân hàng gốc. Lời giải theo bài giảng; câu trắc nghiệm hệ thống theo **đáp án hệ thống**. ⚡ là câu có bẫy hoặc slide in nhầm, ❌ là câu từng làm sai.
 > - Số viết theo kiểu bài giảng: dấu chấm thập phân, dấu phẩy phân cách nghìn.
@@ -8,24 +8,24 @@
 
 ## Mục lục
 
-- [Bài 1 — Hàm số và giới hạn](#bài-1--hàm-số-và-giới-hạn) — 24 câu
-- [Bài 2 — Đạo hàm và vi phân của hàm số (Phần 1)](#bài-2--đạo-hàm-và-vi-phân-của-hàm-số-phần-1) — 26 câu
-- [Bài 3 — Đạo hàm và vi phân của hàm số (Phần 2)](#bài-3--đạo-hàm-và-vi-phân-của-hàm-số-phần-2) — 28 câu
-- [Bài 4 — Một số ứng dụng của đạo hàm (Phần 1)](#bài-4--một-số-ứng-dụng-của-đạo-hàm-phần-1) — 25 câu
+- [Bài 1 — Hàm số và giới hạn](#bài-1--hàm-số-và-giới-hạn) — 26 câu
+- [Bài 2 — Đạo hàm và vi phân của hàm số (Phần 1)](#bài-2--đạo-hàm-và-vi-phân-của-hàm-số-phần-1) — 28 câu
+- [Bài 3 — Đạo hàm và vi phân của hàm số (Phần 2)](#bài-3--đạo-hàm-và-vi-phân-của-hàm-số-phần-2) — 30 câu
+- [Bài 4 — Một số ứng dụng của đạo hàm (Phần 1)](#bài-4--một-số-ứng-dụng-của-đạo-hàm-phần-1) — 29 câu
 - [Bài 5 — Một số ứng dụng của đạo hàm (Phần 2)](#bài-5--một-số-ứng-dụng-của-đạo-hàm-phần-2) — 21 câu
-- [Bài 6 — Phép toán tích phân (Phần 1)](#bài-6--phép-toán-tích-phân-phần-1) — 51 câu
+- [Bài 6 — Phép toán tích phân (Phần 1)](#bài-6--phép-toán-tích-phân-phần-1) — 53 câu
 - [Bài 7 — Phép toán tích phân (Phần 2)](#bài-7--phép-toán-tích-phân-phần-2) — 25 câu
-- [Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)](#bài-8--một-số-chủ-đề-tích-phân-chọn-lọc-phần-1) — 6 câu
+- [Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)](#bài-8--một-số-chủ-đề-tích-phân-chọn-lọc-phần-1) — 8 câu
 - [Bài 9 — Một số chủ đề tích phân chọn lọc (Phần 2)](#bài-9--một-số-chủ-đề-tích-phân-chọn-lọc-phần-2) — 20 câu
-- [Bài 10 — Hàm số nhiều biến và đạo hàm riêng](#bài-10--hàm-số-nhiều-biến-và-đạo-hàm-riêng) — 29 câu
-- [Bài 11 — Cực trị của hàm số nhiều biến (Phần 1)](#bài-11--cực-trị-của-hàm-số-nhiều-biến-phần-1) — 19 câu
+- [Bài 10 — Hàm số nhiều biến và đạo hàm riêng](#bài-10--hàm-số-nhiều-biến-và-đạo-hàm-riêng) — 32 câu
+- [Bài 11 — Cực trị của hàm số nhiều biến (Phần 1)](#bài-11--cực-trị-của-hàm-số-nhiều-biến-phần-1) — 23 câu
 - [Bài 12 — Cực trị của hàm số nhiều biến (Phần 2)](#bài-12--cực-trị-của-hàm-số-nhiều-biến-phần-2) — 21 câu
 
 ---
 
 ## Bài 1 — Hàm số và giới hạn
 
-### 1.1. Tập xác định, giá trị của hàm và hàm hợp (5 câu)
+### 1.1. Tập xác định, giá trị của hàm và hàm hợp (7 câu)
 
 > 🔑 **Ghi nhớ:** **Tập xác định** = mọi x làm biểu thức có nghĩa: ⚠️ mẫu ≠ 0, dưới căn bậc chẵn ≥ 0. Mẫu luôn dương (như x² + 4) thì bỏ qua. **Giá trị f(a):** thay x = a vào **từng chỗ** có x. **Hàm nhiều công thức:** xét a thuộc khoảng nào rồi mới thay. **Hàm hợp f[g(x)]:** thay **toàn bộ** u bằng g(x) rồi khai triển; thứ tự khác thì kết quả khác. ⚡ Biến t "năm sau kể từ 1/1/2000" thì t = 7.5 là **1/7/2007** (0.5 năm = 6 tháng). Kết quả: D = (−∞; 3/2], f(1) = 1/5; S(2) = 4.7, S(7.5) = 124.5; f[g(x)] = x² + 5x + 5, g[f(u)] = u² + 3u + 2. Hàm xác định từng khúc: xét t thuộc nhánh nào mới thay số (năm 2020, t = 10 > 5 → dùng nhánh 2, S = 60).
 
@@ -91,6 +91,31 @@
 > 2. Khai triển: 0.5·10 + 0.5·0.1t² + 1 = 5 + 0.05t² + 1.
 > 3. Kết quả: **c(t) = 0.05t² + 6**.
 > 4. ⚡ Phương án nhiễu: quên nhân 0.5 vào 0.1t² (ra 0.5t² + 6); cộng nhầm 5 + 1 thành 11 thay vì 6 (c(t) = 0.05t² + 11).
+
+**Câu 6.** _(câu 299)_ Cho f(x) = x² + 3x − 2 và g(x) = x + 1. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 29/11/2026 — mã 26723 câu 4)_
+
+- A. x² − 5x + 1
+- **B. x² + 5x + 2** ✅
+- C. x² + 5x − 1
+- D. x² − 3x + 1
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f(g(x)) = f(x + 1): thay x bằng (x + 1) trong f.
+> 2. (x + 1)² + 3(x + 1) − 2 = x² + 2x + 1 + 3x + 3 − 2.
+> 3. **Kết quả: x² + 5x + 2.**
+> 4. ⚡ Lỗi hay gặp: quên số 1 trong (x + 1)² = x² + 2x + 1 (ra x² + 5x + 1) hoặc tính g(f(x)) = x² + 3x − 1.
+
+**Câu 7.** _(câu 309)_ Cho f(x) = x² − 3x + 1 và g(x) = x − 1. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 29/11/2026 — mã 26724 câu 4)_
+
+- A. x² − 3x + 1
+- B. x² + x − 1
+- **C. x² − 5x + 5** ✅
+- D. x² − x − 1
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f(x − 1) = (x − 1)² − 3(x − 1) + 1 = x² − 2x + 1 − 3x + 3 + 1.
+> 2. **Kết quả: x² − 5x + 5.**
+> 3. ⚡ Lỗi hay gặp: −3(x − 1) thành −3x − 3 (sai dấu), hoặc chọn A là chính f(x).
 
 ### 1.2. Hàm doanh thu, chi phí, lợi nhuận và lập mô hình (6 câu)
 
@@ -530,7 +555,7 @@
 > 3. **Kết quả: ≈ 0.53 triệu người/năm.**
 > 4. ⚡ Lỗi hay gặp: quên bình phương mẫu số (t+5)² khi dùng quy tắc thương.
 
-### 2.2. Quy tắc lũy thừa, tổng, tích, thương (6 câu)
+### 2.2. Quy tắc lũy thừa, tổng, tích, thương (8 câu)
 
 > 🔑 **Ghi nhớ:** **(xⁿ)' = n·xⁿ⁻¹** với mọi n thực: đổi căn và phân số sang lũy thừa trước (−7/√x = −7x⁻¹ᐟ²). Hằng số → 0; hằng số nhân giữ nguyên; tổng thì đạo hàm từng hạng tử. **Tích (f·g)' = f'·g + f·g'**. **Thương (f/g)' = (f'·g − f·g')/g²**. Doanh thu R(t) = x(t)·p(t) dùng quy tắc tích; R'(t) < 0 là doanh thu đang giảm. ⚡ (f·g)' ≠ f'·g'; mẫu thương là g² ((2x)² = 4x²); số mũ âm giảm 1 (x⁻⁷ → −7x⁻⁸); đơn vị x trăm đơn vị × p đô la ⇒ R trăm đô la. Kết quả: (7/2)x⁻³ᐟ²; 10x⁴ + 21x⁻⁸; 6x − 5; (2x² − 14)/(4x²); R'(4) = −14 (giảm 1,400 đô la/tháng). ⚡ Giá bán p(x) = K/(ax² + b) (dạng hàm hợp mũ âm): p'(x) = −K·2ax/(ax²+b)², dấu luôn ngược dấu x (x > 0 thì giá đang giảm). Đạo hàm cấp hai trước khi thay số: f(t) = t(2t−1)² phải khai triển thành đa thức (4t³−4t²+t) rồi mới đạo hàm hai lần, f''(t) = 24t − 8.
 
@@ -627,6 +652,30 @@
 > 2. Với x = 5 > 0, mẫu (0.3x² + 2)² luôn dương ⇒ p'(5) < 0.
 > 3. p'(5) < 0 nghĩa là **giá bán đang giảm** khi mức sản xuất tăng.
 > 4. ⚡ Phương án nhiễu: nhầm dấu khi đạo hàm hàm hợp mũ âm (quên dấu trừ).
+
+**Câu 7.** _(câu 301)_ Giá trị đạo hàm của hàm số f(x) = e^(4x)(x − 2) tại x = 0 là: _(Đề thi 29/11/2026 — mã 26723 câu 6)_
+
+- A. −8
+- B. −11
+- C. −3
+- **D. −7** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Quy tắc tích: f'(x) = 4e^(4x)(x − 2) + e^(4x) = e^(4x)(4x − 7).
+> 2. Tại x = 0: f'(0) = e⁰ · (−7) = **−7**.
+> 3. ⚡ Lỗi hay gặp: quên số hạng thứ hai e^(4x) của quy tắc tích (ra −8).
+
+**Câu 8.** _(câu 311)_ Giá trị đạo hàm của hàm số f(x) = e^(2x)(x − 3) tại x = 0 là: _(Đề thi 29/11/2026 — mã 26724 câu 6)_
+
+- A. −7
+- **B. −5** ✅
+- C. −3
+- D. 5
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 2e^(2x)(x − 3) + e^(2x) = e^(2x)(2x − 5).
+> 2. Tại x = 0: f'(0) = **−5**.
+> 3. ⚡ Lỗi hay gặp: tính f(0) = −3 thay vì f'(0); quên số hạng e^(2x) (ra −6).
 
 ### 2.3. Đạo hàm của hàm hợp (6 câu)
 
@@ -798,7 +847,7 @@
 
 ## Bài 3 — Đạo hàm và vi phân của hàm số (Phần 2)
 
-### 3.1. Phân tích cận biên: chi phí, doanh thu, lợi nhuận cận biên (8 câu)
+### 3.1. Phân tích cận biên: chi phí, doanh thu, lợi nhuận cận biên (10 câu)
 
 > 🔑 **Ghi nhớ:** C'(x₀) ≈ C(x₀ + 1) − C(x₀) = chi phí sản xuất **đơn vị thứ x₀ + 1**; tương tự R'(x₀) ≈ R(x₀ + 1) − R(x₀), P'(x₀) ≈ P(x₀ + 1) − P(x₀). Các bước: (1) lập R(x) = x·p(x) nếu đề cho giá; (2) đạo hàm từng hạng tử ra MC, MR, MP; (3) đơn vị thứ k → x₀ = k − 1; (4) "ước tính" = đạo hàm tại x₀, "thực tế" = hiệu hai giá trị hàm. P'(x₀) > 0 → tăng sản xuất, P'(x₀) < 0 → giảm sản xuất. ⚡ Đơn vị thứ 37 dùng x₀ = 36; MR là đạo hàm của doanh thu, không phải của giá. Số đáng nhớ: Ví dụ 1 C'(36) = 12, thực tế 12.13; R'(36) = 1, thực tế 0.67. Ví dụ 2 P'(10) = 25.35, P'(80) = −31. Hệ thống: chi phí đơn vị thứ 31 từ C(x) = x³/3+2x²+10 ⇒ C'(30) = 1,020; doanh thu cận biên từ cầu p(x) = (5+8x)/(4+x) (R = x·p(x), quy tắc thương) ⇒ R'(x) = (8x²+64x+20)/(4+x)². ⚡ Chi phí **thực tế** đơn vị thứ 100 là C(100) − C(99) (= 83.432), khác với ước tính bằng cận biên. Doanh thu cận biên từ cầu p(x) = (5+8x)/(4+x): R(x) = x·p(x), dùng quy tắc thương ra R'(x) = (8x²+64x+20)/(4+x)². Hệ thống: C(x)=x³/3+x²+50 ⟹ C'(10)=120 ước tính chi phí SP thứ 11; phân biệt "chi phí thực tế" C(50)−C(49)=57.103 với chi phí cận biên ước tính C'(x).
 
@@ -929,6 +978,31 @@
 > 3. C(50) − C(49) = 10250 − 10192.897 = 57.103.
 > 4. **Kết quả: 57.103 đô-la.**
 > 5. ⚡ Lỗi hay gặp: dùng C'(49) hoặc C'(50) (chi phí cận biên ước tính) thay vì hiệu C(50)−C(49) (chi phí thực tế) — đề hỏi rõ "chi phí thực tế".
+
+**Câu 9.** _(câu 300)_ Cho hàm sản xuất ngắn hạn Q = 20√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 100 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26723 câu 5)_
+
+- A. 1.5
+- B. 2
+- C. 0.5
+- **D. 1** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Sản phẩm hiện vật cận biên của lao động: MPL = Q'(L) = 20 · 1/(2√L) = 10/√L.
+> 2. Tại L = 100: MPL = 10/√100 = 10/10 = **1**.
+> 3. Ý nghĩa: tăng thêm 1 đơn vị lao động từ mức 100 thì sản lượng tăng thêm khoảng 1 đơn vị.
+> 4. ⚡ Lỗi hay gặp: quên hệ số 1/2 khi đạo hàm √L (ra 2).
+
+**Câu 10.** _(câu 310)_ Cho hàm sản xuất ngắn hạn Q = 48√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 144 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26724 câu 5)_
+
+- A. 1.5
+- B. 2.5
+- C. 1
+- **D. 2** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. MPL = Q'(L) = 48/(2√L) = 24/√L.
+> 2. Tại L = 144: MPL = 24/12 = **2**.
+> 3. ⚡ Lỗi hay gặp: quên hệ số 1/2 (ra 4) hoặc tính sản phẩm bình quân Q/L = 48·12/144 = 4.
 
 ### 3.2. Xấp xỉ bằng số gia, thay đổi phần trăm và vi phân (8 câu)
 
@@ -1196,7 +1270,7 @@
 
 ## Bài 4 — Một số ứng dụng của đạo hàm (Phần 1)
 
-### 4.1. Khoảng tăng, giảm của hàm số (6 câu)
+### 4.1. Khoảng tăng, giảm của hàm số (8 câu)
 
 > 🔑 **Ghi nhớ:** f'(x) > 0 trên khoảng → f **tăng**; f'(x) < 0 → f **giảm**. Các bước: (1) tìm tập xác định; (2) tính f', tìm x₀ có f'(x₀) = 0 hoặc f' không liên tục (kể cả điểm ngoài tập xác định như mẫu bằng 0), đánh dấu trên trục số; (3) mỗi khoảng con chọn một số c, tính f'(c) để lấy dấu; (4) kết luận khoảng tăng, giảm. Hàm phân thức dùng **quy tắc thương** (u/v)' = (u'v − uv')/v². ⚡ Điểm ngoài tập xác định (x = 3) chỉ để chia khoảng, không viết "giảm trên (0; 6)" gộp qua x = 3. Số đáng nhớ: Ví dụ 1 f'(x) = x(x − 6)/(x − 3)², tăng trên (−∞; 0) và (6; +∞), giảm trên (0; 3) và (3; 6). ⚡ y = e^(−2x)/(x − 5): đạo hàm y' = e^(−2x)(9 − 2x)/(x − 5)² dương khi x < 9/2 — về lý thuyết hàm tăng trên toàn bộ (−∞; 9/2), nhưng **hệ thống chốt đáp án là khoảng hẹp hơn (1; 9/2)** (chưa lý giải được cận dưới 1 bằng tính toán thuần tuý, có thể đề gốc thiếu điều kiện miền; khi làm bài cứ theo đáp án hệ thống). Số tới hạn của y = e^(−3x)/(4 − x) là x = 11/3 (tử số 3x − 11 = 0, không lấy x = 4 vì đó là điểm hàm không xác định). Hệ thống: y=x³−3x+2 giảm trên (−1,1). Hệ thống: đọc đồ thị f có cực tiểu rồi cực đại ⟹ f' phải đổi dấu hai lần (âm–dương–âm dạng parabol úp), không thể là đồ thị luôn không âm.
 
@@ -1281,7 +1355,33 @@
 
 ![Minh hoạ f(x) có cực tiểu rồi cực đại, và f'(x) tương ứng dạng âm-dương-âm](tai-lieu/hinh/lttn-dao-ham-tu-do-thi.png)
 
-### 4.2. Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng (10 câu)
+**Câu 7.** _(câu 302)_ Hàm số f(x) = 4x² + 12x − 5 đơn điệu giảm miền: _(Đề thi 29/11/2026 — mã 26723 câu 7)_
+
+- A. (−3, 1)
+- B. (−2, 3)
+- C. (1, +∞)
+- **D. (−∞, −3/2)** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 8x + 12.
+> 2. Hàm giảm khi f'(x) < 0 ⟺ 8x + 12 < 0 ⟺ x < −3/2.
+> 3. **Kết quả: hàm giảm trên (−∞, −3/2).** Các khoảng A, B, C đều chứa điểm x > −3/2 nên sai.
+> 4. ⚡ Lỗi hay gặp: giải f'(x) > 0 (khoảng tăng) thay vì f'(x) < 0.
+
+**Câu 8.** _(câu 312)_ Hàm số f(x) = 2x² − 8x + 5 đơn điệu giảm trên khoảng: _(Đề thi 29/11/2026 — mã 26724 câu 7)_
+
+- A. (0, 4)
+- B. (1, 3)
+- **C. (−2, −1)** ✅
+- D. (3, 5)
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 4x − 8 < 0 ⟺ x < 2: hàm giảm trên (−∞, 2).
+> 2. Chỉ khoảng (−2, −1) nằm trọn trong (−∞, 2). Các khoảng (0, 4), (1, 3), (3, 5) đều chứa điểm x > 2.
+> 3. **Kết quả: (−2, −1).**
+> 4. ⚡ Lỗi hay gặp: chọn khoảng chứa đỉnh x = 2 như (1, 3) vì thấy "gần đỉnh".
+
+### 4.2. Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng (12 câu)
 
 > 🔑 **Ghi nhớ:** **Số tới hạn** c thuộc tập xác định, f'(c) = 0 hoặc f'(c) không tồn tại; **điểm tới hạn** là (c, f(c)). Cực trị chỉ xảy ra tại điểm tới hạn. Các bước: (1) tập xác định; (2) giải f' = 0, loại nghiệm ngoài tập xác định; (3) tính f(c) ra tọa độ điểm tới hạn; (4) xét dấu f' trên các khoảng; (5) f' đổi + → − là **cực đại**, − → + là **cực tiểu**, không đổi dấu là không cực trị. ⚡ Slide Ví dụ 2 ghi f'(−2) = −64 (in nhầm), đúng là −48. Số đáng nhớ: Ví dụ 2 A(−1, 1), C(1, 1) cực tiểu, B(0, 3) cực đại; Ví dụ 3 R'(t) = −63(t − 7)(t + 9)/(t² + 63)², doanh thu tối đa tại t = 7 tuần, R(7) = 3.5 triệu đô-la. ⚡ Hàm y = (2x − 1)³(x + 2)² có vẻ 3 số tới hạn (x = 1/2, −2, −1) nhưng chỉ **2 cực trị tương đối**: tại x = 1/2 nhân tử (2x − 1)² là luỹ thừa chẵn nên đạo hàm **không đổi dấu** qua đó, không phải cực trị. Hệ thống: y=(3x−2)⁴(x+1)³ chỉ có 2 cực trị (nghiệm x=−1 số mũ chẵn không đổi dấu, loại); y'=(2x−1)³(x+3)²(x−2)⁴eˣ⁺¹ chỉ có 1 cực tiểu (tại x=1/2).
 
@@ -1426,6 +1526,42 @@
 > 3. Tại x = 1/2: (2x−1)³ đổi dấu từ âm sang dương ⟹ cực tiểu. Tại x = −3 và x = 2: số mũ chẵn, không đổi dấu ⟹ không phải cực trị.
 > 4. **Kết quả: có 1 điểm cực tiểu tương đối** (tại x = 1/2).
 > 5. ⚡ Lỗi hay gặp: đếm luôn các nghiệm có số mũ chẵn (x=−3, x=2) là điểm cực trị.
+
+**Câu 11.** _(câu 304)_ Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (−5x + 2)³(2x − 5)² _(Đề thi 29/11/2026 — mã 26723 tự luận câu 1)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm (quy tắc tích + hàm hợp):** y' = 3(−5x+2)²·(−5)·(2x−5)² + (−5x+2)³·2(2x−5)·2.
+> - **Đặt nhân tử chung (−5x+2)²(2x−5):** y' = (−5x+2)²(2x−5)[−15(2x−5) + 4(−5x+2)] = (−5x+2)²(2x−5)(83 − 50x).
+> - **Điểm tới hạn:** y' = 0 ⟺ x = 2/5, x = 83/50 (= 1.66), x = 5/2.
+> - **Xét dấu:** (−5x+2)² ≥ 0 nên dấu y' là dấu của (2x−5)(83−50x):
+>   - x < 83/50: (2x−5) < 0, (83−50x) > 0 ⇒ y' < 0 (x = 2/5 làm y' = 0 nhưng **không đổi dấu**).
+>   - 83/50 < x < 5/2: cả hai thừa số âm ⇒ y' > 0.
+>   - x > 5/2: (2x−5) > 0, (83−50x) < 0 ⇒ y' < 0.
+> - **Kết luận khoảng:** hàm **giảm** trên (−∞; 83/50) và (5/2; +∞), **tăng** trên (83/50; 5/2).
+> - **Cực trị:**
+>   - **Cực tiểu tại x = 83/50:** −5x+2 = −63/10, 2x−5 = −42/25 ⇒ y_CT = (−63/10)³·(−42/25)² = −441082908/625000 ≈ **−705.73**.
+>   - **Cực đại tại x = 5/2:** y_CĐ = 0.
+>   - x = 2/5 **không phải cực trị** (y' không đổi dấu qua nghiệm kép).
+> - ⚡ **Lỗi hay gặp:** kết luận x = 2/5 là cực trị chỉ vì y'(2/5) = 0; khai triển cả đa thức bậc 5 thay vì đặt nhân tử chung.
+
+**Câu 12.** _(câu 314)_ Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm:** y' = 2(2x−1)·2·(1−3x)³ + (2x−1)²·3(1−3x)²·(−3).
+> - **Đặt nhân tử chung (2x−1)(1−3x)²:** y' = (2x−1)(1−3x)²[4(1−3x) − 9(2x−1)] = (2x−1)(1−3x)²(13 − 30x).
+> - **Điểm tới hạn:** x = 1/3, x = 13/30, x = 1/2 (theo thứ tự 1/3 < 13/30 < 1/2).
+> - **Xét dấu:** (1−3x)² ≥ 0 nên dấu y' là dấu của (2x−1)(13−30x):
+>   - x < 13/30: (2x−1) < 0, (13−30x) > 0 ⇒ y' < 0 (qua x = 1/3 **không đổi dấu**).
+>   - 13/30 < x < 1/2: cả hai thừa số âm ⇒ y' > 0.
+>   - x > 1/2: (2x−1) > 0, (13−30x) < 0 ⇒ y' < 0.
+> - **Kết luận khoảng:** hàm **giảm** trên (−∞; 13/30) và (1/2; +∞), **tăng** trên (13/30; 1/2).
+> - **Cực trị:**
+>   - **Cực tiểu tại x = 13/30:** 2x−1 = −2/15, 1−3x = −3/10 ⇒ y_CT = (4/225)·(−27/1000) = **−3/6250** (= −0.00048).
+>   - **Cực đại tại x = 1/2:** y_CĐ = 0.
+>   - x = 1/3 không phải cực trị.
+> - ⚡ **Lỗi hay gặp:** quên hệ số −3 khi đạo hàm (1−3x)³; coi x = 1/3 là cực trị.
 
 ### 4.3. Tính lõm và điểm uốn (8 câu)
 
@@ -2274,7 +2410,7 @@
 > 3. **Kết quả: p(x) = −100√(21+x²) + 520.**
 > 4. ⚡ Lỗi hay gặp: quên hệ số 1/2 khi đổi biến x dx=du/2; tính sai √25=5 rồi nhân nhầm hệ số 100.
 
-### 6.4. Tích phân xác định, định lý cơ bản, diện tích (20 câu)
+### 6.4. Tích phân xác định, định lý cơ bản, diện tích (22 câu)
 
 > 🔑 **Ghi nhớ:** **∫ₐᵇ f(x) dx = F(b) − F(a)** (định lý cơ bản của giải tích). f ≥ 0 ⟹ **diện tích** dưới đường cong S = ∫ₐᵇ f(x) dx. Tính chất: nhân hằng số, tổng/hiệu, ∫ₐᵃ = 0, đổi cận đổi dấu, **phân đoạn** ∫ₐᵇ = ∫ₐᶜ + ∫_c^b. Đổi biến: cách 1 tìm nguyên hàm theo x rồi thay cận; cách 2 **đổi cận** sang u. Kết quả: Ví dụ 7 S = **1.25 ⟹ 12,500 ft²**; Ví dụ 8 S = **10**; Ví dụ 9 **5/3 − 1/e**, **ln 4 − 21 ≈ −19.6137**; Ví dụ 10 **18**, **−4**; Ví dụ 11 **15**, **≈ −0.721**. ⚡ Đơn vị trăm feet ⟹ nhân 100 × 100; tích phân xác định có thể **âm**; cách 2 mà không đổi cận là sai. Hệ thống: diện tích dưới f(x)=√x(x+2) trên [0,1] = 26/15; ∫₋₁³f(x)dx khi biết ∫₋₁⁶=3 và ∫₃⁶=7 ⟹ tách cận: ∫₋₁³ = 3−7 = **−4**; ∫₁²(e^(−3x)+1/√x)dx = ae^(−3)+be^(−6)+2√2−2 ⟹ a+b = 1/3−1/3 = **0**. Hệ thống: ∫₀² √(4−x²)dx là diện tích 1/4 hình tròn bán kính 2 = **π**; diện tích giới hạn bởi y=xe^(−x²) và y=0 (hàm lẻ, hai miền đối xứng) = 2∫₀^∞xe^(−x²)dx = **1** (không phải 0 — tích phân có dấu từ −∞ đến +∞ mới triệt tiêu); F(x)=(1/x²)∫₄ˣ[4t²−2F'(t)]dt ⟹ F'(4) = 32/9 (dùng G(4)=0 và đạo hàm thương). Hệ thống: diện tích dưới f(x)=√x·(x+3) trên [0,4] = 28.8 (=144/5, khai triển thành x^(3/2)+3x^(1/2) trước khi lấy nguyên hàm); tính chất cộng ∫₀⁸=∫₀⁵+∫₅⁸. Hệ thống: ∫_α^β x|x|dx với α<0<β bằng (1/3)(α³+β³) (tách tại 0, đổi dấu x|x|=−x² khi x<0). Hệ thống: ∫_{−1}^6 f=3, ∫₃^6 f=7 ⟹ ∫_{−1}^3 f=−4 (tính chất cộng); diện tích dưới √x(x+2) trên [0,1] = 26/15; tính chất ∫(f+g)dx=∫f dx+∫g dx=M+N luôn đúng, còn tích/thương thì KHÔNG phân phối qua dấu tích phân.
 
@@ -2559,6 +2695,31 @@
 > 2. Các đẳng thức còn lại (tích, nghịch đảo, thương) **không** có tính chất tuyến tính tương tự — tích phân của một tích/thương không bằng tích/thương của các tích phân.
 > 3. **Kết quả: đáp án a.**
 > 4. ⚡ Lỗi hay gặp: ngộ nhận tích phân cũng "phân phối" qua phép nhân/chia như qua phép cộng.
+
+**Câu 21.** _(câu 303)_ Biết rằng tích phân ∫₁ᵃ (−3/x²) dx = 3 với a là một giá trị dương. Khi đó, a có giá trị là: _(Đề thi 29/11/2026 — mã 26723 câu 8)_
+
+- A. 2/3
+- B. 2/5
+- **C. 1/2** ✅
+- D. 3/4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Nguyên hàm: ∫ −3/x² dx = 3/x (vì (3/x)' = −3/x²).
+> 2. ∫₁ᵃ (−3/x²) dx = 3/a − 3/1 = 3/a − 3.
+> 3. Giải 3/a − 3 = 3 ⟺ 3/a = 6 ⟺ **a = 1/2**.
+> 4. ⚡ Lỗi hay gặp: lấy nguyên hàm sai dấu (−3/x), ra phương trình 3 − 3/a = 3 vô nghiệm.
+
+**Câu 22.** _(câu 313)_ Biết rằng tích phân ∫₁ᵃ (−3/x²) dx = 2 với a là một giá trị dương. Khi đó, a có giá trị là: _(Đề thi 29/11/2026 — mã 26724 câu 8)_
+
+- A. 2/5
+- B. 1/2
+- **C. 3/5** ✅
+- D. 3/4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. ∫₁ᵃ (−3/x²) dx = [3/x]₁ᵃ = 3/a − 3.
+> 2. Giải 3/a − 3 = 2 ⟺ 3/a = 5 ⟺ **a = 3/5**.
+> 3. ⚡ Cùng dạng mã 26723 câu 8 (vế phải 3 ⇒ a = 1/2).
 
 ### 6.5. Thay đổi ròng (8 câu)
 
@@ -3031,7 +3192,7 @@ p (đô la/đơn vị): 1.21, 3.19, 3.97, 5.31, 6.72, 8.16, 9.54, 11.03 _(Hệ t
 
 ## Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)
 
-### 8.1. Tích phân từng phần: bất định, xác định và diện tích (3 câu)
+### 8.1. Tích phân từng phần: bất định, xác định và diện tích (5 câu)
 
 > 🔑 **Ghi nhớ:** **∫ u dv = uv − ∫ v du**; xác định: **∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du**. Ba bước: (1) chọn u (du đơn giản hơn u: **ln x**, đa thức) và dv (∫dv dễ tính: x² dx, dx, e^{3x} dx); (2) lập sơ đồ u → du, dv → v; (3) áp dụng công thức, thêm **+ C** nếu bất định. ⚡ Có ln x thì chọn u = ln x; ⚡ tích phân xác định phải thay cận cho cả uv lẫn ∫ v du. Kết quả: Ví dụ 1 **(1/3)x³ ln x − (1/9)x³ + C**; Ví dụ 2 **(7e³ − 1)/9** ≈ 15.51; Ví dụ 3 diện tích **A = 1**.
 
@@ -3067,6 +3228,26 @@ p (đô la/đơn vị): 1.21, 3.19, 3.97, 5.31, 6.72, 8.16, 9.54, 11.03 _(Hệ t
 > - **Thay số:** [e ln e − 1·ln 1] − [e − 1] = (e − 0) − e + 1.
 > - **Kết quả:** **A = 1** (đơn vị diện tích).
 > - ⚡ **Lỗi hay gặp:** lấy cận dưới x = 0 (ln x không xác định tại 0; đường cong cắt trục hoành tại x = 1); quên v = x khi dv = dx.
+
+**Câu 4.** _(câu 305)_ Tìm tích phân: I = ∫₀¹ (x + 2)e^(−3x) dx _(Đề thi 29/11/2026 — mã 26723 tự luận câu 2)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Phương pháp:** tích phân từng phần, đặt u = x + 2 ⇒ du = dx; dv = e^(−3x)dx ⇒ v = −(1/3)e^(−3x).
+> - **Công thức:** I = [u·v]₀¹ − ∫₀¹ v du = [−(1/3)(x+2)e^(−3x)]₀¹ + (1/3)∫₀¹ e^(−3x) dx.
+> - **Phần thứ nhất:** −(1/3)·3·e^(−3) + (1/3)·2·1 = −e^(−3) + 2/3.
+> - **Phần thứ hai:** (1/3)·[−(1/3)e^(−3x)]₀¹ = (1/9)(1 − e^(−3)).
+> - **Cộng lại:** I = 2/3 + 1/9 − e^(−3) − (1/9)e^(−3) = **7/9 − (10/9)e^(−3) = (7 − 10e^(−3))/9 ≈ 0.7225**.
+> - ⚡ **Lỗi hay gặp:** sai dấu khi nguyên hàm e^(−3x) (phải là −(1/3)e^(−3x)); quên nhân 1/3 hai lần ở phần thứ hai.
+
+**Câu 5.** _(câu 315)_ Tìm tích phân: I = ∫₀¹ (1 − 3x)e^(2x) dx _(Đề thi 29/11/2026 — mã 26724 tự luận câu 2)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Phương pháp:** tích phân từng phần, u = 1 − 3x ⇒ du = −3dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+> - **Công thức:** I = [(1/2)(1−3x)e^(2x)]₀¹ + (3/2)∫₀¹ e^(2x) dx.
+> - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(1)(1) = −e² − 1/2.
+> - **Phần thứ hai:** (3/2)·[(1/2)e^(2x)]₀¹ = (3/4)(e² − 1).
+> - **Cộng lại:** I = −e² − 1/2 + (3/4)e² − 3/4 = **−(e² + 5)/4 ≈ −3.097**.
+> - ⚡ **Lỗi hay gặp:** sai dấu ở −∫v du (du = −3dx nên thành +3/2∫e^(2x)dx); quên giá trị cận dưới tại x = 0.
 
 ### 8.2. Ứng dụng tích phân từng phần: giá trị tương lai của dòng thu nhập (1 câu)
 
@@ -3409,7 +3590,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 ## Bài 10 — Hàm số nhiều biến và đạo hàm riêng
 
-### 10.1. Hàm hai biến: tập xác định, giá trị hàm, hàm doanh thu, đường mức (6 câu)
+### 10.1. Hàm hai biến: tập xác định, giá trị hàm, hàm doanh thu, đường mức (7 câu)
 
 > 🔑 **Ghi nhớ:** Tập xác định = mọi (x, y) làm biểu thức có nghĩa (có mẫu thì mẫu ≠ 0). Giá trị hàm: thay đúng thứ tự (x, y). Hàm tổng doanh thu hai mặt hàng **R(x, y) = x·D₁ + y·D₂** rồi khai triển, gom số hạng. Đường mức tại mức C: **f(x, y) = C**. ⚡ f(1, 2) là x = 1, y = 2 (không đảo); khi khai triển R nhớ cộng cả hai số hạng xy (30xy + 40xy = 70xy). Kết quả: D = {(x, y) | x ≠ y}, f(1, 2) = **−13**; R = **−20x² − 10y² + 70xy + 300x + 200y**; đường mức của x² + y² là **đường tròn đồng tâm O** bán kính √C. Đường mức f(x,y)=0.6x+0.3y qua (4,7): 0.6(4)+0.3(7)=C=4.5 ⟹ đường mức là y=15−2x (đường thẳng, không phải đường cong). Hệ thống: Q(x,y)=1200x+450y+x²y−x³−y², thay trực tiếp x=30,y=60 ⟹ Q=**86,400 đơn vị** (không cần đạo hàm, chỉ là tính giá trị hàm).
 
@@ -3490,6 +3671,19 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 4. **Kết quả: 86,400 đơn vị.**
 > 5. ⚡ Lỗi hay gặp: tính sai 30³ (= 27,000, không phải 2,700 hay 9,000); quên bình phương 60 trong x²y (900, không phải 30×60).
 
+**Câu 7.** _(câu 296)_ Giả sử hàm lợi ích của người tiêu dùng khi mua x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U = x^(2/3)y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: _(Đề thi 29/11/2026 — mã 26723 câu 1; mã 26724 câu 1)_
+
+- A. 72
+- B. 65
+- C. 45
+- **D. 54** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Thay số: U(27, 36) = 27^(2/3) · 36^(1/2).
+> 2. 27^(2/3) = (∛27)² = 3² = 9; 36^(1/2) = √36 = 6.
+> 3. **Kết quả: U = 9 · 6 = 54.**
+> 4. ⚡ Lỗi hay gặp: tính 27^(2/3) thành 27·2/3 = 18, hoặc lấy căn bậc hai trước (√27) rồi mới lũy thừa sai thứ tự.
+
 ### 10.2. Cobb-Douglas, đường bàng quan và đường đẳng lượng (5 câu)
 
 > 🔑 **Ghi nhớ:** **Cobb-Douglas** Q(K, L) = A·K^α·L^β, α + β = 1 → **Q(2K, 2L) = 2Q(K, L)**. Đơn vị K là **$1,000** → $512,000 là K = 512. Đường bàng quan: **U(x, y) = C** với C = U tại điểm hiện tại; đường đẳng lượng: **Q(x, y) = C**. Giữ sản lượng không đổi khi một yếu tố thay đổi: thay giá trị mới vào phương trình đẳng lượng, giải biến còn lại, rồi lấy hiệu. ⚡ Ví dụ 6c hỏi **thay đổi** của y (giảm 3), không phải y mới (17). Kết quả: Q(512; 1,000) = **48,000**, Q(1,024; 2,000) = **96,000**; U(16, 20) = **1,280**, đường bàng quan y = 1,280x^{−3/2}; Q(10, 20) = **70**, 3x + 2y = 70, giảm **3** lao động giản đơn. Hàm sản xuất Q(100x,y)… (lao động theo giờ trên y mẫu đất) có tính chất hàm thuần nhất bậc 1: Q(2x,2y)=2Q(x,y) ⟹ gấp đôi đầu vào thì sản lượng gấp đôi. Hệ thống: f(x,y)=Ax^0.3y^0.7 (tổng số mũ = 1) ⟹ tăng gấp đôi x, y thì sản lượng cũng **gấp đôi** (cùng kiểu thuần nhất bậc 1).
@@ -3568,7 +3762,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 4. **Kết quả: sản lượng tăng lên gấp đôi.**
 > 5. ⚡ Lỗi hay gặp: không nhận ra tổng số mũ bằng 1 (hàm thuần nhất bậc 1 ⟹ tăng gấp k lần đầu vào thì sản lượng tăng gấp k lần).
 
-### 10.3. Đạo hàm riêng cấp 1 và cấp 2 (8 câu)
+### 10.3. Đạo hàm riêng cấp 1 và cấp 2 (10 câu)
 
 > 🔑 **Ghi nhớ:** fₓ: đạo hàm theo x, **coi y là hằng số**; f_y: đạo hàm theo y, **coi x là hằng số**. Cấp 2: tính fₓ, f_y trước, rồi **fₓₓ = (fₓ)ₓ, fₓᵧ = (fₓ)_y, f_yx = (f_y)ₓ, f_yy = (f_y)_y**. ⚡ yˣ: theo x là hàm mũ → **yˣ ln y**; theo y là hàm luỹ thừa → **x·y^{x−1}**. ⚡ 2y/(3x) theo x: (2y/3)·x⁻¹ → −2y/(3x²). ⚡ Slide tr. 22 ghép ký hiệu ∂ của đạo hàm hỗn hợp ngược thứ tự; học theo chỉ số. Kết quả: Ví dụ 7a fₓ = 2x + 2y² − 2y/(3x²), f_y = 4xy + 2/(3x); Ví dụ 10 fₓₓ = 6x, fₓᵧ = f_yx = −8y, f_yy = −8x + 12y. f(x,y)=72x^(2/3)y^(1/2) ⟹ f_xx(8,4)+f_yy(8,4) = −2+(−9) = **−11**; f_yx = đạo hàm riêng theo x của f_y (đọc ký hiệu từ phải: biến gần f lấy đạo hàm trước); f(x,y)=x²+4xy+y²−y ⟹ f_y(−1,1) = −3. Hệ thống: f=x²+3xy+2y²−x ⟹ f_y(1,−1)=−1; f=x²y−5xy+3y²−2x ⟹ f_xy(2,1)=−1.
 
@@ -3681,6 +3875,30 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 2. f_y(−1, 1) = 4(−1) + 2(1) − 1 = −4 + 2 − 1 = −3.
 > 3. **Kết quả: −3.**
 > 4. ⚡ Lỗi hay gặp: quên hệ số 2 của y² khi đạo hàm (ra 4x+y−1), hoặc nhầm dấu khi thay x=−1.
+
+**Câu 9.** _(câu 298)_ Cho hàm số f(x,y) = 2x^0.8·y^0.2 + y. Giá trị đạo hàm riêng f'_y(2, 2) bằng: _(Đề thi 29/11/2026 — mã 26723 câu 3)_
+
+- A. 0.8
+- B. 1.2
+- **C. 1.4** ✅
+- D. 1.6
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_y = 2·0.2·x^0.8·y^(−0.8) + 1 = 0.4·(x/y)^0.8 + 1.
+> 2. Tại (2, 2): x/y = 1 ⇒ f_y = 0.4 + 1 = **1.4**.
+> 3. ⚡ Lỗi hay gặp: quên đạo hàm của số hạng +y (được 0.4, không có trong phương án) hoặc lấy nhầm số mũ 0.8 của x.
+
+**Câu 10.** _(câu 308)_ Cho hàm số f(x,y) = 3x^0.6·y^0.4 − y. Giá trị đạo hàm riêng f'_y(2, 2) bằng: _(Đề thi 29/11/2026 — mã 26724 câu 3)_
+
+- A. 0.6
+- B. 1.4
+- **C. 0.2** ✅
+- D. 1.2
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_y = 3·0.4·x^0.6·y^(−0.6) − 1 = 1.2·(x/y)^0.6 − 1.
+> 2. Tại (2, 2): f_y = 1.2 − 1 = **0.2**.
+> 3. ⚡ Lỗi hay gặp: quên đạo hàm của −y (chọn nhầm 1.2).
 
 ### 10.4. Phân tích cận biên và hàng hoá thay thế, bổ sung (5 câu)
 
@@ -3833,7 +4051,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 ## Bài 11 — Cực trị của hàm số nhiều biến (Phần 1)
 
-### 11.1. Điểm tới hạn và phân loại điểm tới hạn (14 câu)
+### 11.1. Điểm tới hạn và phân loại điểm tới hạn (18 câu)
 
 > 🔑 **Ghi nhớ:** Điểm tới hạn: giải **fₓ = 0, f_y = 0**. Phân loại bằng **D = fₓₓ·f_yy − (fₓ_y)²**: **D < 0 → yên ngựa**; **D > 0, fₓₓ > 0 → cực tiểu**; **D > 0, fₓₓ < 0 → cực đại**; **D = 0 → không kết luận**. ⚡ Điểm tới hạn chưa chắc là cực trị; D chứa x, y thì thay từng điểm; giải x(x³ + 1) = 0 đừng bỏ nghiệm x = 0. Kết quả: f = y² − x² có điểm tới hạn (0, 0), D = −4 → yên ngựa; f = x³ − y³ − 3xy có (0, 0) yên ngựa (D = −9) và (−1, 1) cực đại (D = 27, fₓₓ = −6). Hệ thống: f(x,y)=x²+4xy+ay²+4y có điểm tới hạn duy nhất là cực tiểu khi **a = 5** (cần a≠4 để nghiệm duy nhất và D=4a−16>0 để là cực tiểu); f(x,y)=0.5x²+2xy+3y²−6x−16y có điểm tới hạn **(2,2)**; f(x,y)=x³+3xy+y³ có điểm tới hạn không thoả x²+y²=3 (câu lý thuyết, loại trừ phương án); f(x,y)=−2x²+y² có (0,0) yên ngựa (D=−8). Định nghĩa cực đại tương đối: **tồn tại** một đường tròn **có tâm (a,b)** sao cho f(x,y)≤f(a,b) trong đường tròn đó (không phải "với mọi đường tròn", không phải chỉ cần "chứa điểm (a,b)"). Hệ thống: f=x²+y²−2x−4y+10 có đúng 1 điểm tới hạn (1,2); f=(1/2)x²+3xy+5y²−8x−10 có điểm tới hạn (80,−24); f=x²+6xy+ay²+2y cực tiểu tại điểm tới hạn duy nhất khi a=10 (cần a>9 và a≠9). Hệ thống: f(x,y)=x³−x²y+3y³ giải hệ fₓ=x(3x−2y)=0, f_y=−x²+9y²=0 chỉ cho đúng 1 điểm tới hạn (0,0) — xét từng nhánh x=0 và x=2y/3 đều dẫn về cùng một điểm.
 
@@ -4029,6 +4247,51 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 4. Nếu x=2y/3: f_y=−(2y/3)²+9y² = (−4/9+9)y² = (77/9)y² = 0 ⟹ y=0 ⟹ x=0 (trùng điểm trên).
 > 5. **Kết quả: chỉ có 1 điểm tới hạn, là (0, 0).**
 > 6. ⚡ Lỗi hay gặp: tưởng hệ hai phương trình bậc hai luôn cho nhiều nghiệm phân biệt mà không kiểm tra kỹ từng trường hợp.
+
+**Câu 15.** _(câu 297)_ Hàm số f(x,y) = x² + 3y² + xy − ax + 4y + 3 có điểm dừng M(2, −1) khi a có giá trị là: _(Đề thi 29/11/2026 — mã 26723 câu 2)_
+
+- A. −3
+- B. 2
+- **C. 3** ✅
+- D. −2
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Điểm dừng: f_x = 0 và f_y = 0.
+> 2. f_x = 2x + y − a; tại M(2, −1): 4 − 1 − a = 0 ⇒ **a = 3**.
+> 3. Kiểm tra f_y = 6y + x + 4 = −6 + 2 + 4 = 0 ✓ (M thỏa cả hai phương trình).
+> 4. ⚡ Lỗi hay gặp: quên số hạng xy khi lấy đạo hàm theo x (được a = 4, không có trong phương án) hoặc sai dấu −ax.
+
+**Câu 16.** _(câu 306)_ Tìm cực trị của hàm số: w = 5x² + 2xy + 3y² − x + 3y + 1 _(Đề thi 29/11/2026 — mã 26723 tự luận câu 3)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Điều kiện cần (điểm dừng):** w_x = 10x + 2y − 1 = 0; w_y = 2x + 6y + 3 = 0.
+> - **Giải hệ:** từ phương trình đầu y = (1 − 10x)/2, thế vào phương trình sau: 2x + 3(1 − 10x) + 3 = 0 ⟺ 28x = 6 ⟺ x = 3/14; y = −4/7.
+> - **Điều kiện đủ:** w_xx = 10, w_xy = 2, w_yy = 6 ⇒ D = 10·6 − 2² = 56 > 0 và w_xx = 10 > 0.
+> - **Kết luận:** hàm đạt **cực tiểu** tại M(3/14; −4/7), w_CT = **1/28** (≈ 0.0357).
+> - Tính w_CT: 5·9/196 + 2·(3/14)(−4/7) + 3·16/49 − 3/14 − 12/7 + 1 = (45 − 48 + 192 − 42 − 336 + 196)/196 = 7/196 = 1/28.
+> - ⚡ **Lỗi hay gặp:** quên hệ số 2 của 2xy khi đạo hàm (w_x có 2y, w_y có 2x); kết luận cực đại khi D > 0 mà không xét dấu w_xx.
+
+**Câu 17.** _(câu 307)_ Hàm số f(x,y) = x² − 3y² − 2xy − ax − 2y + 1 có điểm dừng M(2, −1) khi a có giá trị là: _(Đề thi 29/11/2026 — mã 26724 câu 2)_
+
+- A. 2
+- **B. 6** ✅
+- C. −2
+- D. 4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_x = 2x − 2y − a; tại M(2, −1): 4 + 2 − a = 0 ⇒ **a = 6**.
+> 2. Kiểm tra f_y = −6y − 2x − 2 = 6 − 4 − 2 = 0 ✓.
+> 3. ⚡ Lỗi hay gặp: thay y = −1 vào −2y sai dấu (ra a = 2).
+
+**Câu 18.** _(câu 316)_ Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Điểm dừng:** w_x = 2x − 2y + 1 = 0; w_y = −2x + 10y + 2 = 0.
+> - **Giải hệ:** cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8; x = y − 1/2 = −7/8.
+> - **Điều kiện đủ:** w_xx = 2, w_xy = −2, w_yy = 10 ⇒ D = 2·10 − (−2)² = 16 > 0, w_xx > 0.
+> - **Kết luận:** **cực tiểu** tại M(−7/8; −3/8), w_CT = **67/16** (= 4.1875).
+> - Tính w_CT: (49 − 42 + 45 − 56 − 48 + 320)/64 = 268/64 = 67/16.
+> - ⚡ **Lỗi hay gặp:** tính D = w_xx·w_yy + w_xy² (sai dấu); thay số nhầm dấu ở −2xy.
 
 ### 11.2. Bài toán tối ưu ứng dụng của hàm hai biến (4 câu)
 

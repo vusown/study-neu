@@ -16,7 +16,7 @@
 | Học kỳ | 06/09 |
 | Khoa | Khoa Khoa học cơ sở (phòng 1404 nhà A1). Trưởng khoa: PGS.TS Nguyễn Thị Cẩm Vân |
 | Giảng viên (đề cương 2025, theo phân công) | Nguyễn Thị An, Lê Thị Anh, Vũ Quỳnh Anh, Phùng Minh Đức, Bùi Quốc Hoàn, Hà Thị Minh Huệ, Phạm Bảo Lâm, Nguyễn Đức Nam, Đặng Huy Ngân, Phạm Văn Nghĩa, Nguyễn Thị Quý, Nguyễn Mai Quyên, Hoàng Văn Thắng, Dương Việt Thông, Đoàn Trọng Tuyến, Tống Thành Trung, Nguyễn Thị Cẩm Vân |
-| Hình thức thi cuối kỳ | Thi viết trên giấy, **60 phút**, trắc nghiệm kết hợp tự luận: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ** |
+| Hình thức thi cuối kỳ | Thi viết trên giấy, **60 phút**, trắc nghiệm kết hợp tự luận: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Đề thật 29/11/2026 đúng cấu trúc này ([giải đề](de-thi-that.md)) |
 
 ## Cách tính điểm
 
@@ -83,6 +83,8 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 - [x] [Đề mẫu 1 — Từ xa](tai-lieu/00-de-mau-1-tu-xa.docx)
 - [x] [Đề mẫu 2 — Từ xa](tai-lieu/00-de-mau-2-tu-xa.docx)
 - [x] [Đề mẫu 3 — Từ xa](tai-lieu/00-de-mau-3-tu-xa.docx)
+- [x] [Đề thi thật 29/11/2026 — mã 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf)
+- [x] [Đề thi thật 29/11/2026 — mã 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf)
 
 **Bài giảng** (slide dạng ảnh, công thức không copy được)
 
@@ -103,8 +105,9 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 
 ## Đề cương và câu hỏi
 
-- [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 295 câu gom theo 12 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
-- [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 295 câu, xếp theo nguồn. Câu 1–106 là ví dụ có lời giải trong bài giảng; câu 107 trở đi là trắc nghiệm hệ thống (LTTN).
+- [Đề thi thật 29/11/2026](de-thi-that.md): 2 mã đề (26723, 26724), bài làm mẫu từng câu như đi thi. **Dùng để luyện đề bấm giờ 60 phút**.
+- [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 316 câu gom theo 12 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
+- [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 316 câu, xếp theo nguồn. Câu 1–106 là ví dụ có lời giải trong bài giảng; câu 107 trở đi là trắc nghiệm hệ thống (LTTN) và đề mẫu; câu 296–316 là đề thi thật 29/11/2026.
 - [Đề cương theo bài](de-cuong.md)
 - [Cách học thuộc](cach-hoc-thuoc.md)
 - [Bản đồ tra cứu cho NotebookLM](ban-do-notebooklm.md): file nào, mục nào, câu số mấy thuộc chủ đề nào. Tải lên NotebookLM cùng các file .md của môn. Tạo lại bằng `python3 scripts/tao-ban-do-notebooklm.py`

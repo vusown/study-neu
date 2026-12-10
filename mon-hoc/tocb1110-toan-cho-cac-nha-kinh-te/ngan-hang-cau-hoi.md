@@ -4291,3 +4291,274 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 3. Giá trị tích phân = ln2 − 0 = ln2.
 > 4. **Kết quả: ln2.**
 > 5. ⚡ Lỗi hay gặp: tách sai dấu phân thức (nhầm 1/(x−1) − 1/(x−2)), dẫn tới kết quả −ln2.
+
+## Đề thi thật 29/11/2026 — Mã đề 26723
+
+> Nguồn: [ảnh mã đề 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf). Hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, ca 6, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. **Chưa có đáp án chính thức**, lời giải do repo tự giải và kiểm tra lại bằng tính số. Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
+
+**Câu 296.** Giả sử hàm lợi ích của người tiêu dùng khi mua x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U = x^(2/3)y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: _(Đề thi 29/11/2026 — mã 26723 câu 1; mã 26724 câu 1)_
+
+- A. 72
+- B. 65
+- C. 45
+- **D. 54** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Thay số: U(27, 36) = 27^(2/3) · 36^(1/2).
+> 2. 27^(2/3) = (∛27)² = 3² = 9; 36^(1/2) = √36 = 6.
+> 3. **Kết quả: U = 9 · 6 = 54.**
+> 4. ⚡ Lỗi hay gặp: tính 27^(2/3) thành 27·2/3 = 18, hoặc lấy căn bậc hai trước (√27) rồi mới lũy thừa sai thứ tự.
+
+**Câu 297.** Hàm số f(x,y) = x² + 3y² + xy − ax + 4y + 3 có điểm dừng M(2, −1) khi a có giá trị là: _(Đề thi 29/11/2026 — mã 26723 câu 2)_
+
+- A. −3
+- B. 2
+- **C. 3** ✅
+- D. −2
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Điểm dừng: f_x = 0 và f_y = 0.
+> 2. f_x = 2x + y − a; tại M(2, −1): 4 − 1 − a = 0 ⇒ **a = 3**.
+> 3. Kiểm tra f_y = 6y + x + 4 = −6 + 2 + 4 = 0 ✓ (M thỏa cả hai phương trình).
+> 4. ⚡ Lỗi hay gặp: quên số hạng xy khi lấy đạo hàm theo x (được a = 4, không có trong phương án) hoặc sai dấu −ax.
+
+**Câu 298.** Cho hàm số f(x,y) = 2x^0.8·y^0.2 + y. Giá trị đạo hàm riêng f'_y(2, 2) bằng: _(Đề thi 29/11/2026 — mã 26723 câu 3)_
+
+- A. 0.8
+- B. 1.2
+- **C. 1.4** ✅
+- D. 1.6
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_y = 2·0.2·x^0.8·y^(−0.8) + 1 = 0.4·(x/y)^0.8 + 1.
+> 2. Tại (2, 2): x/y = 1 ⇒ f_y = 0.4 + 1 = **1.4**.
+> 3. ⚡ Lỗi hay gặp: quên đạo hàm của số hạng +y (được 0.4, không có trong phương án) hoặc lấy nhầm số mũ 0.8 của x.
+
+**Câu 299.** Cho f(x) = x² + 3x − 2 và g(x) = x + 1. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 29/11/2026 — mã 26723 câu 4)_
+
+- A. x² − 5x + 1
+- **B. x² + 5x + 2** ✅
+- C. x² + 5x − 1
+- D. x² − 3x + 1
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f(g(x)) = f(x + 1): thay x bằng (x + 1) trong f.
+> 2. (x + 1)² + 3(x + 1) − 2 = x² + 2x + 1 + 3x + 3 − 2.
+> 3. **Kết quả: x² + 5x + 2.**
+> 4. ⚡ Lỗi hay gặp: quên số 1 trong (x + 1)² = x² + 2x + 1 (ra x² + 5x + 1) hoặc tính g(f(x)) = x² + 3x − 1.
+
+**Câu 300.** Cho hàm sản xuất ngắn hạn Q = 20√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 100 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26723 câu 5)_
+
+- A. 1.5
+- B. 2
+- C. 0.5
+- **D. 1** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Sản phẩm hiện vật cận biên của lao động: MPL = Q'(L) = 20 · 1/(2√L) = 10/√L.
+> 2. Tại L = 100: MPL = 10/√100 = 10/10 = **1**.
+> 3. Ý nghĩa: tăng thêm 1 đơn vị lao động từ mức 100 thì sản lượng tăng thêm khoảng 1 đơn vị.
+> 4. ⚡ Lỗi hay gặp: quên hệ số 1/2 khi đạo hàm √L (ra 2).
+
+**Câu 301.** Giá trị đạo hàm của hàm số f(x) = e^(4x)(x − 2) tại x = 0 là: _(Đề thi 29/11/2026 — mã 26723 câu 6)_
+
+- A. −8
+- B. −11
+- C. −3
+- **D. −7** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Quy tắc tích: f'(x) = 4e^(4x)(x − 2) + e^(4x) = e^(4x)(4x − 7).
+> 2. Tại x = 0: f'(0) = e⁰ · (−7) = **−7**.
+> 3. ⚡ Lỗi hay gặp: quên số hạng thứ hai e^(4x) của quy tắc tích (ra −8).
+
+**Câu 302.** Hàm số f(x) = 4x² + 12x − 5 đơn điệu giảm miền: _(Đề thi 29/11/2026 — mã 26723 câu 7)_
+
+- A. (−3, 1)
+- B. (−2, 3)
+- C. (1, +∞)
+- **D. (−∞, −3/2)** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 8x + 12.
+> 2. Hàm giảm khi f'(x) < 0 ⟺ 8x + 12 < 0 ⟺ x < −3/2.
+> 3. **Kết quả: hàm giảm trên (−∞, −3/2).** Các khoảng A, B, C đều chứa điểm x > −3/2 nên sai.
+> 4. ⚡ Lỗi hay gặp: giải f'(x) > 0 (khoảng tăng) thay vì f'(x) < 0.
+
+**Câu 303.** Biết rằng tích phân ∫₁ᵃ (−3/x²) dx = 3 với a là một giá trị dương. Khi đó, a có giá trị là: _(Đề thi 29/11/2026 — mã 26723 câu 8)_
+
+- A. 2/3
+- B. 2/5
+- **C. 1/2** ✅
+- D. 3/4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. Nguyên hàm: ∫ −3/x² dx = 3/x (vì (3/x)' = −3/x²).
+> 2. ∫₁ᵃ (−3/x²) dx = 3/a − 3/1 = 3/a − 3.
+> 3. Giải 3/a − 3 = 3 ⟺ 3/a = 6 ⟺ **a = 1/2**.
+> 4. ⚡ Lỗi hay gặp: lấy nguyên hàm sai dấu (−3/x), ra phương trình 3 − 3/a = 3 vô nghiệm.
+
+**Câu 304.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (−5x + 2)³(2x − 5)² _(Đề thi 29/11/2026 — mã 26723 tự luận câu 1)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm (quy tắc tích + hàm hợp):** y' = 3(−5x+2)²·(−5)·(2x−5)² + (−5x+2)³·2(2x−5)·2.
+> - **Đặt nhân tử chung (−5x+2)²(2x−5):** y' = (−5x+2)²(2x−5)[−15(2x−5) + 4(−5x+2)] = (−5x+2)²(2x−5)(83 − 50x).
+> - **Điểm tới hạn:** y' = 0 ⟺ x = 2/5, x = 83/50 (= 1.66), x = 5/2.
+> - **Xét dấu:** (−5x+2)² ≥ 0 nên dấu y' là dấu của (2x−5)(83−50x):
+>   - x < 83/50: (2x−5) < 0, (83−50x) > 0 ⇒ y' < 0 (x = 2/5 làm y' = 0 nhưng **không đổi dấu**).
+>   - 83/50 < x < 5/2: cả hai thừa số âm ⇒ y' > 0.
+>   - x > 5/2: (2x−5) > 0, (83−50x) < 0 ⇒ y' < 0.
+> - **Kết luận khoảng:** hàm **giảm** trên (−∞; 83/50) và (5/2; +∞), **tăng** trên (83/50; 5/2).
+> - **Cực trị:**
+>   - **Cực tiểu tại x = 83/50:** −5x+2 = −63/10, 2x−5 = −42/25 ⇒ y_CT = (−63/10)³·(−42/25)² = −441082908/625000 ≈ **−705.73**.
+>   - **Cực đại tại x = 5/2:** y_CĐ = 0.
+>   - x = 2/5 **không phải cực trị** (y' không đổi dấu qua nghiệm kép).
+> - ⚡ **Lỗi hay gặp:** kết luận x = 2/5 là cực trị chỉ vì y'(2/5) = 0; khai triển cả đa thức bậc 5 thay vì đặt nhân tử chung.
+
+**Câu 305.** Tìm tích phân: I = ∫₀¹ (x + 2)e^(−3x) dx _(Đề thi 29/11/2026 — mã 26723 tự luận câu 2)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Phương pháp:** tích phân từng phần, đặt u = x + 2 ⇒ du = dx; dv = e^(−3x)dx ⇒ v = −(1/3)e^(−3x).
+> - **Công thức:** I = [u·v]₀¹ − ∫₀¹ v du = [−(1/3)(x+2)e^(−3x)]₀¹ + (1/3)∫₀¹ e^(−3x) dx.
+> - **Phần thứ nhất:** −(1/3)·3·e^(−3) + (1/3)·2·1 = −e^(−3) + 2/3.
+> - **Phần thứ hai:** (1/3)·[−(1/3)e^(−3x)]₀¹ = (1/9)(1 − e^(−3)).
+> - **Cộng lại:** I = 2/3 + 1/9 − e^(−3) − (1/9)e^(−3) = **7/9 − (10/9)e^(−3) = (7 − 10e^(−3))/9 ≈ 0.7225**.
+> - ⚡ **Lỗi hay gặp:** sai dấu khi nguyên hàm e^(−3x) (phải là −(1/3)e^(−3x)); quên nhân 1/3 hai lần ở phần thứ hai.
+
+**Câu 306.** Tìm cực trị của hàm số: w = 5x² + 2xy + 3y² − x + 3y + 1 _(Đề thi 29/11/2026 — mã 26723 tự luận câu 3)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Điều kiện cần (điểm dừng):** w_x = 10x + 2y − 1 = 0; w_y = 2x + 6y + 3 = 0.
+> - **Giải hệ:** từ phương trình đầu y = (1 − 10x)/2, thế vào phương trình sau: 2x + 3(1 − 10x) + 3 = 0 ⟺ 28x = 6 ⟺ x = 3/14; y = −4/7.
+> - **Điều kiện đủ:** w_xx = 10, w_xy = 2, w_yy = 6 ⇒ D = 10·6 − 2² = 56 > 0 và w_xx = 10 > 0.
+> - **Kết luận:** hàm đạt **cực tiểu** tại M(3/14; −4/7), w_CT = **1/28** (≈ 0.0357).
+> - Tính w_CT: 5·9/196 + 2·(3/14)(−4/7) + 3·16/49 − 3/14 − 12/7 + 1 = (45 − 48 + 192 − 42 − 336 + 196)/196 = 7/196 = 1/28.
+> - ⚡ **Lỗi hay gặp:** quên hệ số 2 của 2xy khi đạo hàm (w_x có 2y, w_y có 2x); kết luận cực đại khi D > 0 mà không xét dấu w_xx.
+
+**Câu 313.** Biết rằng tích phân ∫₁ᵃ (−3/x²) dx = 2 với a là một giá trị dương. Khi đó, a có giá trị là: _(Đề thi 29/11/2026 — mã 26724 câu 8)_
+
+- A. 2/5
+- B. 1/2
+- **C. 3/5** ✅
+- D. 3/4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. ∫₁ᵃ (−3/x²) dx = [3/x]₁ᵃ = 3/a − 3.
+> 2. Giải 3/a − 3 = 2 ⟺ 3/a = 5 ⟺ **a = 3/5**.
+> 3. ⚡ Cùng dạng mã 26723 câu 8 (vế phải 3 ⇒ a = 1/2).
+
+## Đề thi thật 29/11/2026 — Mã đề 26724 (câu mới)
+
+> Nguồn: [ảnh mã đề 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf). Câu 1 trùng mã 26723 (câu 296), không chép lại.
+
+**Câu 307.** Hàm số f(x,y) = x² − 3y² − 2xy − ax − 2y + 1 có điểm dừng M(2, −1) khi a có giá trị là: _(Đề thi 29/11/2026 — mã 26724 câu 2)_
+
+- A. 2
+- **B. 6** ✅
+- C. −2
+- D. 4
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_x = 2x − 2y − a; tại M(2, −1): 4 + 2 − a = 0 ⇒ **a = 6**.
+> 2. Kiểm tra f_y = −6y − 2x − 2 = 6 − 4 − 2 = 0 ✓.
+> 3. ⚡ Lỗi hay gặp: thay y = −1 vào −2y sai dấu (ra a = 2).
+
+**Câu 308.** Cho hàm số f(x,y) = 3x^0.6·y^0.4 − y. Giá trị đạo hàm riêng f'_y(2, 2) bằng: _(Đề thi 29/11/2026 — mã 26724 câu 3)_
+
+- A. 0.6
+- B. 1.4
+- **C. 0.2** ✅
+- D. 1.2
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f_y = 3·0.4·x^0.6·y^(−0.6) − 1 = 1.2·(x/y)^0.6 − 1.
+> 2. Tại (2, 2): f_y = 1.2 − 1 = **0.2**.
+> 3. ⚡ Lỗi hay gặp: quên đạo hàm của −y (chọn nhầm 1.2).
+
+**Câu 309.** Cho f(x) = x² − 3x + 1 và g(x) = x − 1. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 29/11/2026 — mã 26724 câu 4)_
+
+- A. x² − 3x + 1
+- B. x² + x − 1
+- **C. x² − 5x + 5** ✅
+- D. x² − x − 1
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f(x − 1) = (x − 1)² − 3(x − 1) + 1 = x² − 2x + 1 − 3x + 3 + 1.
+> 2. **Kết quả: x² − 5x + 5.**
+> 3. ⚡ Lỗi hay gặp: −3(x − 1) thành −3x − 3 (sai dấu), hoặc chọn A là chính f(x).
+
+**Câu 310.** Cho hàm sản xuất ngắn hạn Q = 48√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 144 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26724 câu 5)_
+
+- A. 1.5
+- B. 2.5
+- C. 1
+- **D. 2** ✅
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. MPL = Q'(L) = 48/(2√L) = 24/√L.
+> 2. Tại L = 144: MPL = 24/12 = **2**.
+> 3. ⚡ Lỗi hay gặp: quên hệ số 1/2 (ra 4) hoặc tính sản phẩm bình quân Q/L = 48·12/144 = 4.
+
+**Câu 311.** Giá trị đạo hàm của hàm số f(x) = e^(2x)(x − 3) tại x = 0 là: _(Đề thi 29/11/2026 — mã 26724 câu 6)_
+
+- A. −7
+- **B. −5** ✅
+- C. −3
+- D. 5
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 2e^(2x)(x − 3) + e^(2x) = e^(2x)(2x − 5).
+> 2. Tại x = 0: f'(0) = **−5**.
+> 3. ⚡ Lỗi hay gặp: tính f(0) = −3 thay vì f'(0); quên số hạng e^(2x) (ra −6).
+
+**Câu 312.** Hàm số f(x) = 2x² − 8x + 5 đơn điệu giảm trên khoảng: _(Đề thi 29/11/2026 — mã 26724 câu 7)_
+
+- A. (0, 4)
+- B. (1, 3)
+- **C. (−2, −1)** ✅
+- D. (3, 5)
+
+> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 1. f'(x) = 4x − 8 < 0 ⟺ x < 2: hàm giảm trên (−∞, 2).
+> 2. Chỉ khoảng (−2, −1) nằm trọn trong (−∞, 2). Các khoảng (0, 4), (1, 3), (3, 5) đều chứa điểm x > 2.
+> 3. **Kết quả: (−2, −1).**
+> 4. ⚡ Lỗi hay gặp: chọn khoảng chứa đỉnh x = 2 như (1, 3) vì thấy "gần đỉnh".
+
+**Câu 314.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm:** y' = 2(2x−1)·2·(1−3x)³ + (2x−1)²·3(1−3x)²·(−3).
+> - **Đặt nhân tử chung (2x−1)(1−3x)²:** y' = (2x−1)(1−3x)²[4(1−3x) − 9(2x−1)] = (2x−1)(1−3x)²(13 − 30x).
+> - **Điểm tới hạn:** x = 1/3, x = 13/30, x = 1/2 (theo thứ tự 1/3 < 13/30 < 1/2).
+> - **Xét dấu:** (1−3x)² ≥ 0 nên dấu y' là dấu của (2x−1)(13−30x):
+>   - x < 13/30: (2x−1) < 0, (13−30x) > 0 ⇒ y' < 0 (qua x = 1/3 **không đổi dấu**).
+>   - 13/30 < x < 1/2: cả hai thừa số âm ⇒ y' > 0.
+>   - x > 1/2: (2x−1) > 0, (13−30x) < 0 ⇒ y' < 0.
+> - **Kết luận khoảng:** hàm **giảm** trên (−∞; 13/30) và (1/2; +∞), **tăng** trên (13/30; 1/2).
+> - **Cực trị:**
+>   - **Cực tiểu tại x = 13/30:** 2x−1 = −2/15, 1−3x = −3/10 ⇒ y_CT = (4/225)·(−27/1000) = **−3/6250** (= −0.00048).
+>   - **Cực đại tại x = 1/2:** y_CĐ = 0.
+>   - x = 1/3 không phải cực trị.
+> - ⚡ **Lỗi hay gặp:** quên hệ số −3 khi đạo hàm (1−3x)³; coi x = 1/3 là cực trị.
+
+**Câu 315.** Tìm tích phân: I = ∫₀¹ (1 − 3x)e^(2x) dx _(Đề thi 29/11/2026 — mã 26724 tự luận câu 2)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Phương pháp:** tích phân từng phần, u = 1 − 3x ⇒ du = −3dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+> - **Công thức:** I = [(1/2)(1−3x)e^(2x)]₀¹ + (3/2)∫₀¹ e^(2x) dx.
+> - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(1)(1) = −e² − 1/2.
+> - **Phần thứ hai:** (3/2)·[(1/2)e^(2x)]₀¹ = (3/4)(e² − 1).
+> - **Cộng lại:** I = −e² − 1/2 + (3/4)e² − 3/4 = **−(e² + 5)/4 ≈ −3.097**.
+> - ⚡ **Lỗi hay gặp:** sai dấu ở −∫v du (du = −3dx nên thành +3/2∫e^(2x)dx); quên giá trị cận dưới tại x = 0.
+
+**Câu 316.** Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3)_
+
+> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> - **Điểm dừng:** w_x = 2x − 2y + 1 = 0; w_y = −2x + 10y + 2 = 0.
+> - **Giải hệ:** cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8; x = y − 1/2 = −7/8.
+> - **Điều kiện đủ:** w_xx = 2, w_xy = −2, w_yy = 10 ⇒ D = 2·10 − (−2)² = 16 > 0, w_xx > 0.
+> - **Kết luận:** **cực tiểu** tại M(−7/8; −3/8), w_CT = **67/16** (= 4.1875).
+> - Tính w_CT: (49 − 42 + 45 − 56 − 48 + 320)/64 = 268/64 = 67/16.
+> - ⚡ **Lỗi hay gặp:** tính D = w_xx·w_yy + w_xy² (sai dấu); thay số nhầm dấu ở −2xy.

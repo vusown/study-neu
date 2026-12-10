@@ -1,0 +1,219 @@
+# Đề thi thật — Toán cho các nhà kinh tế
+
+> **Nguồn:** ảnh chụp 2 mã đề thi ngày **29/11/2026, ca 6**, hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, **60 phút**, không dùng tài liệu: [mã 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf), [mã 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf). Cấu trúc đúng như đề cương: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**.
+> - Chưa có đáp án chính thức. Dưới đây là **bài làm mẫu tự giải**, trình bày như bài viết tay trên giấy thi (đã kiểm tra lại bằng tính số). Đề bài in trong khung trích dẫn, phần chữ thường bên dưới là bài làm.
+> - Hai mã đề **cùng dạng từng câu, chỉ đổi số** (câu 1 trắc nghiệm giống hệt nhau). Lời giải có ghi bước và lỗi hay gặp: câu 296–316 trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md).
+
+---
+
+## Mã đề 26723
+
+### Phần I. Trắc nghiệm (mỗi câu 0,5 điểm)
+
+> Câu 1. Hàm lợi ích U = x^(2/3)·y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: A. 72 · B. 65 · C. 45 · D. 54
+
+U = 27^(2/3) · 36^(1/2) = 3² · 6 = 9 · 6 = 54. Chọn D.
+
+> Câu 2. Hàm số f(x,y) = x² + 3y² + xy − ax + 4y + 3 có điểm dừng M(2, −1) khi a bằng: A. −3 · B. 2 · C. 3 · D. −2
+
+f'x = 2x + y − a. Tại M(2; −1): 4 − 1 − a = 0 ⇒ a = 3.
+
+Thử lại f'y = 6y + x + 4 = −6 + 2 + 4 = 0, thỏa mãn. Chọn C.
+
+> Câu 3. Cho f(x,y) = 2x^0,8·y^0,2 + y. Giá trị f'y(2, 2) bằng: A. 0,8 · B. 1,2 · C. 1,4 · D. 1,6
+
+f'y = 0,4·x^0,8·y^(−0,8) + 1. Tại (2; 2): f'y = 0,4 · 1 + 1 = 1,4. Chọn C.
+
+> Câu 4. Cho f(x) = x² + 3x − 2 và g(x) = x + 1. Biểu thức f(g(x)) là: A. x² − 5x + 1 · B. x² + 5x + 2 · C. x² + 5x − 1 · D. x² − 3x + 1
+
+f(g(x)) = (x + 1)² + 3(x + 1) − 2 = x² + 2x + 1 + 3x + 3 − 2 = x² + 5x + 2. Chọn B.
+
+> Câu 5. Hàm sản xuất Q = 20√L. Sản phẩm hiện vật cận biên của lao động tại L = 100 là: A. 1,5 · B. 2 · C. 0,5 · D. 1
+
+MPL = Q'(L) = 20/(2√L) = 10/√L. Tại L = 100: MPL = 10/10 = 1. Chọn D.
+
+> Câu 6. Đạo hàm của f(x) = e^(4x)(x − 2) tại x = 0 là: A. −8 · B. −11 · C. −3 · D. −7
+
+f'(x) = 4e^(4x)(x − 2) + e^(4x) = e^(4x)(4x − 7). f'(0) = −7. Chọn D.
+
+> Câu 7. Hàm số f(x) = 4x² + 12x − 5 đơn điệu giảm trên miền: A. (−3, 1) · B. (−2, 3) · C. (1, +∞) · D. (−∞, −3/2)
+
+f'(x) = 8x + 12 < 0 ⇔ x < −3/2. Hàm giảm trên (−∞; −3/2). Chọn D.
+
+> Câu 8. Biết ∫₁ᵃ (−3/x²) dx = 3 với a > 0. Giá trị của a là: A. 2/3 · B. 2/5 · C. 1/2 · D. 3/4
+
+∫₁ᵃ (−3/x²) dx = [3/x] từ 1 đến a = 3/a − 3.
+
+3/a − 3 = 3 ⇔ 3/a = 6 ⇔ a = 1/2. Chọn C.
+
+### Phần II. Tự luận (mỗi câu 2 điểm)
+
+> Câu 1. Xác định khoảng tăng, giảm và tìm cực trị của hàm số y = (−5x + 2)³(2x − 5)²
+
+Tập xác định: D = ℝ.
+
+y' = 3(−5x + 2)²·(−5)·(2x − 5)² + (−5x + 2)³·2(2x − 5)·2
+
+= (−5x + 2)²(2x − 5)[−15(2x − 5) + 4(−5x + 2)]
+
+= (−5x + 2)²(2x − 5)(−30x + 75 − 20x + 8)
+
+= (−5x + 2)²(2x − 5)(83 − 50x)
+
+y' = 0 ⇔ x = 2/5 hoặc x = 83/50 hoặc x = 5/2.
+
+Vì (−5x + 2)² ≥ 0 nên dấu của y' là dấu của (2x − 5)(83 − 50x):
+
+– Với x < 83/50: 2x − 5 < 0 và 83 − 50x > 0 nên y' < 0. Qua x = 2/5 thì y' không đổi dấu (nghiệm kép).
+
+– Với 83/50 < x < 5/2: 2x − 5 < 0 và 83 − 50x < 0 nên y' > 0.
+
+– Với x > 5/2: 2x − 5 > 0 và 83 − 50x < 0 nên y' < 0.
+
+Kết luận:
+
+– Hàm số giảm trên (−∞; 83/50) và (5/2; +∞), tăng trên (83/50; 5/2).
+
+– Hàm đạt cực tiểu tại x = 83/50: khi đó −5x + 2 = −63/10, 2x − 5 = −42/25, nên y_CT = (−63/10)³·(−42/25)² ≈ −705,73.
+
+– Hàm đạt cực đại tại x = 5/2, y_CĐ = 0.
+
+– x = 2/5 không phải điểm cực trị vì y' không đổi dấu.
+
+> Câu 2. Tìm tích phân I = ∫₀¹ (x + 2)e^(−3x) dx
+
+Đặt u = x + 2 ⇒ du = dx; dv = e^(−3x)dx ⇒ v = −(1/3)e^(−3x).
+
+I = [−(1/3)(x + 2)e^(−3x)] từ 0 đến 1 + (1/3)∫₀¹ e^(−3x) dx
+
+= (−e^(−3) + 2/3) + (1/3)·[−(1/3)e^(−3x)] từ 0 đến 1
+
+= −e^(−3) + 2/3 + (1/9)(1 − e^(−3))
+
+= 7/9 − (10/9)e^(−3)
+
+Vậy I = (7 − 10e^(−3))/9 ≈ 0,72.
+
+> Câu 3. Tìm cực trị của hàm số w = 5x² + 2xy + 3y² − x + 3y + 1
+
+Điều kiện cần:
+
+w'x = 10x + 2y − 1 = 0
+
+w'y = 2x + 6y + 3 = 0
+
+Từ phương trình đầu: y = (1 − 10x)/2. Thế vào phương trình sau: 2x + 3(1 − 10x) + 3 = 0 ⇔ 28x = 6 ⇔ x = 3/14, suy ra y = −4/7.
+
+Điểm dừng M(3/14; −4/7).
+
+Điều kiện đủ: a11 = w''xx = 10, a12 = w''xy = 2, a22 = w''yy = 6.
+
+D = a11·a22 − a12² = 60 − 4 = 56 > 0 và a11 = 10 > 0.
+
+Vậy hàm số đạt cực tiểu tại M(3/14; −4/7), w_CT = w(3/14; −4/7) = 1/28.
+
+---
+
+## Mã đề 26724
+
+### Phần I. Trắc nghiệm (mỗi câu 0,5 điểm)
+
+> Câu 1. Hàm lợi ích U = x^(2/3)·y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: A. 72 · B. 65 · C. 45 · D. 54
+
+U = 27^(2/3) · 36^(1/2) = 9 · 6 = 54. Chọn D.
+
+> Câu 2. Hàm số f(x,y) = x² − 3y² − 2xy − ax − 2y + 1 có điểm dừng M(2, −1) khi a bằng: A. 2 · B. 6 · C. −2 · D. 4
+
+f'x = 2x − 2y − a. Tại M(2; −1): 4 + 2 − a = 0 ⇒ a = 6.
+
+Thử lại f'y = −6y − 2x − 2 = 6 − 4 − 2 = 0, thỏa mãn. Chọn B.
+
+> Câu 3. Cho f(x,y) = 3x^0,6·y^0,4 − y. Giá trị f'y(2, 2) bằng: A. 0,6 · B. 1,4 · C. 0,2 · D. 1,2
+
+f'y = 1,2·x^0,6·y^(−0,6) − 1. Tại (2; 2): f'y = 1,2 − 1 = 0,2. Chọn C.
+
+> Câu 4. Cho f(x) = x² − 3x + 1 và g(x) = x − 1. Biểu thức f(g(x)) là: A. x² − 3x + 1 · B. x² + x − 1 · C. x² − 5x + 5 · D. x² − x − 1
+
+f(g(x)) = (x − 1)² − 3(x − 1) + 1 = x² − 2x + 1 − 3x + 3 + 1 = x² − 5x + 5. Chọn C.
+
+> Câu 5. Hàm sản xuất Q = 48√L. Sản phẩm hiện vật cận biên của lao động tại L = 144 là: A. 1,5 · B. 2,5 · C. 1 · D. 2
+
+MPL = 48/(2√L) = 24/√L. Tại L = 144: MPL = 24/12 = 2. Chọn D.
+
+> Câu 6. Đạo hàm của f(x) = e^(2x)(x − 3) tại x = 0 là: A. −7 · B. −5 · C. −3 · D. 5
+
+f'(x) = 2e^(2x)(x − 3) + e^(2x) = e^(2x)(2x − 5). f'(0) = −5. Chọn B.
+
+> Câu 7. Hàm số f(x) = 2x² − 8x + 5 đơn điệu giảm trên khoảng: A. (0, 4) · B. (1, 3) · C. (−2, −1) · D. (3, 5)
+
+f'(x) = 4x − 8 < 0 ⇔ x < 2. Hàm giảm trên (−∞; 2), trong các khoảng đã cho chỉ có (−2; −1) nằm trong (−∞; 2). Chọn C.
+
+> Câu 8. Biết ∫₁ᵃ (−3/x²) dx = 2 với a > 0. Giá trị của a là: A. 2/5 · B. 1/2 · C. 3/5 · D. 3/4
+
+∫₁ᵃ (−3/x²) dx = 3/a − 3 = 2 ⇔ 3/a = 5 ⇔ a = 3/5. Chọn C.
+
+### Phần II. Tự luận (mỗi câu 2 điểm)
+
+> Câu 1. Xác định khoảng tăng, giảm và tìm cực trị của hàm số y = (2x − 1)²(1 − 3x)³
+
+Tập xác định: D = ℝ.
+
+y' = 2(2x − 1)·2·(1 − 3x)³ + (2x − 1)²·3(1 − 3x)²·(−3)
+
+= (2x − 1)(1 − 3x)²[4(1 − 3x) − 9(2x − 1)]
+
+= (2x − 1)(1 − 3x)²(4 − 12x − 18x + 9)
+
+= (2x − 1)(1 − 3x)²(13 − 30x)
+
+y' = 0 ⇔ x = 1/3 hoặc x = 13/30 hoặc x = 1/2 (1/3 < 13/30 < 1/2).
+
+Vì (1 − 3x)² ≥ 0 nên dấu của y' là dấu của (2x − 1)(13 − 30x):
+
+– Với x < 13/30: 2x − 1 < 0 và 13 − 30x > 0 nên y' < 0. Qua x = 1/3 thì y' không đổi dấu.
+
+– Với 13/30 < x < 1/2: 2x − 1 < 0 và 13 − 30x < 0 nên y' > 0.
+
+– Với x > 1/2: 2x − 1 > 0 và 13 − 30x < 0 nên y' < 0.
+
+Kết luận:
+
+– Hàm số giảm trên (−∞; 13/30) và (1/2; +∞), tăng trên (13/30; 1/2).
+
+– Hàm đạt cực tiểu tại x = 13/30: khi đó 2x − 1 = −2/15, 1 − 3x = −3/10, nên y_CT = (4/225)·(−27/1000) = −3/6250 = −0,00048.
+
+– Hàm đạt cực đại tại x = 1/2, y_CĐ = 0.
+
+– x = 1/3 không phải điểm cực trị.
+
+> Câu 2. Tìm tích phân I = ∫₀¹ (1 − 3x)e^(2x) dx
+
+Đặt u = 1 − 3x ⇒ du = −3dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+
+I = [(1/2)(1 − 3x)e^(2x)] từ 0 đến 1 + (3/2)∫₀¹ e^(2x) dx
+
+= (−e² − 1/2) + (3/2)·[(1/2)e^(2x)] từ 0 đến 1
+
+= −e² − 1/2 + (3/4)(e² − 1)
+
+= −e²/4 − 5/4
+
+Vậy I = −(e² + 5)/4 ≈ −3,10.
+
+> Câu 3. Tìm cực trị của hàm số w = x² − 2xy + 5y² + x + 2y + 5
+
+Điều kiện cần:
+
+w'x = 2x − 2y + 1 = 0
+
+w'y = −2x + 10y + 2 = 0
+
+Cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8, suy ra x = y − 1/2 = −7/8.
+
+Điểm dừng M(−7/8; −3/8).
+
+Điều kiện đủ: a11 = w''xx = 2, a12 = w''xy = −2, a22 = w''yy = 10.
+
+D = a11·a22 − a12² = 20 − 4 = 16 > 0 và a11 = 2 > 0.
+
+Vậy hàm số đạt cực tiểu tại M(−7/8; −3/8), w_CT = w(−7/8; −3/8) = 67/16.
