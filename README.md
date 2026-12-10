@@ -4,28 +4,29 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 
 ## Danh sách môn học
 
-| Môn | Học kỳ | Tín chỉ | Trạng thái | Đề cương | Câu hỏi | Đề thi thật | Điểm |
-|-----|--------|---------|------------|----------|---------|-------------|------|
-| [Phát triển kỹ năng cá nhân](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/README.md) (TXPSD01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/de-cuong.md) | [❓](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/ngan-hang-theo-chu-de.md) | | |
-| [Nhập môn Internet và E-learning](mon-hoc/txict01-nhap-mon-internet-va-elearning/README.md) (TXICT01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txict01-nhap-mon-internet-va-elearning/de-cuong.md) | [❓](mon-hoc/txict01-nhap-mon-internet-va-elearning/ngan-hang-theo-chu-de.md) | | |
-| [Kỹ năng quản trị](mon-hoc/txqtkd116-ky-nang-quan-tri/README.md) (TXQTKD116) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtkd116-ky-nang-quan-tri/de-cuong.md) | [❓](mon-hoc/txqtkd116-ky-nang-quan-tri/ngan-hang-theo-chu-de.md) | | |
-| [Quản trị kinh doanh 1](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/README.md) (TXQTTH01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/de-cuong.md) | [❓](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/ngan-hang-theo-chu-de.md) | | |
-| [Kinh tế vĩ mô 1](mon-hoc/txkhma01-kinh-te-vi-mo-1/README.md) (TXKHMA01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txkhma01-kinh-te-vi-mo-1/de-cuong.md) | [❓](mon-hoc/txkhma01-kinh-te-vi-mo-1/ngan-hang-theo-chu-de.md) | | |
-| [Toán cho các nhà kinh tế](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/README.md) (TOCB1110) | 06/09 | 3 | 🟡 | [📄](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/de-cuong.md) | [❓](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/ngan-hang-theo-chu-de.md) | | |
-| [Kinh tế chính trị Mác-Lênin](mon-hoc/txllnl1106-kinh-te-chinh-tri/README.md) (LLNL1106) | 06/09 | 2 | 🟡 | [📄](mon-hoc/txllnl1106-kinh-te-chinh-tri/de-cuong.md) | [❓](mon-hoc/txllnl1106-kinh-te-chinh-tri/ngan-hang-theo-chu-de.md) | | |
-| [Nguyên lý kế toán](mon-hoc/txktke01-nguyen-ly-ke-toan/README.md) (TXKTKE01) | 15/11 | 3 | ⚪ | [📄](mon-hoc/txktke01-nguyen-ly-ke-toan/de-cuong.md) | [❓](mon-hoc/txktke01-nguyen-ly-ke-toan/ngan-hang-theo-chu-de.md) | | |
-| [Khoa học dữ liệu cơ bản trong kinh tế và kinh doanh](mon-hoc/fda61201v-khoa-hoc-du-lieu/README.md) (FDA.6.1.2.01.V) | 15/11 | 3 | ⚪ | [📄](mon-hoc/fda61201v-khoa-hoc-du-lieu/de-cuong.md) | [❓](mon-hoc/fda61201v-khoa-hoc-du-lieu/ngan-hang-theo-chu-de.md) | | |
-| [Chủ nghĩa xã hội khoa học](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/README.md) (LLNL1107/TXLLNL1107) | 15/11 | 2 | 🟡 | [📄](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/de-cuong.md) | [❓](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/ngan-hang-theo-chu-de.md) | | |
-| [Pháp luật đại cương](mon-hoc/txlucs1129-phap-luat-dai-cuong/README.md) (TXLUCS1129) | 15/11 | 3 | ⚪ | [📄](mon-hoc/txlucs1129-phap-luat-dai-cuong/de-cuong.md) | [❓](mon-hoc/txlucs1129-phap-luat-dai-cuong/ngan-hang-theo-chu-de.md) | | |
-| [Kinh tế học vi mô](mon-hoc/kinh-te-hoc-vi-mo/README.md) (mã cần xác minh) | cần xác minh | | ⚪ | [📄](mon-hoc/kinh-te-hoc-vi-mo/de-cuong.md) | [❓](mon-hoc/kinh-te-hoc-vi-mo/ngan-hang-theo-chu-de.md) | [📝 05/12/2026](mon-hoc/kinh-te-hoc-vi-mo/de-thi-that.md) | |
+| Môn | Học kỳ | Tín chỉ | Trạng thái | Đề cương | Câu hỏi | Đề thi mẫu | Đề thi thật | Điểm |
+|-----|--------|---------|------------|----------|---------|------------|-------------|------|
+| [Phát triển kỹ năng cá nhân](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/README.md) (TXPSD01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/de-cuong.md) | [❓](mon-hoc/txpsd01-phat-trien-ky-nang-ca-nhan/ngan-hang-theo-chu-de.md) | | | |
+| [Nhập môn Internet và E-learning](mon-hoc/txict01-nhap-mon-internet-va-elearning/README.md) (TXICT01) | 05/07 | 3 | 🟡 | [📄](mon-hoc/txict01-nhap-mon-internet-va-elearning/de-cuong.md) | [❓](mon-hoc/txict01-nhap-mon-internet-va-elearning/ngan-hang-theo-chu-de.md) | | | |
+| [Kỹ năng quản trị](mon-hoc/txqtkd116-ky-nang-quan-tri/README.md) (TXQTKD116) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtkd116-ky-nang-quan-tri/de-cuong.md) | [❓](mon-hoc/txqtkd116-ky-nang-quan-tri/ngan-hang-theo-chu-de.md) | [📝](mon-hoc/txqtkd116-ky-nang-quan-tri/de-thi-mau.md) | | |
+| [Quản trị kinh doanh 1](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/README.md) (TXQTTH01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/de-cuong.md) | [❓](mon-hoc/txqtth01-quan-tri-kinh-doanh-1/ngan-hang-theo-chu-de.md) | | | |
+| [Kinh tế vĩ mô 1](mon-hoc/txkhma01-kinh-te-vi-mo-1/README.md) (TXKHMA01) | 06/09 | 3 | 🟡 | [📄](mon-hoc/txkhma01-kinh-te-vi-mo-1/de-cuong.md) | [❓](mon-hoc/txkhma01-kinh-te-vi-mo-1/ngan-hang-theo-chu-de.md) | | | |
+| [Toán cho các nhà kinh tế](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/README.md) (TOCB1110) | 06/09 | 3 | 🟡 | [📄](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/de-cuong.md) | [❓](mon-hoc/tocb1110-toan-cho-cac-nha-kinh-te/ngan-hang-theo-chu-de.md) | | | |
+| [Kinh tế chính trị Mác-Lênin](mon-hoc/txllnl1106-kinh-te-chinh-tri/README.md) (LLNL1106) | 06/09 | 2 | 🟡 | [📄](mon-hoc/txllnl1106-kinh-te-chinh-tri/de-cuong.md) | [❓](mon-hoc/txllnl1106-kinh-te-chinh-tri/ngan-hang-theo-chu-de.md) | | | |
+| [Nguyên lý kế toán](mon-hoc/txktke01-nguyen-ly-ke-toan/README.md) (TXKTKE01) | 15/11 | 3 | ⚪ | [📄](mon-hoc/txktke01-nguyen-ly-ke-toan/de-cuong.md) | [❓](mon-hoc/txktke01-nguyen-ly-ke-toan/ngan-hang-theo-chu-de.md) | | | |
+| [Khoa học dữ liệu cơ bản trong kinh tế và kinh doanh](mon-hoc/fda61201v-khoa-hoc-du-lieu/README.md) (FDA.6.1.2.01.V) | 15/11 | 3 | ⚪ | [📄](mon-hoc/fda61201v-khoa-hoc-du-lieu/de-cuong.md) | [❓](mon-hoc/fda61201v-khoa-hoc-du-lieu/ngan-hang-theo-chu-de.md) | | | |
+| [Chủ nghĩa xã hội khoa học](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/README.md) (LLNL1107/TXLLNL1107) | 15/11 | 2 | 🟡 | [📄](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/de-cuong.md) | [❓](mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/ngan-hang-theo-chu-de.md) | | | |
+| [Pháp luật đại cương](mon-hoc/txlucs1129-phap-luat-dai-cuong/README.md) (TXLUCS1129) | 15/11 | 3 | ⚪ | [📄](mon-hoc/txlucs1129-phap-luat-dai-cuong/de-cuong.md) | [❓](mon-hoc/txlucs1129-phap-luat-dai-cuong/ngan-hang-theo-chu-de.md) | | | |
+| [Kinh tế học vi mô](mon-hoc/kinh-te-hoc-vi-mo/README.md) (mã cần xác minh) | cần xác minh | | ⚪ | [📄](mon-hoc/kinh-te-hoc-vi-mo/de-cuong.md) | [❓](mon-hoc/kinh-te-hoc-vi-mo/ngan-hang-theo-chu-de.md) | | [📝 05/12/2026](mon-hoc/kinh-te-hoc-vi-mo/de-thi-that.md) | |
 
 Học kỳ: ghi theo **mã học kỳ** của trường (VD `05/07`). Một năm có 4 học kỳ, không theo chu kỳ cố định.
 Trạng thái: 🟢 đã xong · 🟡 đang học · ⚪ chưa học
+Đề thi mẫu: link tới `de-thi-mau.md` của môn (giải từng đề mẫu/đề thi thử). Để trống là chưa giải.
 Đề thi thật: link tới `de-thi-that.md` của môn (đáp án, lời giải từng mã đề). Để trống là chưa có đề thật (đề mẫu, đề thi thử nằm trong ngân hàng câu hỏi).
 
 <!--
 Mẫu một dòng:
-| [Kinh tế vi mô 1](mon-hoc/kinh-te-vi-mo-1/README.md) | 05/07 | 3 | 🟡 | [📄](mon-hoc/kinh-te-vi-mo-1/de-cuong.md) | [❓](mon-hoc/kinh-te-vi-mo-1/ngan-hang-cau-hoi.md) | | |
+| [Kinh tế vi mô 1](mon-hoc/kinh-te-vi-mo-1/README.md) | 05/07 | 3 | 🟡 | [📄](mon-hoc/kinh-te-vi-mo-1/de-cuong.md) | [❓](mon-hoc/kinh-te-vi-mo-1/ngan-hang-cau-hoi.md) | | | |
 -->
 
 ## Tra cứu bằng NotebookLM
