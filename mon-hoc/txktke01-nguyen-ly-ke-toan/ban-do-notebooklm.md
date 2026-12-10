@@ -37,6 +37,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/bai-3-ke-toan-doanh-thu-chi-phi.pdf` | Bài 3 — Kế toán doanh thu, chi phí và xác định kết quả kinh doanh | Tài liệu gốc |
 | `tai-lieu/bai-4-ke-toan-tai-san.pdf` | Bài 4 — Kế toán tài sản | Tài liệu gốc |
 | `tai-lieu/bai-5-ke-toan-no-phai-tra-von-chu-so-huu.pdf` | Bài 5 — Kế toán nợ phải trả và vốn chủ sở hữu | Tài liệu gốc |
+| `tai-lieu/hinh` | hinh | Tài liệu gốc |
 
 ## 2. Quy ước đọc
 
@@ -57,11 +58,15 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** bài giảng trong [`tai-lieu/`](tai-lieu/) — 5 bài, mỗi bài là một chương (Chương 1-5).
+> **Nguồn:** bài giảng trong [`tai-lieu/`](tai-lieu/) — 5 bài, mỗi bài là một chương (Chương 1-5); đề thi mẫu [00-de-thi-mau-tu-xa.pdf](tai-lieu/00-de-thi-mau-tu-xa.pdf). Sơ đồ trong bài giảng được vẽ lại bằng matplotlib, script ở [tai-lieu/hinh/ve.py](tai-lieu/hinh/ve.py).
 >
-> **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. (Chưa có dữ liệu LTTN/đề thi thật nên mức ⭐ ở đây là ước lượng theo khối lượng nội dung — cần điều chỉnh khi có kết quả LTTN).
+> **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Mức ⭐ ước lượng theo số câu LTTN của từng bài trong [ngân hàng 215 câu](ngan-hang-cau-hoi.md) và theo đề thi mẫu (chưa có đề thi thật).
 >
-> **Mỗi bài có mục 🎯 "Đề hỏi gì"**, hiện chỉ có câu hỏi ôn tập cuối chương trong bài giảng (chưa có LTTN hệ thống — sẽ bổ sung khi nạp). Câu hỏi và đáp án nằm ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md) (hiện còn trống, chờ nạp LTTN).
+> **Mỗi bài có mục 🎯 "Đề hỏi gì"** tóm tắt dạng câu của đề thi mẫu, LTTN hệ thống và câu ôn tập cuối bài. Câu hỏi và đáp án đầy đủ ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
+>
+> **Đề thi cuối kỳ (theo đề thi mẫu, 90 phút):** Phần I — 10 câu trắc nghiệm (4 điểm); Phần II — 2 nhận định Đúng/Sai có giải thích (2 điểm); Phần III — bài tập tổng hợp (4 điểm): từ bảng số phát sinh các tài khoản, **xác định kết quả kinh doanh, lập bút toán kết chuyển, lập Bảng cân đối kế toán** (xem [mục 3.6](#36-bài-tập-tổng-hợp-phần-iii-đề-thi-xác-định-kqkd-kết-chuyển-lập-bảng-cân-đối-kế-toán)).
+>
+> ⚠️ = ý suy luận ngoài bài giảng hoặc chỗ bài giảng có số liệu/ghi chép mâu thuẫn, cần đối chiếu.
 
 ## 3. Các phần của `ngan-hang-cau-hoi.md`
 
@@ -131,23 +136,42 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 ## 5. Mục lục `de-cuong.md` (Đề cương)
 
 - Bài 1: Tổng quan về kế toán
-  - Tóm tắt
+  - 1.1. Bản chất và vai trò của kế toán
+  - 1.2. Hệ thống báo cáo tài chính
+  - 1.3. Các yếu tố trên báo cáo tài chính
+  - 1.4. Phương trình kế toán
+  - 1.5. Nguyên tắc kế toán và chuẩn mực
   - Khái niệm / con số cần thuộc
   - 🎯 Đề hỏi gì
 - Bài 2: Ghi nhận trong hệ thống kế toán
-  - Tóm tắt
+  - 2.1. Quy trình kế toán và phân tích nghiệp vụ bằng phương trình kế toán
+  - 2.2. Tài khoản kế toán và phương pháp ghi sổ kép
+  - 2.3. Sổ nhật ký, sổ cái, bảng cân đối thử
+  - 2.4. Tổng hợp ảnh hưởng của nghiệp vụ tới các báo cáo tài chính
   - Khái niệm / con số cần thuộc
   - 🎯 Đề hỏi gì
 - Bài 3: Kế toán doanh thu, chi phí và xác định kết quả kinh doanh
-  - Tóm tắt
+  - 3.1. Doanh thu: khái niệm, phân loại
+  - 3.2. Đo lường và ghi nhận doanh thu
+  - 3.3. Phương pháp kế toán doanh thu
+  - 3.4. Chi phí: khái niệm, phân loại, ghi nhận
+  - 3.5. Xác định kết quả kinh doanh
+  - 3.6. Bài tập tổng hợp (Phần III đề thi): xác định KQKD, kết chuyển, lập Bảng cân đối kế toán
+  - 3.7. Trình bày trên báo cáo tài chính
   - Khái niệm / con số cần thuộc
   - 🎯 Đề hỏi gì
 - Bài 4: Kế toán tài sản
-  - Tóm tắt
+  - 4.1. Tài sản ngắn hạn và kế toán tiền, công nợ phải thu
+  - 4.2. Kế toán hàng tồn kho
+  - 4.3. Tài sản cố định hữu hình — ghi nhận, nguyên giá
+  - 4.4. Khấu hao TSCĐ
+  - 4.5. Thanh lý, nhượng bán TSCĐ hữu hình
   - Khái niệm / con số cần thuộc
   - 🎯 Đề hỏi gì
 - Bài 5: Kế toán nợ phải trả và vốn chủ sở hữu
-  - Tóm tắt
+  - 5.1. Nợ phải trả: khái niệm, phân loại, nguyên tắc
+  - 5.2. Kế toán nợ phải trả ngắn hạn
+  - 5.3. Kế toán vốn chủ sở hữu
   - Khái niệm / con số cần thuộc
   - 🎯 Đề hỏi gì
 
