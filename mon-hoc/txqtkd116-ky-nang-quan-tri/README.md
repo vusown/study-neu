@@ -98,7 +98,7 @@
 
 ## Đề cương và câu hỏi
 
-- [Giải đề thi mẫu](de-thi-mau.md): 4 đề mẫu xếp đúng thứ tự đề, mỗi ý kèm đáp án gợi ý. **Dùng để luyện đề bấm giờ 90 phút**.
+- [Giải đề thi mẫu](de-thi-mau.md): 4 đề mẫu xếp đúng thứ tự đề, mỗi ý kèm bài làm mẫu viết như khi đi thi. **Dùng để luyện đề bấm giờ 90 phút**.
 - [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 270 câu (126 câu tự luận và câu hỏi slide, 144 câu trắc nghiệm hệ thống) gom theo 6 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
 - [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 270 câu, xếp theo nguồn. Câu 1–23 là 4 đề thi mẫu, câu 127 trở đi là trắc nghiệm hệ thống.
 - [Đề cương theo bài](de-cuong.md)

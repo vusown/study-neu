@@ -166,7 +166,7 @@ def build(d):
           "| `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |",
           "| `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |"]
     if (d / "de-thi-mau.md").exists():
-        L.append("| `de-thi-mau.md` | Giải đề thi mẫu: từng đề theo đúng thứ tự câu, kèm đáp án gợi ý | Luyện đề mẫu, đáp án câu X của đề mẫu Y |")
+        L.append("| `de-thi-mau.md` | Giải đề thi mẫu: từng đề theo đúng thứ tự câu, kèm bài làm mẫu | Luyện đề mẫu, đáp án câu X của đề mẫu Y |")
     if (d / "de-thi-that.md").exists():
         L.append("| `de-thi-that.md` | Đề thi thật: nhận xét đề, đáp án từng mã đề, trỏ về số câu ngân hàng | Luyện đề, đáp án câu X của mã đề Y |")
     tl = d / "tai-lieu"
