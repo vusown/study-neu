@@ -1,8 +1,8 @@
 # Đề thi thật — Toán cho các nhà kinh tế
 
 > **Nguồn:** ảnh chụp 2 mã đề thi ngày **29/11/2026, ca 6**, hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, **60 phút**, không dùng tài liệu: [mã 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf), [mã 26724](tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf). Cấu trúc đúng như đề cương: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**.
-> - Chưa có đáp án chính thức. Dưới đây là **bài làm mẫu tự giải**, trình bày như bài viết tay trên giấy thi (đã kiểm tra lại bằng tính số). Đề bài in trong khung trích dẫn, phần chữ thường bên dưới là bài làm.
-> - Hai mã đề **cùng dạng từng câu, chỉ đổi số** (câu 1 trắc nghiệm giống hệt nhau). Lời giải có ghi bước và lỗi hay gặp: câu 296–316 trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md).
+> - Chưa có đáp án chính thức của trường. Bài làm mẫu dưới đây do repo tự giải, đã đối chiếu **khớp toàn bộ** (8 câu trắc nghiệm và 3 câu tự luận của cả hai mã đề) với đáp án tham khảo của một trung tâm luyện thi; bản đáp án đó ghi bản quyền nên không lưu vào repo (tiêu đề bản đáp án ghi nhầm "tuyển sinh cao học 01/02/2025"). Trình bày như bài viết tay trên giấy thi: đề bài in trong khung trích dẫn, phần chữ thường bên dưới là bài làm.
+> - Hai mã đề **cùng dạng từng câu, chỉ đổi số** (câu 1 trắc nghiệm giống hệt nhau). Lời giải có ghi bước và lỗi hay gặp: câu 296–318 trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md).
 
 ---
 
@@ -217,3 +217,61 @@ Cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8, suy ra x = y − 1/2 = �
 D = a11·a22 − a12² = 20 − 4 = 16 > 0 và a11 = 2 > 0.
 
 Vậy hàm số đạt cực tiểu tại M(−7/8; −3/8), w_CT = w(−7/8; −3/8) = 67/16.
+
+---
+
+## Mã đề 26725 (chưa có ảnh đề)
+
+> Chỉ có đáp án tham khảo, chưa có ảnh đề nên phần trắc nghiệm chưa chép được câu hỏi. Đáp án trắc nghiệm 1–8: C B B C C D D C. Câu tự luận 3 giống hệt mã 26724.
+
+### Phần II. Tự luận (mỗi câu 2 điểm)
+
+> Câu 1. Xác định khoảng tăng, giảm và tìm cực trị của hàm số y = (1 − 2x)²(1 + 3x)³
+
+Tập xác định: D = ℝ.
+
+y' = 2(1 − 2x)·(−2)·(1 + 3x)³ + (1 − 2x)²·3(1 + 3x)²·3
+
+= (1 − 2x)(1 + 3x)²[−4(1 + 3x) + 9(1 − 2x)]
+
+= (1 − 2x)(1 + 3x)²(−12x − 4 + 9 − 18x)
+
+= (1 − 2x)(1 + 3x)²(5 − 30x)
+
+y' = 0 ⇔ x = −1/3 hoặc x = 1/6 hoặc x = 1/2.
+
+Vì (1 + 3x)² ≥ 0 nên dấu của y' là dấu của (1 − 2x)(5 − 30x):
+
+– Với x < 1/6: 1 − 2x > 0 và 5 − 30x > 0 nên y' > 0. Qua x = −1/3 thì y' không đổi dấu.
+
+– Với 1/6 < x < 1/2: 1 − 2x > 0 và 5 − 30x < 0 nên y' < 0.
+
+– Với x > 1/2: 1 − 2x < 0 và 5 − 30x < 0 nên y' > 0.
+
+Kết luận:
+
+– Hàm số tăng trên (−∞; 1/6) và (1/2; +∞), giảm trên (1/6; 1/2).
+
+– Hàm đạt cực đại tại x = 1/6: khi đó 1 − 2x = 2/3, 1 + 3x = 3/2, nên y_CĐ = (2/3)²·(3/2)³ = 3/2.
+
+– Hàm đạt cực tiểu tại x = 1/2, y_CT = 0.
+
+– x = −1/3 không phải điểm cực trị.
+
+> Câu 2. Tìm tích phân I = ∫₀¹ (x − 3)e^(2x) dx
+
+Đặt u = x − 3 ⇒ du = dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+
+I = [(1/2)(x − 3)e^(2x)] từ 0 đến 1 − (1/2)∫₀¹ e^(2x) dx
+
+= (−e² + 3/2) − (1/2)·[(1/2)e^(2x)] từ 0 đến 1
+
+= −e² + 3/2 − (1/4)(e² − 1)
+
+= −(5/4)e² + 7/4
+
+Vậy I = (7 − 5e²)/4 ≈ −7,49.
+
+> Câu 3. Tìm cực trị của hàm số w = x² − 2xy + 5y² + x + 2y + 5
+
+Giống câu 3 tự luận mã 26724: hàm số đạt cực tiểu tại M(−7/8; −3/8), w_CT = 67/16.

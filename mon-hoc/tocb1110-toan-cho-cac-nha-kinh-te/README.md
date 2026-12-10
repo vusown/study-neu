@@ -106,8 +106,8 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 ## Đề cương và câu hỏi
 
 - [Đề thi thật 29/11/2026](de-thi-that.md): 2 mã đề (26723, 26724), bài làm mẫu từng câu như đi thi. **Dùng để luyện đề bấm giờ 60 phút**.
-- [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 316 câu gom theo 12 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
-- [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 316 câu, xếp theo nguồn. Câu 1–106 là ví dụ có lời giải trong bài giảng; câu 107 trở đi là trắc nghiệm hệ thống (LTTN) và đề mẫu; câu 296–316 là đề thi thật 29/11/2026.
+- [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 318 câu gom theo 12 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
+- [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 318 câu, xếp theo nguồn. Câu 1–106 là ví dụ có lời giải trong bài giảng; câu 107 trở đi là trắc nghiệm hệ thống (LTTN) và đề mẫu; câu 296–318 là đề thi thật 29/11/2026.
 - [Đề cương theo bài](de-cuong.md)
 - [Cách học thuộc](cach-hoc-thuoc.md)
 - [Bản đồ tra cứu cho NotebookLM](ban-do-notebooklm.md): file nào, mục nào, câu số mấy thuộc chủ đề nào. Tải lên NotebookLM cùng các file .md của môn. Tạo lại bằng `python3 scripts/tao-ban-do-notebooklm.py`

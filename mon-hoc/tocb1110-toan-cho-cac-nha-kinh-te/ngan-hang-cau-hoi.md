@@ -4294,7 +4294,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 ## Đề thi thật 29/11/2026 — Mã đề 26723
 
-> Nguồn: [ảnh mã đề 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf). Hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, ca 6, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. **Chưa có đáp án chính thức**, lời giải do repo tự giải và kiểm tra lại bằng tính số. Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
+> Nguồn: [ảnh mã đề 26723](tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf). Hệ E-Learning, thi tại ĐH Kinh tế Quốc dân, ca 6, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. Lời giải do repo tự giải, đã đối chiếu **khớp toàn bộ** với đáp án tham khảo của một trung tâm luyện thi (không phải đáp án chính thức của trường; bản đáp án có ghi bản quyền nên không lưu vào repo). Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
 
 **Câu 296.** Giả sử hàm lợi ích của người tiêu dùng khi mua x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U = x^(2/3)y^(1/2). Giá trị lợi ích của giỏ hàng hóa (x = 27, y = 36) là: _(Đề thi 29/11/2026 — mã 26723 câu 1; mã 26724 câu 1)_
 
@@ -4303,7 +4303,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. 45
 - **D. 54** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Thay số: U(27, 36) = 27^(2/3) · 36^(1/2).
 > 2. 27^(2/3) = (∛27)² = 3² = 9; 36^(1/2) = √36 = 6.
 > 3. **Kết quả: U = 9 · 6 = 54.**
@@ -4316,7 +4316,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 3** ✅
 - D. −2
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Điểm dừng: f_x = 0 và f_y = 0.
 > 2. f_x = 2x + y − a; tại M(2, −1): 4 − 1 − a = 0 ⇒ **a = 3**.
 > 3. Kiểm tra f_y = 6y + x + 4 = −6 + 2 + 4 = 0 ✓ (M thỏa cả hai phương trình).
@@ -4329,7 +4329,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 1.4** ✅
 - D. 1.6
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_y = 2·0.2·x^0.8·y^(−0.8) + 1 = 0.4·(x/y)^0.8 + 1.
 > 2. Tại (2, 2): x/y = 1 ⇒ f_y = 0.4 + 1 = **1.4**.
 > 3. ⚡ Lỗi hay gặp: quên đạo hàm của số hạng +y (được 0.4, không có trong phương án) hoặc lấy nhầm số mũ 0.8 của x.
@@ -4341,7 +4341,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. x² + 5x − 1
 - D. x² − 3x + 1
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f(g(x)) = f(x + 1): thay x bằng (x + 1) trong f.
 > 2. (x + 1)² + 3(x + 1) − 2 = x² + 2x + 1 + 3x + 3 − 2.
 > 3. **Kết quả: x² + 5x + 2.**
@@ -4354,7 +4354,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. 0.5
 - **D. 1** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Sản phẩm hiện vật cận biên của lao động: MPL = Q'(L) = 20 · 1/(2√L) = 10/√L.
 > 2. Tại L = 100: MPL = 10/√100 = 10/10 = **1**.
 > 3. Ý nghĩa: tăng thêm 1 đơn vị lao động từ mức 100 thì sản lượng tăng thêm khoảng 1 đơn vị.
@@ -4367,7 +4367,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. −3
 - **D. −7** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Quy tắc tích: f'(x) = 4e^(4x)(x − 2) + e^(4x) = e^(4x)(4x − 7).
 > 2. Tại x = 0: f'(0) = e⁰ · (−7) = **−7**.
 > 3. ⚡ Lỗi hay gặp: quên số hạng thứ hai e^(4x) của quy tắc tích (ra −8).
@@ -4379,7 +4379,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. (1, +∞)
 - **D. (−∞, −3/2)** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 8x + 12.
 > 2. Hàm giảm khi f'(x) < 0 ⟺ 8x + 12 < 0 ⟺ x < −3/2.
 > 3. **Kết quả: hàm giảm trên (−∞, −3/2).** Các khoảng A, B, C đều chứa điểm x > −3/2 nên sai.
@@ -4392,7 +4392,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 1/2** ✅
 - D. 3/4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Nguyên hàm: ∫ −3/x² dx = 3/x (vì (3/x)' = −3/x²).
 > 2. ∫₁ᵃ (−3/x²) dx = 3/a − 3/1 = 3/a − 3.
 > 3. Giải 3/a − 3 = 3 ⟺ 3/a = 6 ⟺ **a = 1/2**.
@@ -4400,7 +4400,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 304.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (−5x + 2)³(2x − 5)² _(Đề thi 29/11/2026 — mã 26723 tự luận câu 1)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Tập xác định:** ℝ.
 > - **Đạo hàm (quy tắc tích + hàm hợp):** y' = 3(−5x+2)²·(−5)·(2x−5)² + (−5x+2)³·2(2x−5)·2.
 > - **Đặt nhân tử chung (−5x+2)²(2x−5):** y' = (−5x+2)²(2x−5)[−15(2x−5) + 4(−5x+2)] = (−5x+2)²(2x−5)(83 − 50x).
@@ -4418,7 +4418,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 305.** Tìm tích phân: I = ∫₀¹ (x + 2)e^(−3x) dx _(Đề thi 29/11/2026 — mã 26723 tự luận câu 2)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Phương pháp:** tích phân từng phần, đặt u = x + 2 ⇒ du = dx; dv = e^(−3x)dx ⇒ v = −(1/3)e^(−3x).
 > - **Công thức:** I = [u·v]₀¹ − ∫₀¹ v du = [−(1/3)(x+2)e^(−3x)]₀¹ + (1/3)∫₀¹ e^(−3x) dx.
 > - **Phần thứ nhất:** −(1/3)·3·e^(−3) + (1/3)·2·1 = −e^(−3) + 2/3.
@@ -4428,7 +4428,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 306.** Tìm cực trị của hàm số: w = 5x² + 2xy + 3y² − x + 3y + 1 _(Đề thi 29/11/2026 — mã 26723 tự luận câu 3)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Điều kiện cần (điểm dừng):** w_x = 10x + 2y − 1 = 0; w_y = 2x + 6y + 3 = 0.
 > - **Giải hệ:** từ phương trình đầu y = (1 − 10x)/2, thế vào phương trình sau: 2x + 3(1 − 10x) + 3 = 0 ⟺ 28x = 6 ⟺ x = 3/14; y = −4/7.
 > - **Điều kiện đủ:** w_xx = 10, w_xy = 2, w_yy = 6 ⇒ D = 10·6 − 2² = 56 > 0 và w_xx = 10 > 0.
@@ -4443,7 +4443,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 3/5** ✅
 - D. 3/4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. ∫₁ᵃ (−3/x²) dx = [3/x]₁ᵃ = 3/a − 3.
 > 2. Giải 3/a − 3 = 2 ⟺ 3/a = 5 ⟺ **a = 3/5**.
 > 3. ⚡ Cùng dạng mã 26723 câu 8 (vế phải 3 ⇒ a = 1/2).
@@ -4459,7 +4459,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. −2
 - D. 4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_x = 2x − 2y − a; tại M(2, −1): 4 + 2 − a = 0 ⇒ **a = 6**.
 > 2. Kiểm tra f_y = −6y − 2x − 2 = 6 − 4 − 2 = 0 ✓.
 > 3. ⚡ Lỗi hay gặp: thay y = −1 vào −2y sai dấu (ra a = 2).
@@ -4471,7 +4471,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 0.2** ✅
 - D. 1.2
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_y = 3·0.4·x^0.6·y^(−0.6) − 1 = 1.2·(x/y)^0.6 − 1.
 > 2. Tại (2, 2): f_y = 1.2 − 1 = **0.2**.
 > 3. ⚡ Lỗi hay gặp: quên đạo hàm của −y (chọn nhầm 1.2).
@@ -4483,7 +4483,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. x² − 5x + 5** ✅
 - D. x² − x − 1
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f(x − 1) = (x − 1)² − 3(x − 1) + 1 = x² − 2x + 1 − 3x + 3 + 1.
 > 2. **Kết quả: x² − 5x + 5.**
 > 3. ⚡ Lỗi hay gặp: −3(x − 1) thành −3x − 3 (sai dấu), hoặc chọn A là chính f(x).
@@ -4495,7 +4495,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. 1
 - **D. 2** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. MPL = Q'(L) = 48/(2√L) = 24/√L.
 > 2. Tại L = 144: MPL = 24/12 = **2**.
 > 3. ⚡ Lỗi hay gặp: quên hệ số 1/2 (ra 4) hoặc tính sản phẩm bình quân Q/L = 48·12/144 = 4.
@@ -4507,7 +4507,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. −3
 - D. 5
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 2e^(2x)(x − 3) + e^(2x) = e^(2x)(2x − 5).
 > 2. Tại x = 0: f'(0) = **−5**.
 > 3. ⚡ Lỗi hay gặp: tính f(0) = −3 thay vì f'(0); quên số hạng e^(2x) (ra −6).
@@ -4519,7 +4519,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. (−2, −1)** ✅
 - D. (3, 5)
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 4x − 8 < 0 ⟺ x < 2: hàm giảm trên (−∞, 2).
 > 2. Chỉ khoảng (−2, −1) nằm trọn trong (−∞, 2). Các khoảng (0, 4), (1, 3), (3, 5) đều chứa điểm x > 2.
 > 3. **Kết quả: (−2, −1).**
@@ -4527,7 +4527,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 314.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Tập xác định:** ℝ.
 > - **Đạo hàm:** y' = 2(2x−1)·2·(1−3x)³ + (2x−1)²·3(1−3x)²·(−3).
 > - **Đặt nhân tử chung (2x−1)(1−3x)²:** y' = (2x−1)(1−3x)²[4(1−3x) − 9(2x−1)] = (2x−1)(1−3x)²(13 − 30x).
@@ -4545,7 +4545,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 315.** Tìm tích phân: I = ∫₀¹ (1 − 3x)e^(2x) dx _(Đề thi 29/11/2026 — mã 26724 tự luận câu 2)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Phương pháp:** tích phân từng phần, u = 1 − 3x ⇒ du = −3dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
 > - **Công thức:** I = [(1/2)(1−3x)e^(2x)]₀¹ + (3/2)∫₀¹ e^(2x) dx.
 > - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(1)(1) = −e² − 1/2.
@@ -4553,12 +4553,40 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > - **Cộng lại:** I = −e² − 1/2 + (3/4)e² − 3/4 = **−(e² + 5)/4 ≈ −3.097**.
 > - ⚡ **Lỗi hay gặp:** sai dấu ở −∫v du (du = −3dx nên thành +3/2∫e^(2x)dx); quên giá trị cận dưới tại x = 0.
 
-**Câu 316.** Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3)_
+**Câu 316.** Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3; mã 26725 tự luận câu 3)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Điểm dừng:** w_x = 2x − 2y + 1 = 0; w_y = −2x + 10y + 2 = 0.
 > - **Giải hệ:** cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8; x = y − 1/2 = −7/8.
 > - **Điều kiện đủ:** w_xx = 2, w_xy = −2, w_yy = 10 ⇒ D = 2·10 − (−2)² = 16 > 0, w_xx > 0.
 > - **Kết luận:** **cực tiểu** tại M(−7/8; −3/8), w_CT = **67/16** (= 4.1875).
 > - Tính w_CT: (49 − 42 + 45 − 56 − 48 + 320)/64 = 268/64 = 67/16.
 > - ⚡ **Lỗi hay gặp:** tính D = w_xx·w_yy + w_xy² (sai dấu); thay số nhầm dấu ở −2xy.
+
+## Đề thi thật 29/11/2026 — Mã đề 26725 (tự luận, câu mới)
+
+> Chưa có ảnh đề mã 26725. Hai câu dưới chép từ phần tự luận trong đáp án tham khảo của trung tâm luyện thi; câu 3 trùng câu 316. Phần trắc nghiệm mới có đáp án C B B C C D D C, chưa có đề nên chưa nạp.
+
+**Câu 317.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (1 − 2x)²(1 + 3x)³ _(Đề thi 29/11/2026 — mã 26725 tự luận câu 1)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm:** y' = 2(1−2x)·(−2)·(1+3x)³ + (1−2x)²·3(1+3x)²·3 = (1−2x)(1+3x)²[−4(1+3x) + 9(1−2x)] = (1−2x)(1+3x)²(5 − 30x).
+> - **Điểm tới hạn:** x = −1/3, x = 1/6, x = 1/2.
+> - **Xét dấu:** (1+3x)² ≥ 0 nên dấu y' là dấu của (1−2x)(5−30x):
+>   - x < 1/6: cả hai thừa số dương ⇒ y' > 0 (qua x = −1/3 **không đổi dấu**).
+>   - 1/6 < x < 1/2: (1−2x) > 0, (5−30x) < 0 ⇒ y' < 0.
+>   - x > 1/2: cả hai thừa số âm ⇒ y' > 0.
+> - **Kết luận khoảng:** hàm **tăng** trên (−∞; 1/6) và (1/2; +∞), **giảm** trên (1/6; 1/2).
+> - **Cực trị:** **cực đại tại x = 1/6**, y_CĐ = (2/3)²·(3/2)³ = **3/2**; **cực tiểu tại x = 1/2**, y_CT = 0; x = −1/3 không phải cực trị.
+> - ⚡ **Lỗi hay gặp:** quên hệ số −2 khi đạo hàm (1−2x)²; ở mã đề này hệ số bậc cao nhất dương nên thứ tự CĐ/CT ngược với mã 26723, 26724.
+
+**Câu 318.** Tìm tích phân: I = ∫₀¹ (x − 3)e^(2x) dx _(Đề thi 29/11/2026 — mã 26725 tự luận câu 2)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Phương pháp:** tích phân từng phần, u = x − 3 ⇒ du = dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+> - **Công thức:** I = [(1/2)(x−3)e^(2x)]₀¹ − (1/2)∫₀¹ e^(2x) dx.
+> - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(−3)(1) = −e² + 3/2.
+> - **Phần thứ hai:** (1/2)·[(1/2)e^(2x)]₀¹ = (1/4)(e² − 1).
+> - **Kết quả:** I = −e² + 3/2 − (1/4)e² + 1/4 = **(7 − 5e²)/4 ≈ −7.486**.
+> - ⚡ **Lỗi hay gặp:** sai dấu tại cận dưới (u(0) = −3 nên trừ đi −3/2 thành +3/2).

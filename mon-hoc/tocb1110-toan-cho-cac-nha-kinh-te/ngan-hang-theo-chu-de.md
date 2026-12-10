@@ -1,6 +1,6 @@
 # Ngân hàng câu hỏi theo chủ đề — Toán cho các nhà kinh tế
 
-> Gồm đúng 316 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các dạng bài giống nhau cùng lúc.
+> Gồm đúng 318 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các dạng bài giống nhau cùng lúc.
 > - Mỗi chủ đề mở đầu bằng 🔑 **Ghi nhớ**: công thức, các bước giải và bẫy của cả nhóm câu.
 > - _(câu N)_ là số câu trong file ngân hàng gốc. Lời giải theo bài giảng; câu trắc nghiệm hệ thống theo **đáp án hệ thống**. ⚡ là câu có bẫy hoặc slide in nhầm, ❌ là câu từng làm sai.
 > - Số viết theo kiểu bài giảng: dấu chấm thập phân, dấu phẩy phân cách nghìn.
@@ -11,11 +11,11 @@
 - [Bài 1 — Hàm số và giới hạn](#bài-1--hàm-số-và-giới-hạn) — 26 câu
 - [Bài 2 — Đạo hàm và vi phân của hàm số (Phần 1)](#bài-2--đạo-hàm-và-vi-phân-của-hàm-số-phần-1) — 28 câu
 - [Bài 3 — Đạo hàm và vi phân của hàm số (Phần 2)](#bài-3--đạo-hàm-và-vi-phân-của-hàm-số-phần-2) — 30 câu
-- [Bài 4 — Một số ứng dụng của đạo hàm (Phần 1)](#bài-4--một-số-ứng-dụng-của-đạo-hàm-phần-1) — 29 câu
+- [Bài 4 — Một số ứng dụng của đạo hàm (Phần 1)](#bài-4--một-số-ứng-dụng-của-đạo-hàm-phần-1) — 30 câu
 - [Bài 5 — Một số ứng dụng của đạo hàm (Phần 2)](#bài-5--một-số-ứng-dụng-của-đạo-hàm-phần-2) — 21 câu
 - [Bài 6 — Phép toán tích phân (Phần 1)](#bài-6--phép-toán-tích-phân-phần-1) — 53 câu
 - [Bài 7 — Phép toán tích phân (Phần 2)](#bài-7--phép-toán-tích-phân-phần-2) — 25 câu
-- [Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)](#bài-8--một-số-chủ-đề-tích-phân-chọn-lọc-phần-1) — 8 câu
+- [Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)](#bài-8--một-số-chủ-đề-tích-phân-chọn-lọc-phần-1) — 9 câu
 - [Bài 9 — Một số chủ đề tích phân chọn lọc (Phần 2)](#bài-9--một-số-chủ-đề-tích-phân-chọn-lọc-phần-2) — 20 câu
 - [Bài 10 — Hàm số nhiều biến và đạo hàm riêng](#bài-10--hàm-số-nhiều-biến-và-đạo-hàm-riêng) — 32 câu
 - [Bài 11 — Cực trị của hàm số nhiều biến (Phần 1)](#bài-11--cực-trị-của-hàm-số-nhiều-biến-phần-1) — 23 câu
@@ -99,7 +99,7 @@
 - C. x² + 5x − 1
 - D. x² − 3x + 1
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f(g(x)) = f(x + 1): thay x bằng (x + 1) trong f.
 > 2. (x + 1)² + 3(x + 1) − 2 = x² + 2x + 1 + 3x + 3 − 2.
 > 3. **Kết quả: x² + 5x + 2.**
@@ -112,7 +112,7 @@
 - **C. x² − 5x + 5** ✅
 - D. x² − x − 1
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f(x − 1) = (x − 1)² − 3(x − 1) + 1 = x² − 2x + 1 − 3x + 3 + 1.
 > 2. **Kết quả: x² − 5x + 5.**
 > 3. ⚡ Lỗi hay gặp: −3(x − 1) thành −3x − 3 (sai dấu), hoặc chọn A là chính f(x).
@@ -660,7 +660,7 @@
 - C. −3
 - **D. −7** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Quy tắc tích: f'(x) = 4e^(4x)(x − 2) + e^(4x) = e^(4x)(4x − 7).
 > 2. Tại x = 0: f'(0) = e⁰ · (−7) = **−7**.
 > 3. ⚡ Lỗi hay gặp: quên số hạng thứ hai e^(4x) của quy tắc tích (ra −8).
@@ -672,7 +672,7 @@
 - C. −3
 - D. 5
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 2e^(2x)(x − 3) + e^(2x) = e^(2x)(2x − 5).
 > 2. Tại x = 0: f'(0) = **−5**.
 > 3. ⚡ Lỗi hay gặp: tính f(0) = −3 thay vì f'(0); quên số hạng e^(2x) (ra −6).
@@ -986,7 +986,7 @@
 - C. 0.5
 - **D. 1** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Sản phẩm hiện vật cận biên của lao động: MPL = Q'(L) = 20 · 1/(2√L) = 10/√L.
 > 2. Tại L = 100: MPL = 10/√100 = 10/10 = **1**.
 > 3. Ý nghĩa: tăng thêm 1 đơn vị lao động từ mức 100 thì sản lượng tăng thêm khoảng 1 đơn vị.
@@ -999,7 +999,7 @@
 - C. 1
 - **D. 2** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. MPL = Q'(L) = 48/(2√L) = 24/√L.
 > 2. Tại L = 144: MPL = 24/12 = **2**.
 > 3. ⚡ Lỗi hay gặp: quên hệ số 1/2 (ra 4) hoặc tính sản phẩm bình quân Q/L = 48·12/144 = 4.
@@ -1362,7 +1362,7 @@
 - C. (1, +∞)
 - **D. (−∞, −3/2)** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 8x + 12.
 > 2. Hàm giảm khi f'(x) < 0 ⟺ 8x + 12 < 0 ⟺ x < −3/2.
 > 3. **Kết quả: hàm giảm trên (−∞, −3/2).** Các khoảng A, B, C đều chứa điểm x > −3/2 nên sai.
@@ -1375,13 +1375,13 @@
 - **C. (−2, −1)** ✅
 - D. (3, 5)
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f'(x) = 4x − 8 < 0 ⟺ x < 2: hàm giảm trên (−∞, 2).
 > 2. Chỉ khoảng (−2, −1) nằm trọn trong (−∞, 2). Các khoảng (0, 4), (1, 3), (3, 5) đều chứa điểm x > 2.
 > 3. **Kết quả: (−2, −1).**
 > 4. ⚡ Lỗi hay gặp: chọn khoảng chứa đỉnh x = 2 như (1, 3) vì thấy "gần đỉnh".
 
-### 4.2. Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng (12 câu)
+### 4.2. Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng (13 câu)
 
 > 🔑 **Ghi nhớ:** **Số tới hạn** c thuộc tập xác định, f'(c) = 0 hoặc f'(c) không tồn tại; **điểm tới hạn** là (c, f(c)). Cực trị chỉ xảy ra tại điểm tới hạn. Các bước: (1) tập xác định; (2) giải f' = 0, loại nghiệm ngoài tập xác định; (3) tính f(c) ra tọa độ điểm tới hạn; (4) xét dấu f' trên các khoảng; (5) f' đổi + → − là **cực đại**, − → + là **cực tiểu**, không đổi dấu là không cực trị. ⚡ Slide Ví dụ 2 ghi f'(−2) = −64 (in nhầm), đúng là −48. Số đáng nhớ: Ví dụ 2 A(−1, 1), C(1, 1) cực tiểu, B(0, 3) cực đại; Ví dụ 3 R'(t) = −63(t − 7)(t + 9)/(t² + 63)², doanh thu tối đa tại t = 7 tuần, R(7) = 3.5 triệu đô-la. ⚡ Hàm y = (2x − 1)³(x + 2)² có vẻ 3 số tới hạn (x = 1/2, −2, −1) nhưng chỉ **2 cực trị tương đối**: tại x = 1/2 nhân tử (2x − 1)² là luỹ thừa chẵn nên đạo hàm **không đổi dấu** qua đó, không phải cực trị. Hệ thống: y=(3x−2)⁴(x+1)³ chỉ có 2 cực trị (nghiệm x=−1 số mũ chẵn không đổi dấu, loại); y'=(2x−1)³(x+3)²(x−2)⁴eˣ⁺¹ chỉ có 1 cực tiểu (tại x=1/2).
 
@@ -1529,7 +1529,7 @@
 
 **Câu 11.** _(câu 304)_ Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (−5x + 2)³(2x − 5)² _(Đề thi 29/11/2026 — mã 26723 tự luận câu 1)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Tập xác định:** ℝ.
 > - **Đạo hàm (quy tắc tích + hàm hợp):** y' = 3(−5x+2)²·(−5)·(2x−5)² + (−5x+2)³·2(2x−5)·2.
 > - **Đặt nhân tử chung (−5x+2)²(2x−5):** y' = (−5x+2)²(2x−5)[−15(2x−5) + 4(−5x+2)] = (−5x+2)²(2x−5)(83 − 50x).
@@ -1547,7 +1547,7 @@
 
 **Câu 12.** _(câu 314)_ Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Tập xác định:** ℝ.
 > - **Đạo hàm:** y' = 2(2x−1)·2·(1−3x)³ + (2x−1)²·3(1−3x)²·(−3).
 > - **Đặt nhân tử chung (2x−1)(1−3x)²:** y' = (2x−1)(1−3x)²[4(1−3x) − 9(2x−1)] = (2x−1)(1−3x)²(13 − 30x).
@@ -1562,6 +1562,20 @@
 >   - **Cực đại tại x = 1/2:** y_CĐ = 0.
 >   - x = 1/3 không phải cực trị.
 > - ⚡ **Lỗi hay gặp:** quên hệ số −3 khi đạo hàm (1−3x)³; coi x = 1/3 là cực trị.
+
+**Câu 13.** _(câu 317)_ Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (1 − 2x)²(1 + 3x)³ _(Đề thi 29/11/2026 — mã 26725 tự luận câu 1)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Tập xác định:** ℝ.
+> - **Đạo hàm:** y' = 2(1−2x)·(−2)·(1+3x)³ + (1−2x)²·3(1+3x)²·3 = (1−2x)(1+3x)²[−4(1+3x) + 9(1−2x)] = (1−2x)(1+3x)²(5 − 30x).
+> - **Điểm tới hạn:** x = −1/3, x = 1/6, x = 1/2.
+> - **Xét dấu:** (1+3x)² ≥ 0 nên dấu y' là dấu của (1−2x)(5−30x):
+>   - x < 1/6: cả hai thừa số dương ⇒ y' > 0 (qua x = −1/3 **không đổi dấu**).
+>   - 1/6 < x < 1/2: (1−2x) > 0, (5−30x) < 0 ⇒ y' < 0.
+>   - x > 1/2: cả hai thừa số âm ⇒ y' > 0.
+> - **Kết luận khoảng:** hàm **tăng** trên (−∞; 1/6) và (1/2; +∞), **giảm** trên (1/6; 1/2).
+> - **Cực trị:** **cực đại tại x = 1/6**, y_CĐ = (2/3)²·(3/2)³ = **3/2**; **cực tiểu tại x = 1/2**, y_CT = 0; x = −1/3 không phải cực trị.
+> - ⚡ **Lỗi hay gặp:** quên hệ số −2 khi đạo hàm (1−2x)²; ở mã đề này hệ số bậc cao nhất dương nên thứ tự CĐ/CT ngược với mã 26723, 26724.
 
 ### 4.3. Tính lõm và điểm uốn (8 câu)
 
@@ -2703,7 +2717,7 @@
 - **C. 1/2** ✅
 - D. 3/4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Nguyên hàm: ∫ −3/x² dx = 3/x (vì (3/x)' = −3/x²).
 > 2. ∫₁ᵃ (−3/x²) dx = 3/a − 3/1 = 3/a − 3.
 > 3. Giải 3/a − 3 = 3 ⟺ 3/a = 6 ⟺ **a = 1/2**.
@@ -2716,7 +2730,7 @@
 - **C. 3/5** ✅
 - D. 3/4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. ∫₁ᵃ (−3/x²) dx = [3/x]₁ᵃ = 3/a − 3.
 > 2. Giải 3/a − 3 = 2 ⟺ 3/a = 5 ⟺ **a = 3/5**.
 > 3. ⚡ Cùng dạng mã 26723 câu 8 (vế phải 3 ⇒ a = 1/2).
@@ -3192,7 +3206,7 @@ p (đô la/đơn vị): 1.21, 3.19, 3.97, 5.31, 6.72, 8.16, 9.54, 11.03 _(Hệ t
 
 ## Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1)
 
-### 8.1. Tích phân từng phần: bất định, xác định và diện tích (5 câu)
+### 8.1. Tích phân từng phần: bất định, xác định và diện tích (6 câu)
 
 > 🔑 **Ghi nhớ:** **∫ u dv = uv − ∫ v du**; xác định: **∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du**. Ba bước: (1) chọn u (du đơn giản hơn u: **ln x**, đa thức) và dv (∫dv dễ tính: x² dx, dx, e^{3x} dx); (2) lập sơ đồ u → du, dv → v; (3) áp dụng công thức, thêm **+ C** nếu bất định. ⚡ Có ln x thì chọn u = ln x; ⚡ tích phân xác định phải thay cận cho cả uv lẫn ∫ v du. Kết quả: Ví dụ 1 **(1/3)x³ ln x − (1/9)x³ + C**; Ví dụ 2 **(7e³ − 1)/9** ≈ 15.51; Ví dụ 3 diện tích **A = 1**.
 
@@ -3231,7 +3245,7 @@ p (đô la/đơn vị): 1.21, 3.19, 3.97, 5.31, 6.72, 8.16, 9.54, 11.03 _(Hệ t
 
 **Câu 4.** _(câu 305)_ Tìm tích phân: I = ∫₀¹ (x + 2)e^(−3x) dx _(Đề thi 29/11/2026 — mã 26723 tự luận câu 2)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Phương pháp:** tích phân từng phần, đặt u = x + 2 ⇒ du = dx; dv = e^(−3x)dx ⇒ v = −(1/3)e^(−3x).
 > - **Công thức:** I = [u·v]₀¹ − ∫₀¹ v du = [−(1/3)(x+2)e^(−3x)]₀¹ + (1/3)∫₀¹ e^(−3x) dx.
 > - **Phần thứ nhất:** −(1/3)·3·e^(−3) + (1/3)·2·1 = −e^(−3) + 2/3.
@@ -3241,13 +3255,23 @@ p (đô la/đơn vị): 1.21, 3.19, 3.97, 5.31, 6.72, 8.16, 9.54, 11.03 _(Hệ t
 
 **Câu 5.** _(câu 315)_ Tìm tích phân: I = ∫₀¹ (1 − 3x)e^(2x) dx _(Đề thi 29/11/2026 — mã 26724 tự luận câu 2)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Phương pháp:** tích phân từng phần, u = 1 − 3x ⇒ du = −3dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
 > - **Công thức:** I = [(1/2)(1−3x)e^(2x)]₀¹ + (3/2)∫₀¹ e^(2x) dx.
 > - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(1)(1) = −e² − 1/2.
 > - **Phần thứ hai:** (3/2)·[(1/2)e^(2x)]₀¹ = (3/4)(e² − 1).
 > - **Cộng lại:** I = −e² − 1/2 + (3/4)e² − 3/4 = **−(e² + 5)/4 ≈ −3.097**.
 > - ⚡ **Lỗi hay gặp:** sai dấu ở −∫v du (du = −3dx nên thành +3/2∫e^(2x)dx); quên giá trị cận dưới tại x = 0.
+
+**Câu 6.** _(câu 318)_ Tìm tích phân: I = ∫₀¹ (x − 3)e^(2x) dx _(Đề thi 29/11/2026 — mã 26725 tự luận câu 2)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Phương pháp:** tích phân từng phần, u = x − 3 ⇒ du = dx; dv = e^(2x)dx ⇒ v = (1/2)e^(2x).
+> - **Công thức:** I = [(1/2)(x−3)e^(2x)]₀¹ − (1/2)∫₀¹ e^(2x) dx.
+> - **Phần thứ nhất:** (1/2)(−2)e² − (1/2)(−3)(1) = −e² + 3/2.
+> - **Phần thứ hai:** (1/2)·[(1/2)e^(2x)]₀¹ = (1/4)(e² − 1).
+> - **Kết quả:** I = −e² + 3/2 − (1/4)e² + 1/4 = **(7 − 5e²)/4 ≈ −7.486**.
+> - ⚡ **Lỗi hay gặp:** sai dấu tại cận dưới (u(0) = −3 nên trừ đi −3/2 thành +3/2).
 
 ### 8.2. Ứng dụng tích phân từng phần: giá trị tương lai của dòng thu nhập (1 câu)
 
@@ -3678,7 +3702,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. 45
 - **D. 54** ✅
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Thay số: U(27, 36) = 27^(2/3) · 36^(1/2).
 > 2. 27^(2/3) = (∛27)² = 3² = 9; 36^(1/2) = √36 = 6.
 > 3. **Kết quả: U = 9 · 6 = 54.**
@@ -3883,7 +3907,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 1.4** ✅
 - D. 1.6
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_y = 2·0.2·x^0.8·y^(−0.8) + 1 = 0.4·(x/y)^0.8 + 1.
 > 2. Tại (2, 2): x/y = 1 ⇒ f_y = 0.4 + 1 = **1.4**.
 > 3. ⚡ Lỗi hay gặp: quên đạo hàm của số hạng +y (được 0.4, không có trong phương án) hoặc lấy nhầm số mũ 0.8 của x.
@@ -3895,7 +3919,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 0.2** ✅
 - D. 1.2
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_y = 3·0.4·x^0.6·y^(−0.6) − 1 = 1.2·(x/y)^0.6 − 1.
 > 2. Tại (2, 2): f_y = 1.2 − 1 = **0.2**.
 > 3. ⚡ Lỗi hay gặp: quên đạo hàm của −y (chọn nhầm 1.2).
@@ -4255,7 +4279,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - **C. 3** ✅
 - D. −2
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. Điểm dừng: f_x = 0 và f_y = 0.
 > 2. f_x = 2x + y − a; tại M(2, −1): 4 − 1 − a = 0 ⇒ **a = 3**.
 > 3. Kiểm tra f_y = 6y + x + 4 = −6 + 2 + 4 = 0 ✓ (M thỏa cả hai phương trình).
@@ -4263,7 +4287,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 
 **Câu 16.** _(câu 306)_ Tìm cực trị của hàm số: w = 5x² + 2xy + 3y² − x + 3y + 1 _(Đề thi 29/11/2026 — mã 26723 tự luận câu 3)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Điều kiện cần (điểm dừng):** w_x = 10x + 2y − 1 = 0; w_y = 2x + 6y + 3 = 0.
 > - **Giải hệ:** từ phương trình đầu y = (1 − 10x)/2, thế vào phương trình sau: 2x + 3(1 − 10x) + 3 = 0 ⟺ 28x = 6 ⟺ x = 3/14; y = −4/7.
 > - **Điều kiện đủ:** w_xx = 10, w_xy = 2, w_yy = 6 ⇒ D = 10·6 − 2² = 56 > 0 và w_xx = 10 > 0.
@@ -4278,14 +4302,14 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 - C. −2
 - D. 4
 
-> 💡 Đáp án tự giải (đề thi thật chưa có đáp án chính thức). **Cách tính:**
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
 > 1. f_x = 2x − 2y − a; tại M(2, −1): 4 + 2 − a = 0 ⇒ **a = 6**.
 > 2. Kiểm tra f_y = −6y − 2x − 2 = 6 − 4 − 2 = 0 ✓.
 > 3. ⚡ Lỗi hay gặp: thay y = −1 vào −2y sai dấu (ra a = 2).
 
-**Câu 18.** _(câu 316)_ Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3)_
+**Câu 18.** _(câu 316)_ Tìm cực trị của hàm số: w = x² − 2xy + 5y² + x + 2y + 5 _(Đề thi 29/11/2026 — mã 26724 tự luận câu 3; mã 26725 tự luận câu 3)_
 
-> ✅ **Lời giải (tự giải, đề thi thật chưa có đáp án chính thức):**
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Điểm dừng:** w_x = 2x − 2y + 1 = 0; w_y = −2x + 10y + 2 = 0.
 > - **Giải hệ:** cộng hai phương trình: 8y + 3 = 0 ⇒ y = −3/8; x = y − 1/2 = −7/8.
 > - **Điều kiện đủ:** w_xx = 2, w_xy = −2, w_yy = 10 ⇒ D = 2·10 − (−2)² = 16 > 0, w_xx > 0.

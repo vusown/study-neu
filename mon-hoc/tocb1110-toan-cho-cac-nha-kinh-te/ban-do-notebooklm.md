@@ -15,7 +15,7 @@
 | Mã học phần | **TOCB1110** (đề cương). Mã hệ từ xa (TX…) **cần xác minh** |
 | Học kỳ | 06/09 |
 | Hình thức thi cuối kỳ | Thi viết trên giấy, **60 phút**, trắc nghiệm kết hợp tự luận: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Đề thật 29/11/2026 đúng cấu trúc này (giải đề) |
-| Tổng số câu trong ngân hàng | **316** |
+| Tổng số câu trong ngân hàng | **318** |
 
 ## 1. Nguồn tải lên NotebookLM
 
@@ -24,8 +24,8 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | File | Nội dung | Dùng khi hỏi |
 |---|---|---|
 | `ban-do-notebooklm.md` | Bản đồ này | Câu hỏi nằm ở đâu, chủ đề nào có câu nào |
-| `ngan-hang-theo-chu-de.md` | 316 câu gom theo bài, chủ đề, mỗi chủ đề có dòng 🔑 Ghi nhớ | Học thuộc, ôn theo chủ đề, tạo quiz |
-| `ngan-hang-cau-hoi.md` | Cùng 316 câu, xếp theo nguồn (đề thi, lần làm hệ thống) | Tra số câu gốc, nguồn của câu |
+| `ngan-hang-theo-chu-de.md` | 318 câu gom theo bài, chủ đề, mỗi chủ đề có dòng 🔑 Ghi nhớ | Học thuộc, ôn theo chủ đề, tạo quiz |
+| `ngan-hang-cau-hoi.md` | Cùng 318 câu, xếp theo nguồn (đề thi, lần làm hệ thống) | Tra số câu gốc, nguồn của câu |
 | `de-cuong.md` | Tóm tắt kiến thức theo bài, mức ⭐, mục 🎯 Đề hỏi gì | Giải thích kiến thức, vì sao đáp án đúng |
 | `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
@@ -133,6 +133,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | Trắc nghiệm hệ thống — lần 1 (LTTN tổng hợp lần 6) | 292–295 | 4 |
 | Đề thi thật 29/11/2026 — Mã đề 26723 | 296–313 | 12 |
 | Đề thi thật 29/11/2026 — Mã đề 26724 (câu mới) | 307–316 | 9 |
+| Đề thi thật 29/11/2026 — Mã đề 26725 (tự luận, câu mới) | 317–318 | 2 |
 
 ## 4. Bản đồ chủ đề
 
@@ -165,12 +166,12 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 | 3.3 | Đạo hàm của hàm ẩn và ứng dụng | 7 | 26–28, 132, 134–135, 174 | 26–28, 132, 134–135, 174 | coi y là hàm của x · độ dốc tiếp tuyến · Δy ≈ dy/dx |
 | 3.4 | Các tốc độ liên quan | 5 | 29–31, 136, 171 | 29–31, 136, 171 | đạo hàm hai vế theo t · sau |
 
-### Bài 4 — Một số ứng dụng của đạo hàm (Phần 1) (29 câu)
+### Bài 4 — Một số ứng dụng của đạo hàm (Phần 1) (30 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
 | 4.1 | Khoảng tăng, giảm của hàm số | 8 | 32, 147, 167, 178, 239, 289, 302, 312 | 32, 167, 178, 239, 289, 302, 312 | tăng · giảm · quy tắc thương · hệ thống chốt đáp án là khoảng hẹp hơn (1; 9/2) |
-| 4.2 | Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng | 12 | 33–34, 137, 139, 148–149, 163, 175, 247, 255, 304, 314 | 33–34, 137, 148–149, 163, 175, 247, 255, 304, 314 | Số tới hạn · điểm tới hạn · cực đại · cực tiểu · 2 cực trị tương đối · không đổi dấu |
+| 4.2 | Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng | 13 | 33–34, 137, 139, 148–149, 163, 175, 247, 255, 304, 314, 317 | 33–34, 137, 148–149, 163, 175, 247, 255, 304, 314, 317 | Số tới hạn · điểm tới hạn · cực đại · cực tiểu · 2 cực trị tương đối · không đổi dấu |
 | 4.3 | Tính lõm và điểm uốn | 8 | 35–36, 138, 140–141, 150, 186–187 | 35–36, 138, 140–141, 186–187 | hướng lên · hướng xuống · điểm uốn · đổi dấu · 0 điểm uốn |
 | 4.4 | Kiểm tra cực trị bằng đạo hàm cấp hai | 1 | 37 | 37 | cực tiểu · cực đại · chưa kết luận |
 
@@ -202,11 +203,11 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 | 7.3 | Giá trị tương lai và giá trị hiện tại của dòng thu nhập | 5 | 61–62, 220, 265, 280 | 61–62, 220, 265, 280 | FV = ∫₀ᵀ f(t) e^{r(T − t)} dt · PV = ∫₀ᵀ f(t) e^{−rt} dt · giá trị ròng = PV − chi phí ban đầu · 2,602.66 đô la · 5,274.39 · 5,695.94 · hằng số · $4,424 |
 | 7.4 | Mức sẵn lòng chi tiêu, thặng dư tiêu dùng và thặng dư sản xuất | 8 | 63–64, 190, 196, 207, 221, 249, 257 | 63–64, 190, 196, 207, 221, 249, 257 | WS = ∫₀^{q₀} D(q) dq · CS = ∫₀^{q₀} D(q) dq − p₀q₀ · PS = p₀q₀ − ∫₀^{q₀} S(q) dq · 660 đô la · 66.67 · 183.33 |
 
-### Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1) (8 câu)
+### Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1) (9 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 8.1 | Tích phân từng phần: bất định, xác định và diện tích | 5 | 65–67, 305, 315 | 65–67, 305, 315 | ∫ u dv = uv − ∫ v du · ∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du · ln x · + C · (1/3)x³ ln x − (1/9)x³ + C · (7e³ − 1)/9 · A = 1 |
+| 8.1 | Tích phân từng phần: bất định, xác định và diện tích | 6 | 65–67, 305, 315, 318 | 65–67, 305, 315, 318 | ∫ u dv = uv − ∫ v du · ∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du · ln x · + C · (1/3)x³ ln x − (1/9)x³ + C · (7e³ − 1)/9 · A = 1 |
 | 8.2 | Ứng dụng tích phân từng phần: giá trị tương lai của dòng thu nhập | 1 | 68 | 68 | FV = ∫₀ᵀ f(t)e^{r(T − t)} dt · u = f(t) · dv = e^{r(T − t)} dt · v = e^{r(T − t)}/(−r) · −25 · 17,274.04 · $17,274 |
 | 8.3 | Bảng tích phân và phương trình logistic | 2 | 69–70 | 69–70 | Công thức 16 · Công thức 6 · Phương trình logistic dQ/dt = kQ(M − Q) · a = √2 · (1/3)(1/(2√2)) ln|(√2 + x)/(√2 − x)| + C · N(t) = 26e^{0.65t}/(12 + e^{0.65t}) |
 
@@ -401,7 +402,7 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 ## 7. Câu hỏi mẫu nên hỏi NotebookLM
 
-- "Câu 316 đáp án là gì, vì sao là bẫy? Giải thích theo đề cương."
+- "Câu 318 đáp án là gì, vì sao là bẫy? Giải thích theo đề cương."
 - "Tạo quiz 10 câu từ chủ đề 1.1, chỉ dùng câu có sẵn trong ngân hàng, giữ nguyên đáp án ✅."
 - "Liệt kê tất cả câu ⚡ của Bài 2 kèm đáp án và lý do là bẫy."
 - "Đọc dòng 🔑 Ghi nhớ của mọi chủ đề Bài 1 rồi tóm tắt thành 10 ý."

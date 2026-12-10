@@ -1,6 +1,6 @@
 # Cách học thuộc — Toán cho các nhà kinh tế
 
-> **Mục tiêu: tự giải lại được hết 316 bài** trong [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md) mà không nhìn lời giải. Đề thi giấy 60 phút: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Tự luận là bài tính: phải **viết đủ công thức, các bước và kết luận**.
+> **Mục tiêu: tự giải lại được hết 318 bài** trong [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md) mà không nhìn lời giải. Đề thi giấy 60 phút: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Tự luận là bài tính: phải **viết đủ công thức, các bước và kết luận**.
 > Kiến thức nền: [de-cuong.md](de-cuong.md). Số viết theo kiểu bài giảng: dấu chấm thập phân, dấu phẩy phân cách nghìn.
 
 ## Mục lục
