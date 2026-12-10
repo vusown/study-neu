@@ -150,7 +150,7 @@ $$
 D_{TR}\,(\%) = \frac{\Pi_{R} \times 100}{TR}
 $$
 
-**4. Hiệu quả kinh doanh tiềm năng** ($CP^{KD}_{Tt}$ là chi phí kinh doanh thực tế, $CP^{KD}_{KH}$ là chi phí kinh doanh kế hoạch): so sánh được **mọi ngành**, ⚡ **càng gần 100% càng tốt**.
+**4. Hiệu quả kinh doanh tiềm năng** ($CP_{Tt}^{KD}$ là chi phí kinh doanh thực tế, $CP_{KH}^{KD}$ là chi phí kinh doanh kế hoạch): so sánh được **mọi ngành**, ⚡ **càng gần 100% càng tốt**.
 
 $$
 H_{TN}\,(\%) = \frac{CP^{KD}_{Tt} \times 100}{CP^{KD}_{KH} }
@@ -168,9 +168,9 @@ $$
 | $D_{VTC}$ | Khác ngành | Phạm vi hẹp hơn $D_{VKD}$ |
 | $D_{TR}$ | **Chỉ cùng ngành** | |
 | $H_{TN}$ | Mọi ngành | Càng gần 100% càng tốt |
-| $S^{SX}_{VKD}$ | Cùng ngành | Không trực tiếp đánh giá hiệu quả |
+| $S_{VKD}^{SX}$ | Cùng ngành | Không trực tiếp đánh giá hiệu quả |
 
-- Đề không cho chi phí thực tế thì lấy chi phí bằng doanh thu trừ lãi ròng: $CP^{KD}_{Tt} = TR - \Pi_{R}$. Lãi vay = **vốn vay × lãi suất** (hoặc đề cho sẵn "tiền trả lãi vốn vay").
+- Đề không cho chi phí thực tế thì lấy chi phí bằng doanh thu trừ lãi ròng: $CP_{Tt}^{KD} = TR - \Pi_{R}$. Lãi vay = **vốn vay × lãi suất** (hoặc đề cho sẵn "tiền trả lãi vốn vay").
 - ⚡ Đáp án đề **cắt bỏ** chữ số thứ 3, không làm tròn.
 
 ### Chỉ tiêu từng lĩnh vực ⭐⭐
@@ -197,13 +197,13 @@ $$
 \Pi_{BQVLĐ} = \frac{\Pi_{R} }{V_{LĐ} } \qquad SV_{VLĐ} = \frac{TR}{V_{LĐ} } \qquad SN_{LC} = \frac{365}{SV_{VLĐ} }
 $$
 
-**Nguyên vật liệu** ($CP^{KD}_{NVL}$ là chi phí kinh doanh sử dụng nguyên vật liệu, $NVL_{DT}$ là giá trị nguyên vật liệu dự trữ, $Z_{HHCB}$ là tổng giá thành hàng hoá đã chế biến):
+**Nguyên vật liệu** ($CP_{NVL}^{KD}$ là chi phí kinh doanh sử dụng nguyên vật liệu, $NVL_{DT}$ là giá trị nguyên vật liệu dự trữ, $Z_{HHCB}$ là tổng giá thành hàng hoá đã chế biến):
 
 $$
 SV_{NVL} = \frac{CP^{KD}_{NVL} }{NVL_{DT} } \qquad SV_{NVLSPDD} = \frac{Z_{HHCB} }{NVL_{DT} }
 $$
 
-**Hiệu quả góp vốn — doanh lợi vốn cổ phần** ($\Pi^{CP}_{R}$ là lợi nhuận ròng từ đầu tư cổ phiếu; $S_{CPĐN}$ là số cổ phiếu đầu năm; $S_{i}$ là số cổ phiếu phát sinh lần thứ $i$, âm nếu giảm; $N_{i}$ là số ngày lưu hành; $G_{CP}$ là giá trị mỗi cổ phiếu):
+**Hiệu quả góp vốn — doanh lợi vốn cổ phần** ($\Pi_{R}^{CP}$ là lợi nhuận ròng từ đầu tư cổ phiếu; $S_{CPĐN}$ là số cổ phiếu đầu năm; $S_{i}$ là số cổ phiếu phát sinh lần thứ $i$, âm nếu giảm; $N_{i}$ là số ngày lưu hành; $G_{CP}$ là giá trị mỗi cổ phiếu):
 
 $$
 D_{VCP} = \frac{\Pi^{CP}_{R} }{V_{CP} }, \qquad V_{CP} = \left( S_{CPĐN} + \frac{\sum_{i} S_{i} N_{i} }{365} \right) \times G_{CP}

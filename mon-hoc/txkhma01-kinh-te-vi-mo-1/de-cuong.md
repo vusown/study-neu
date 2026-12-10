@@ -787,7 +787,7 @@ _Hình 5.2–5.3. Đường AD dốc xuống và AD dịch chuyển_
 _Hình 5.4–5.6. AS dài hạn thẳng đứng tại Y*, AS ngắn hạn dốc lên_
 
 ### Cân bằng AD–AS ⭐⭐
-- Cân bằng **$E_{0}$** = giao $\mathrm{AD}_{0}$ và $\mathrm{AS}_{0}$ → **$Y_{0}$, $P_{0}$**.
+- Cân bằng **$E_{0}$** = giao $\mathrm{AD_{0}}$ và $\mathrm{AS_{0}}$ → **$Y_{0}$, $P_{0}$**.
 - P thấp hơn $P_{0}$: lượng cung < lượng cầu → người mua cạnh tranh → P tăng, doanh nghiệp sản xuất thêm. P cao hơn $P_{0}$: người bán cạnh tranh → P giảm.
 - ⚡ **Cân bằng không nhất thiết tối ưu**: có thể là **quá nóng** ($Y > Y^{\ast}$, lạm phát cao) hoặc **suy thoái** ($Y < Y^{\ast}$).
 
@@ -798,15 +798,15 @@ _Hình 5.4–5.6. AS dài hạn thẳng đứng tại Y*, AS ngắn hạn dốc 
   3. Dùng đồ thị xem **P và Y cân bằng** thay đổi thế nào.
 - **Chu kỳ kinh doanh**: biến động của sản lượng **xung quanh mức tự nhiên**.
 - **Cú sốc cầu bất lợi** (Hình 5.8: nhà đầu tư, hộ gia đình bi quan, cắt chi tiêu):
-  - Ngắn hạn: $\mathrm{AD}_{0}$ → **$\mathrm{AD}_{1}$ (trái)**. Đi dọc $\mathrm{AS}_{0}$ từ **A đến B**: **Y giảm xuống $Y_{1}$, P giảm xuống $P_{1}$**. Suy thoái, thất nghiệp tăng.
-  - Chính sách: kích thích AD, đẩy AD về $\mathrm{AD}_{0}$, trở lại **A**.
-  - Không can thiệp (tự điều chỉnh): P giảm → **mức giá dự kiến giảm** → $\mathrm{AS}_{0}$ dịch **phải** tới $\mathrm{AS}_{1}$ → dần tới **C** (giao $\mathrm{AD}_{1}$ và ASLR): **Y về $Y^{\ast}$**, **P thấp hơn**.
+  - Ngắn hạn: $\mathrm{AD_{0}}$ → **$\mathrm{AD_{1}}$ (trái)**. Đi dọc $\mathrm{AS_{0}}$ từ **A đến B**: **Y giảm xuống $Y_{1}$, P giảm xuống $P_{1}$**. Suy thoái, thất nghiệp tăng.
+  - Chính sách: kích thích AD, đẩy AD về $\mathrm{AD_{0}}$, trở lại **A**.
+  - Không can thiệp (tự điều chỉnh): P giảm → **mức giá dự kiến giảm** → $\mathrm{AS_{0}}$ dịch **phải** tới $\mathrm{AS_{1}}$ → dần tới **C** (giao $\mathrm{AD_{1}}$ và ASLR): **Y về $Y^{\ast}$**, **P thấp hơn**.
   - **Hai bài học**: ngắn hạn AD dịch chuyển gây biến động **sản lượng, việc làm**; dài hạn AD chỉ ảnh hưởng **mức giá**.
 - **Cú sốc cung**: do thay đổi **giá đầu vào** hoặc **nguồn lực**. Giảm tổng cung = **bất lợi**; tăng tổng cung = **có lợi**.
 - **Cú sốc cung bất lợi** (Hình 5.9):
-  - $\mathrm{AS}_{0}$ → **$\mathrm{AS}_{1}$ (trái, lên trên)**. Đi dọc $\mathrm{AD}_{0}$ từ **A đến B**: **Y giảm từ $Y^{\ast}$ xuống $Y_{1}$, P tăng từ $P_{0}$ lên $P_{1}$** → **stagflation**.
-  - **Ổn định sản lượng** (thích ứng): **tăng AD** tới $\mathrm{AD}_{1}$ → điểm **C**: Y về **$Y^{\ast}$**, P tăng tiếp lên **$P_{2}$**. Chi phí tăng ảnh hưởng giá **lâu dài**.
-  - **Ổn định giá**: **cắt giảm AD** tới $\mathrm{AD}_{2}$ → điểm **D**: P về **$P_{0}$**, Y giảm tiếp xuống **$Y_{2}$**.
+  - $\mathrm{AS_{0}}$ → **$\mathrm{AS_{1}}$ (trái, lên trên)**. Đi dọc $\mathrm{AD_{0}}$ từ **A đến B**: **Y giảm từ $Y^{\ast}$ xuống $Y_{1}$, P tăng từ $P_{0}$ lên $P_{1}$** → **stagflation**.
+  - **Ổn định sản lượng** (thích ứng): **tăng AD** tới $\mathrm{AD_{1}}$ → điểm **C**: Y về **$Y^{\ast}$**, P tăng tiếp lên **$P_{2}$**. Chi phí tăng ảnh hưởng giá **lâu dài**.
+  - **Ổn định giá**: **cắt giảm AD** tới $\mathrm{AD_{2}}$ → điểm **D**: P về **$P_{0}$**, Y giảm tiếp xuống **$Y_{2}$**.
   - **Hai hàm ý**: AS dịch chuyển có thể gây **lạm phát kèm suy thoái**; chính sách tác động AD **không thể đồng thời triệt tiêu cả hai** ảnh hưởng bất lợi.
 
 ![Hình 5.8. Suy giảm tổng cầu](tai-lieu/hinh/h5-8-suy-giam-tong-cau.png)
@@ -981,10 +981,10 @@ _Hình 6.4. Cân bằng thị trường tiền tệ_
 
 ### Cơ chế tác động của chính sách tiền tệ ⭐⭐⭐
 - **Mở rộng** (Hình 6.5, 3 đồ thị):
-  1. **Thị trường tiền tệ**: $\mathrm{MS}_{0}$ dịch **phải** tới $\mathrm{MS}_{1}$. Tại $i_{0}$ dư cung tiền → mua trái phiếu → **i giảm từ $i_{0}$ xuống $i_{1}$**.
+  1. **Thị trường tiền tệ**: $\mathrm{MS_{0}}$ dịch **phải** tới $\mathrm{MS_{1}}$. Tại $i_{0}$ dư cung tiền → mua trái phiếu → **i giảm từ $i_{0}$ xuống $i_{1}$**.
   2. **Đầu tư**: đường $I(r)$ dốc xuống. i giảm → chi phí đầu tư nhỏ, lợi nhuận kỳ vọng lớn → **I tăng từ $I_{0}$ lên $I_{1}$**.
-  3. **AD–AS**: I tăng → **AD dịch phải** từ $\mathrm{AD}(\mathrm{MS}_{0})$ tới $\mathrm{AD}(\mathrm{MS}_{1})$ → tại $P_{0}$, **Y tăng từ $Y_{0}$ lên $Y_{1}$**.
-- **Thắt chặt**: $\mathrm{MS}_{0}$ → $\mathrm{MS}_{2}$ (trái) → **i tăng lên $i_{2}$** → **I giảm xuống $I_{2}$** → AD dịch trái → **Y giảm xuống $Y_{2}$**.
+  3. **AD–AS**: I tăng → **AD dịch phải** từ $\mathrm{AD}(\mathrm{MS_{0}})$ tới $\mathrm{AD}(\mathrm{MS_{1}})$ → tại $P_{0}$, **Y tăng từ $Y_{0}$ lên $Y_{1}$**.
+- **Thắt chặt**: $\mathrm{MS_{0}}$ → $\mathrm{MS_{2}}$ (trái) → **i tăng lên $i_{2}$** → **I giảm xuống $I_{2}$** → AD dịch trái → **Y giảm xuống $Y_{2}$**.
 - **Điều kiện chính sách tiền tệ hiệu quả** (AD đổi nhiều với $\Delta \mathrm{MS}$ cho trước):
   - **Đầu tư rất nhạy cảm** với lãi suất.
   - **Cầu tiền ít nhạy cảm** với lãi suất (để i thay đổi nhiều khi MS thay đổi).
@@ -1108,9 +1108,9 @@ $$
 
 - **Cầu kéo** (Hình 7.1):
   - Nguồn: tiêu dùng, đầu tư tăng đột biến (làn sóng mua sắm, nhà đầu tư lạc quan); **chi tiêu chính phủ** tăng quá mức; **nhu cầu xuất khẩu** tăng (lượng còn lại cung ứng trong nước giảm); xuất khẩu và **luồng vốn vào** trong chế độ **tỷ giá cố định** làm tăng cung tiền.
-  - Còn nhiều nguồn lực chưa dùng ($\mathrm{AD}_{0}$ → $\mathrm{AD}_{1}$): lạm phát **thấp**, sản lượng và việc làm tăng **đáng kể** → không phải vấn đề, còn có lợi.
-  - Nguồn lực đã dùng hết, AS rất dốc ($\mathrm{AD}_{1}$ → $\mathrm{AD}_{2}$): chủ yếu đẩy **lạm phát cao**, sản lượng tăng rất ít → vấn đề thực sự.
-- **Chi phí đẩy** (Hình 7.2): $\mathrm{AS}_{0}$ → $\mathrm{AS}_{1}$, cân bằng $E_{0}$ → $E_{1}$, giá $P_{0}$ → $P_{1}$, sản lượng giảm từ $Y^{\ast}$ xuống $Y_{1}$.
+  - Còn nhiều nguồn lực chưa dùng ($\mathrm{AD_{0}}$ → $\mathrm{AD_{1}}$): lạm phát **thấp**, sản lượng và việc làm tăng **đáng kể** → không phải vấn đề, còn có lợi.
+  - Nguồn lực đã dùng hết, AS rất dốc ($\mathrm{AD_{1}}$ → $\mathrm{AD_{2}}$): chủ yếu đẩy **lạm phát cao**, sản lượng tăng rất ít → vấn đề thực sự.
+- **Chi phí đẩy** (Hình 7.2): $\mathrm{AS_{0}}$ → $\mathrm{AS_{1}}$, cân bằng $E_{0}$ → $E_{1}$, giá $P_{0}$ → $P_{1}$, sản lượng giảm từ $Y^{\ast}$ xuống $Y_{1}$.
   - Gọi là **lạm phát đi kèm suy thoái (stagflation)**: sản lượng giảm, cả thất nghiệp và lạm phát đều tăng.
   - **Ba loại chi phí**: **tiền lương**, **thuế gián thu**, **giá nguyên liệu nhập khẩu**.
   - Tiền lương: công đoàn đẩy lương → doanh nghiệp tăng giá → **vòng xoáy lương – giá**, nặng hơn nếu chính phủ mở rộng tiền tệ để tránh suy thoái.
@@ -1163,7 +1163,7 @@ _Hình 7.3. Lạm phát ỳ_
   - Chính sách quản lý tổng cầu chỉ **chọn điểm** trên đường, **không cải thiện được sự đánh đổi**. Không thể có cả U và $\pi$ cùng thấp.
 - **Liên hệ AS-AD** (Hình 7.6): AD dịch chuyển → nền kinh tế đi dọc **AS ngắn hạn** dốc lên → Y cao hơn (U thấp hơn) đi kèm P cao hơn ($\pi$ cao hơn).
 - **Dài hạn** (Hình 7.7): **AS dài hạn thẳng đứng** tại $Y^{\ast}$ → **đường Phillips dài hạn (PCLR) thẳng đứng** tại $U^{\ast}$.
-  - Tăng cung tiền: $\mathrm{AD}_{1}$ → $\mathrm{AD}_{2}$, $P_{1}$ → $P_{2}$, Y giữ $Y^{\ast}$. Trên PCLR: $\pi$ tăng (A → B), U vẫn bằng $U^{\ast}$.
+  - Tăng cung tiền: $\mathrm{AD_{1}}$ → $\mathrm{AD_{2}}$, $P_{1}$ → $P_{2}$, Y giữ $Y^{\ast}$. Trên PCLR: $\pi$ tăng (A → B), U vẫn bằng $U^{\ast}$.
   - Kết luận: dài hạn **chính sách tiền tệ chỉ tác động biến danh nghĩa** (mức giá, lạm phát), **không tác động biến thực tế** (sản lượng, thất nghiệp).
 
 ![Hình 7.5. Đường Phillips: A (U = 7%, lạm phát 2%), B (U = 4%, lạm phát 6%)](tai-lieu/hinh/h7-5-duong-phillips.png)
