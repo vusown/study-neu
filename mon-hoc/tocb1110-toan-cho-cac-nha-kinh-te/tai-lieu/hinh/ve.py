@@ -37,16 +37,25 @@ def fmt_vnd(n):
     return f"{n:,.0f}".replace(",", ".")
 
 # 1) Bài 1, Ví dụ 6 — cân bằng cung cầu: S(x)=x²+14, D(x)=174-6x, xe=10, pe=114
-x = np.linspace(0, 14, 400)
-S = x**2 + 14
-D = 174 - 6*x
-fig, ax = plt.subplots(figsize=(5.8, 4.3))
-ax.plot(x, S, label="Cung: p = S(x) = x² + 14", color="#1f77b4")
-ax.plot(x, D, label="Cầu: p = D(x) = 174 − 6x", color="#d62728")
+#    như slide: trục x tới 29 (D(29)=0), vùng "Dư thừa" (giá trên 114) và "Thiếu hụt" (giá dưới 114)
+x = np.linspace(0, 29, 400)
+xs = np.linspace(0, np.sqrt(174 - 14), 300)
+fig, ax = plt.subplots(figsize=(6.4, 4.5))
+ax.plot(xs, xs**2 + 14, label="Cung: p = S(x) = x² + 14", color="#d6336c", linewidth=2)
+ax.plot(x, 174 - 6*x, label="Cầu: p = D(x) = 174 − 6x", color="#d6336c", linewidth=2, linestyle="--")
+p1 = np.linspace(114, 174, 100)
+ax.fill_betweenx(p1, (174 - p1)/6, np.sqrt(p1 - 14), color="#74c0fc", alpha=0.5)
+p2 = np.linspace(14, 114, 100)
+ax.fill_betweenx(p2, np.sqrt(p2 - 14), (174 - p2)/6, color="#faa2c1", alpha=0.5)
+ax.text(6.2, 150, "Dư thừa", fontsize=10)
+ax.text(11, 50, "Thiếu hụt", fontsize=10)
 ax.plot(10, 114, "ko")
-ax.annotate("Cân bằng (10, 114)", (10, 114), textcoords="offset points", xytext=(-95, 12), fontsize=10)
-ax.set_xlim(0, 14); ax.set_ylim(0, 185)
-style(ax, xlabel="x (đơn vị)", ylabel="p (đô-la)", legend_loc="lower center")
+ax.annotate("Cân bằng (10, 114)", (10, 114), textcoords="offset points", xytext=(8, 8), fontsize=10)
+for yv in (14, 114, 174):
+    ax.axhline(yv, color="gray", linewidth=0.6, linestyle=":")
+ax.set_xlim(0, 30); ax.set_ylim(0, 190)
+ax.set_xticks([0, 10, 20, 29]); ax.set_yticks([14, 114, 174])
+style(ax, xlabel="x (đơn vị)", ylabel="p (đô-la)", legend_loc="upper right", legend_fontsize=9)
 save(fig, "bai1-vd6-can-bang-cung-cau")
 
 # 2) Bài 1, Ví dụ 7 — hoà vốn: R(x)=1500x-3x^2, C(x)=66500+20x, hoà vốn x=50,p=1350; công suất 300
@@ -200,10 +209,12 @@ style(ax, xlabel="x", ylabel="y", legend_loc="lower right", legend_fontsize=9)
 save(fig, "bai10-vd3-duong-muc")
 
 # 13) Bài 10, Ví dụ 5 — đường bàng quan x^1.5 y = 1280 qua (16,20)
+#     slide vẽ thêm 3 đường bàng quan khác (một thấp hơn, hai cao hơn, không ghi mức); mức 640, 2.560, 3.840 chọn để minh hoạ
 x = np.linspace(6, 60, 300)
-y = 1280/np.power(x, 1.5)
 fig, ax = plt.subplots(figsize=(5.2, 4.3))
-ax.plot(x, y, color="#1f77b4", label="x^1,5·y = 1.280")
+for U in (640, 2560, 3840):
+    ax.plot(x, U/np.power(x, 1.5), color="#d6336c", linewidth=1.5)
+ax.plot(x, 1280/np.power(x, 1.5), color="#1f77b4", linewidth=2.2, label="x^1,5·y = 1.280")
 ax.plot(16, 20, "ko")
 ax.annotate("(16, 20)", (16, 20), textcoords="offset points", xytext=(8, 8))
 ax.set_xlim(0, 62); ax.set_ylim(0, 90)
@@ -238,5 +249,115 @@ fig.tight_layout()
 fig.savefig("lttn-dao-ham-tu-do-thi.png", dpi=150)
 plt.close(fig)
 print("saved lttn-dao-ham-tu-do-thi")
+
+
+# ---------------- Hình bổ sung từ slide bài giảng ----------------
+from mpl_toolkits.mplot3d import Axes3D  # noqa: F401
+
+# 16) Bài 3, Ví dụ 8 — đường tròn x²+y²=25, tiếp tuyến tại (3, 4) và (3, −4)
+t = np.linspace(0, 2*np.pi, 400)
+fig, ax = plt.subplots(figsize=(5, 5))
+ax.plot(5*np.cos(t), 5*np.sin(t), color="#1f77b4", label="x² + y² = 25")
+xt = np.linspace(1.2, 5.2, 50)
+ax.plot(xt, -0.75*(xt - 3) + 4, color="#d6336c", label="tiếp tuyến tại (3, 4): dy/dx = −3/4")
+ax.plot(xt, 0.75*(xt - 3) - 4, color="#f08c00", label="tiếp tuyến tại (3, −4): dy/dx = 3/4")
+for py in (4, -4):
+    ax.plot(3, py, "ko")
+    ax.annotate(f"(3, {py})".replace("-", "−"), (3, py), textcoords="offset points", xytext=(-38, 6 if py > 0 else -16))
+ax.set_aspect("equal"); ax.set_xlim(-6.5, 6.5); ax.set_ylim(-6.5, 7.5)
+style(ax, legend_loc="upper left", legend_fontsize=8)
+save(fig, "bai3-vd8-tiep-tuyen-duong-tron")
+
+# 17) Bài 4, Ví dụ 3 — R(t) = (63t − t²)/(t² + 63), 0 ≤ t ≤ 63, cực đại (7; 3,5)
+tt = np.linspace(0, 63, 500)
+R = (63*tt - tt**2)/(tt**2 + 63)
+fig, ax = plt.subplots(figsize=(6, 4))
+ax.plot(tt, R, color="#d6336c", linewidth=2, label="R(t) = (63t − t²)/(t² + 63)")
+ax.plot(7, 3.5, "ko")
+ax.annotate("(7; 3,5)", (7, 3.5), textcoords="offset points", xytext=(8, 4))
+ax.plot([7, 7], [0, 3.5], ":", color="gray")
+ax.set_xticks([0, 7, 20, 40, 63]); ax.set_xlim(0, 66); ax.set_ylim(0, 4.2)
+style(ax, xlabel="t (tuần)", ylabel="R (triệu đô-la)", legend_loc="upper right", legend_fontsize=9)
+save(fig, "bai4-vd3-doanh-thu-van-truot")
+
+# 18) Bài 6 — họ nguyên hàm của f(x) = 3x²: y = x³ + C
+xx = np.linspace(-2, 2, 300)
+fig, ax = plt.subplots(figsize=(5.4, 4.6))
+for C in (-2.5, 1.5, 5.5):
+    ax.plot(xx, xx**3 + C, color="#1f77b4", linewidth=1, alpha=0.6)
+for C, lab, col in ((np.pi, "y = x³ + π", "#2b8a3e"), (0, "y = x³", "#d6336c"), (-5, "y = x³ − 5", "#f08c00")):
+    ax.plot(xx, xx**3 + C, color=col, linewidth=2.2, label=lab)
+x0 = 1.0
+for C in (-5, -2.5, 0, 1.5, np.pi, 5.5):  # tiếp tuyến song song tại x = 1 (độ dốc 3)
+    xs_ = np.linspace(0.6, 1.4, 10)
+    ax.plot(xs_, x0**3 + C + 3*(xs_ - x0), color="black", linewidth=0.9)
+ax.axvline(x0, color="gray", linestyle=":", linewidth=0.8)
+ax.set_ylim(-12, 13)
+ax.set_title("Họ nguyên hàm của 3x²: dịch nhau theo phương thẳng đứng,\ntiếp tuyến tại cùng x song song", fontsize=10)
+style(ax, legend_loc="upper left", legend_fontsize=9)
+save(fig, "bai6-ho-nguyen-ham")
+
+# 19) Bài 8, Ví dụ 3 — diện tích dưới y = ln x trên [1; e] bằng 1
+xx = np.linspace(0.35, 3.2, 300)
+fig, ax = plt.subplots(figsize=(5.6, 4))
+ax.plot(xx, np.log(xx), color="#1f77b4", linewidth=2, label="y = ln x")
+xf = np.linspace(1, np.e, 100)
+ax.fill_between(xf, 0, np.log(xf), color="#faa2c1", alpha=0.6, label="A = ∫₁ᵉ ln x dx = 1")
+ax.plot([np.e, np.e], [0, 1], color="gray", linestyle="--")
+ax.set_xticks([1, np.e, 3], ["1", "e", "3"])
+style(ax, legend_loc="upper left")
+save(fig, "bai8-vd3-dien-tich-ln")
+
+# 20) Bài 10 — bốn mặt: nón, paraboloid, nửa ellipsoid, yên ngựa
+fig = plt.figure(figsize=(9, 8))
+r = np.linspace(0, 2, 40); th = np.linspace(0, 2*np.pi, 60)
+Rr, T = np.meshgrid(r, th)
+X, Y = Rr*np.cos(T), Rr*np.sin(T)
+ax = fig.add_subplot(2, 2, 1, projection="3d"); ax.plot_surface(X, Y, np.sqrt(X**2 + Y**2), cmap="Blues", alpha=0.85)
+ax.set_title("(a) Nón z = √(x² + y²)", fontsize=10)
+ax = fig.add_subplot(2, 2, 2, projection="3d"); ax.plot_surface(X, Y, X**2 + Y**2, cmap="Reds", alpha=0.85)
+ax.set_title("(b) Paraboloid z = x² + y²", fontsize=10)
+ax = fig.add_subplot(2, 2, 3, projection="3d")
+r1 = np.linspace(0, 1, 40); Rr1, T1 = np.meshgrid(r1, th)
+Xe, Ye = np.sqrt(3)*Rr1*np.cos(T1), (3/np.sqrt(2))*Rr1*np.sin(T1)
+ax.plot_surface(Xe, Ye, 3*np.sqrt(np.clip(1 - Rr1**2, 0, 1)), cmap="Greens", alpha=0.7)
+xc = np.linspace(-np.sqrt(3), np.sqrt(3), 100)
+ax.plot(xc, 0*xc, np.sqrt(np.clip(9 - 3*xc**2, 0, None)), color="#1f77b4", linewidth=2.5)
+for (a_, b_, c_, lab) in ((0, 0, 3, "(0, 0, 3)"), (np.sqrt(3), 0, 0, "(√3, 0, 0)"), (0, 3*np.sqrt(2)/2, 0, "(0, 3√2/2, 0)")):
+    ax.scatter(a_, b_, c_, color="k", s=12); ax.text(a_, b_, c_, " " + lab, fontsize=8)
+ax.set_title("(c) Nửa ellipsoid z = √(9 − 3x² − 2y²)", fontsize=10)
+ax = fig.add_subplot(2, 2, 4, projection="3d")
+g = np.linspace(-2, 2, 40); Xs, Ys = np.meshgrid(g, g)
+ax.plot_surface(Xs, Ys, Ys**2 - Xs**2, cmap="Purples", alpha=0.85)
+ax.set_title("(d) Yên ngựa z = y² − x²", fontsize=10)
+for a3 in fig.axes:
+    a3.set_xlabel("x"); a3.set_ylabel("y"); a3.set_zlabel("z"); a3.tick_params(labelsize=7)
+save(fig, "bai10-cac-mat-bac-hai")
+
+# 21) Bài 11, Ví dụ 1 — mặt yên ngựa z = y² − x², điểm yên ngựa (0, 0)
+fig = plt.figure(figsize=(6, 5))
+ax = fig.add_subplot(projection="3d")
+ax.plot_surface(Xs, Ys, Ys**2 - Xs**2, cmap="Blues", alpha=0.6)
+ax.plot(0*g, g, g**2, color="#d6336c", linewidth=2.5, label="x = 0: z = y² (mở lên)")
+ax.plot(g, 0*g, -g**2, color="#f08c00", linewidth=2.5, label="y = 0: z = −x² (mở xuống)")
+ax.scatter(0, 0, 0, color="k", s=30)
+ax.text(0, 0, 0.4, "Điểm yên ngựa (0, 0)", fontsize=9)
+ax.set_xlabel("x"); ax.set_ylabel("y"); ax.set_zlabel("z")
+ax.legend(loc="upper left", fontsize=8, frameon=False)
+save(fig, "bai11-vd1-yen-ngua")
+
+# 22) Bài 11, Ví dụ 5 — vị trí kho W tối ưu với A(1, 5), B(0, 0), C(8, 0): W(3, 5/3)
+fig, ax = plt.subplots(figsize=(6, 4))
+pts = {"A(1, 5)": (1, 5), "B(0, 0)": (0, 0), "C(8, 0)": (8, 0)}
+W = (3, 5/3)
+for lab, (px, py) in pts.items():
+    ax.plot([W[0], px], [W[1], py], "--", color="gray")
+    ax.plot(px, py, "s", color="#1f77b4", ms=8)
+    ax.annotate(lab, (px, py), textcoords="offset points", xytext=(6, 6))
+ax.plot(*W, "o", color="#d6336c", ms=8)
+ax.annotate("W(3, 5/3)", W, textcoords="offset points", xytext=(8, -14), color="#d6336c")
+ax.set_xlim(-1, 9.5); ax.set_ylim(-1, 6.5); ax.set_aspect("equal")
+style(ax, xlabel="x (mile)", ylabel="y (mile)", legend=False)
+save(fig, "bai11-vd5-kho-hang")
 
 print("Xong.")
