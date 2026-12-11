@@ -29,7 +29,7 @@ TRẮC NGHIỆM
 - Câu tính toán phải tự tính lại, chỉ chọn khi kết quả khớp đúng một phương án.
 
 MÔN CÓ TOÁN (tự luận hay trắc nghiệm)
-- Mọi công thức viết bằng ký hiệu toán học chuẩn (LaTeX), hiển thị như viết tay: $27^{2/3}$, $\sqrt{L}$, $\frac{3}{x^2}$, $\int_0^1 (x+2)e^{-3x}\,dx$, $f'_x$, $y_{\text{CT}}$.
+- Mọi công thức viết bằng ký hiệu toán học chuẩn (LaTeX), hiển thị như viết tay: $27^{2/3}$, $\sqrt{L}$, $\frac{3}{x^2}$, $\int_0^1 (x+2)e^{-3x}\,dx$, $f'_x$, $y_{\text{CT} }$.
 - Tuyệt đối không viết kiểu máy tính: 2^2, x^(2/3), sqrt(L), 3/x^2, e^(-3x).
 - Dấu thập phân dùng dấu phẩy kiểu Việt Nam (0,72). Khoảng ghi dạng $(a; b)$.
 - Trình bày đủ các bước như bài thi: tập xác định, đạo hàm, xét dấu, kết luận; tích phân từng phần ghi rõ $u$, $dv$; cực trị hai biến ghi điều kiện cần, điều kiện đủ ($D = a_{11}a_{22} - a_{12}^2$).
