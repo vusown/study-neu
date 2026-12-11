@@ -2,6 +2,10 @@
 
 Repo cá nhân tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương pháp ôn tập cho các môn học tại Đại học Kinh tế Quốc dân (NEU). Toàn bộ nội dung viết bằng **tiếng Việt**, định dạng Markdown.
 
+## Bộ nhớ dùng chung
+
+[`bo-nho-claude.md`](bo-nho-claude.md) chép lại toàn bộ bộ nhớ của Claude Code (quy tắc người dùng đã dặn, ghi chú từng môn, câu đã hỏi trên diễn đàn). Phiên Claude mới (Claude chat, máy khác) đọc file này cùng CLAUDE.md trước khi làm việc. Mỗi khi thêm hoặc sửa bộ nhớ, cập nhật cả `bo-nho-claude.md` (tên bạn học ghi là "một bạn học" vì repo công khai) rồi commit cùng.
+
 ## Quy ước
 
 - Mỗi môn một thư mục trong `mon-hoc/`, tạo bằng cách copy `mon-hoc/_mau/`. Tên thư mục: chữ thường, không dấu, nối `-`, có mã học phần phía trước nếu biết.

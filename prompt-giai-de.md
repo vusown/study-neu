@@ -4,7 +4,7 @@ Dùng khi không mở được Claude Code trên máy. Cách dùng:
 
 1. Mở cuộc trò chuyện mới trên claude.ai (hoặc tạo Project và dán prompt vào phần Instructions để dùng lại nhiều lần).
 2. Dán toàn bộ khung prompt bên dưới.
-3. Đính kèm ảnh hoặc PDF đề thi. Nếu muốn bài làm bám bài giảng, đính kèm thêm `de-cuong.md` của môn đó (tải từ `https://github.com/vusown/study-neu/tree/main/mon-hoc`).
+3. Đính kèm ảnh hoặc PDF đề thi. Nếu đã kết nối repo GitHub vào Project, thêm `CLAUDE.md` và `bo-nho-claude.md` để Claude biết toàn bộ cách làm việc. Nếu muốn bài làm bám bài giảng, đính kèm thêm `de-cuong.md` của môn đó (tải từ `https://github.com/vusown/study-neu/tree/main/mon-hoc`).
 
 ---
 

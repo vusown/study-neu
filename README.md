@@ -2,7 +2,7 @@
 
 Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương pháp ôn tập cho từng môn học tại **Đại học Kinh tế Quốc dân (NEU)**.
 
-> 🤖 Giải đề trên Claude chat (khi không dùng được Claude Code): dùng [prompt giải đề](prompt-giai-de.md).
+> 🤖 Giải đề trên Claude chat (khi không dùng được Claude Code): dùng [prompt giải đề](prompt-giai-de.md). Cách Claude làm việc với repo: [CLAUDE.md](CLAUDE.md) và [bộ nhớ của Claude](bo-nho-claude.md).
 
 ## Danh sách môn học
 
