@@ -6,7 +6,7 @@
 >
 > **Mỗi bài có mục 🎯 "Đề hỏi gì"** tóm tắt dạng câu của đề thi mẫu, LTTN hệ thống và câu ôn tập cuối bài. Câu hỏi và đáp án đầy đủ ở [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md).
 >
-> **Đề thi cuối kỳ (theo đề thi mẫu, 90 phút):** Phần I — 10 câu trắc nghiệm (4 điểm); Phần II — 2 nhận định Đúng/Sai có giải thích (2 điểm); Phần III — bài tập tổng hợp (4 điểm): từ bảng số phát sinh các tài khoản, **xác định kết quả kinh doanh, lập bút toán kết chuyển, lập Bảng cân đối kế toán** (xem [mục 3.6](#36-bài-tập-tổng-hợp-phần-iii-đề-thi-xác-định-kqkd-kết-chuyển-lập-bảng-cân-đối-kế-toán)).
+> **Đề thi cuối kỳ (theo đề thi mẫu, 90 phút):** Phần I — 10 câu trắc nghiệm (4 điểm); Phần II — 2 nhận định Đúng/Sai có giải thích (2 điểm); Phần III — bài tập tổng hợp (4 điểm): từ bảng số phát sinh các tài khoản, **xác định kết quả kinh doanh, lập bút toán kết chuyển, lập Bảng cân đối kế toán** (xem [mục 3.6](#36-bài-tập-tổng-hợp-phần-iii-đề-thi-xác-định-kqkd-kết-chuyển-lập-bảng-cân-đối-kế-toán)). **Đề thi thật 13/6/2026** ([de-thi-that.md](de-thi-that.md)) chia điểm khác: Phần I 10 câu trắc nghiệm 2 điểm, Phần II 6 nhận định Đúng/Sai 3 điểm, Phần III bài tập 5 điểm (bảng số dư thiếu X, ghi bổ sung nghiệp vụ bỏ sót, lập Bảng cân đối kế toán).
 >
 > ⚠️ = ý suy luận ngoài bài giảng hoặc chỗ bài giảng có số liệu/ghi chép mâu thuẫn, cần đối chiếu.
 
@@ -227,6 +227,7 @@ _Hình 2.22 vẽ lại: (1) lợi nhuận ròng của BC KQKD cộng vào BC VCS
 ### 🎯 Đề hỏi gì
 
 - **Đề thi mẫu:** Đúng/Sai "TK chi phí có kết cấu ngược với TK Vốn chủ sở hữu nhưng không có số dư" (Đúng — tăng ghi Nợ, cuối kỳ kết chuyển hết); "Mua vật tư … được ghi" (Nợ TK Vật tư — vật tư mua về là tài sản, không ghi thẳng chi phí).
+- **Đề thi thật 13/6/2026:** Đúng/Sai "bảng cân đối thử cân Nợ = Có thì chính xác" (Sai: bỏ sót, ghi trùng, ghi nhầm tài khoản vẫn cân).
 - **LTTN hệ thống:** định khoản cho trước làm tài sản, nguồn vốn biến đổi thế nào (TS tăng–NV tăng, TS tăng–TS giảm…); xác định nội dung kinh tế của định khoản (Nợ Vay dài hạn/Có Tiền mặt = trả nợ vay…); định khoản mua TSCĐ có thuế GTGT trả bằng tiền vay; tính số dư cuối kỳ của TK (hàng hóa, phải trả người bán, phải thu khách hàng); số dư, phát sinh bên Nợ của TK Lợi nhuận chưa phân phối; đặc điểm bảng cân đối thử, khi nào bảng không cân bằng; sổ nhật ký, sổ cái, chuyển sổ là gì.
 - **Câu ôn tập cuối bài:** các bước của quy trình kế toán; sự kiện nào cần ghi sổ; các bước ghi sổ; nguyên tắc ghi sổ kép (ví dụ); tác dụng và hạn chế của bảng cân đối thử; ảnh hưởng của nghiệp vụ tới các BCTC. Bài tập: phân tích nghiệp vụ bằng phương trình kế toán; định khoản và phản ánh vào tài khoản chữ T; ghi nhầm "ứng trước cho người bán" sang nguồn vốn thì tổng tài sản, nguồn vốn chênh thế nào.
 
@@ -380,6 +381,12 @@ _Hình 3.2 và 3.3 vẽ lại. ⚠️ Phần giải thích của bài giảng gh
 
 _Sơ đồ chữ T các bút toán kết chuyển của đề thi mẫu Phần III._
 
+**Dạng đề thi thật 13/6/2026 (5 điểm, xem [de-thi-that.md](de-thi-that.md), câu 222, 228, 232, 235):** cho **bảng số dư** cuối năm có một số liệu X bị thiếu và 2–3 nghiệp vụ quên ghi sổ.
+
+1. **Tìm X:** tổng dư Nợ = tổng dư Có. Lợi nhuận chưa phân phối ghi trong ngoặc là **lỗ**, cộng vào bên Nợ; hao mòn TSCĐ nằm bên Có.
+2. **Định khoản nghiệp vụ bỏ sót:** lãi vay chưa ghi (Nợ Chi phí lãi vay / Có Lãi vay phải trả, tính gốc × lãi suất × số tháng/12); hoàn ứng (Nợ Chi phí, Nợ Tiền mặt / Có Tạm ứng); khấu hao TSCĐ mua giữa năm (tính từ tháng mua, ví dụ 1/8 → 5 tháng); bán hàng gửi bán (doanh thu, giá vốn ghi Có Hàng gửi bán). Kết chuyển doanh thu, chi phí vừa ghi sang Xác định KQKD, lãi hoặc lỗ sang Lợi nhuận chưa phân phối.
+3. **Lập lại Bảng cân đối kế toán:** cộng trừ các số dư theo bút toán bổ sung; hao mòn TSCĐ ghi âm bên tài sản; lỗ ghi âm trong vốn chủ sở hữu; kiểm tra tổng tài sản = tổng nguồn vốn.
+
 4. **Lập Bảng cân đối kế toán:** tài sản lấy số dư Nợ các TK tài sản; **Hao mòn TSCĐ (dư Có) ghi âm ở phần tài sản**, trừ vào nguyên giá TSCĐ; nguồn vốn lấy số dư Có các TK nợ phải trả, VCSH; **Lợi nhuận chưa phân phối = 0 + 68.820**. Kiểm tra: Tổng tài sản = 8.500 + 24.700 + 40.000 + 15.600 + (910.000 − 134.080) + 260.900 = **1.125.620** = Tổng nguồn vốn = 34.000 + 67.000 + 60.000 + 445.800 + 450.000 + 68.820. Lời giải đầy đủ ở [ngân hàng câu 212](ngan-hang-cau-hoi.md).
 
 ### 3.7. Trình bày trên báo cáo tài chính
@@ -434,6 +441,7 @@ $$
 ### 🎯 Đề hỏi gì
 
 - **Đề thi mẫu:** nhận trước tiền hợp đồng → Nợ Tiền / Có Doanh thu nhận trước; tiền nhận cho hợp đồng 3 năm → doanh thu nhận trước, định kỳ điều chỉnh vào doanh thu; ghi hết 12 triệu nhận trước vào doanh thu tháng 2 → lợi nhuận tháng 2 tăng thêm 11 triệu; "Doanh thu thực hiện" = ghi nhận doanh thu trên cơ sở dồn tích; khoản không phải giảm trừ doanh thu (chi phí môi giới); dịch vụ hoàn thành tháng 1, thu tiền tháng 2 → doanh thu tháng 1; chi phí sản xuất trực tiếp (lương công nhân sản xuất); chi phí thời kỳ (lương giám sát bộ phận kế toán chi phí); thứ tự 3 khoản mục tồn kho trên BCĐKT; công thức giá trị sản phẩm sản xuất trong kỳ; Đúng/Sai "doanh thu trình bày trên BC KQKD" (Đúng); **Phần III: xác định KQKD, bút toán kết chuyển, lập BCĐKT**.
+- **Đề thi thật 13/6/2026:** Đúng/Sai chiết khấu thanh toán tính trên giá gốc hàng tồn kho (Sai, tính trên số tiền thanh toán), xóa sổ nợ xấu trực tiếp dùng rộng rãi (Sai, vi phạm nguyên tắc phù hợp); **Phần III (5 điểm): bảng số dư thiếu X → tìm X, định khoản nghiệp vụ bỏ sót, lập lại Bảng cân đối kế toán** (xem mục 3.6).
 - **LTTN hệ thống:** khoản giảm trừ doanh thu, doanh thu thuần (tính với chiết khấu thương mại, giảm giá, hàng bán bị trả lại); nghiệp vụ nào phát sinh doanh thu (góp vốn, vay tiền, nhận trước tiền không phải doanh thu); cho thuê nhà nhận trước tiền nhiều năm; chiết khấu thanh toán được hưởng khi mua hàng là doanh thu tài chính (Nợ Phải trả người bán / Có DT tài chính); chi phí nào không thuộc CP QLDN, CP bán hàng; giá vốn hàng bán DN sản xuất; NVL trực tiếp sử dụng; bút toán kết chuyển lãi.
 - **Câu ôn tập cuối bài:** khái niệm, bản chất doanh thu, thu nhập, chi phí; tiêu chuẩn ghi nhận; trình tự kế toán doanh thu, chi phí; nguyên tắc doanh thu thực hiện, nguyên tắc phù hợp; chi phí sản phẩm và chi phí thời kỳ; giá vốn DN thương mại và DN sản xuất. Bài tập: tính chỉ tiêu còn thiếu trên báo cáo thu nhập; định khoản doanh thu có thuế GTGT, chiết khấu thanh toán, giảm giá, lãi góp vốn, doanh thu nhận trước.
 
@@ -624,6 +632,7 @@ $$
 ### 🎯 Đề hỏi gì
 
 - **Đề thi mẫu:** số dư TK Khấu hao lũy kế phản ánh giá trị hao mòn lũy kế; lắp đặt thêm cho TSCĐ là chi phí vốn hóa; nguyên giá ô tô (500 + lệ phí trước bạ 4 = 504, không cộng bảo hiểm 1); yếu tố ảnh hưởng khấu hao (nguyên giá và thời gian sử dụng); giá gốc NVL khi vận chuyển do bên bán chịu (220.000); ứng trước cho người bán là tài sản.
+- **Đề thi thật 13/6/2026:** Đúng/Sai khấu hao nhanh có thời gian ngắn hơn (Sai), khấu hao lũy kế dư Có (Đúng), giá trị thu hồi ảnh hưởng khấu hao (Đúng), kê khai thường xuyên không cần kiểm kê (Sai), giá vốn hàng gửi bán ghi Có Hàng hóa (Sai, ghi Có Hàng gửi bán), DN thương mại không có NVL tồn kho (Đúng), cước FOB điểm đi (người mua chịu, cộng giá gốc); Phần III: khấu hao TSCĐ mua ngày 1/8 tính 5 tháng.
 - **LTTN hệ thống:** bút toán khấu hao; khấu hao ảnh hưởng báo cáo nào; nghiệp vụ nào làm tăng nguyên giá; khoản chi không tính vào nguyên giá; thuế nhập khẩu TSCĐ; lãi/lỗ nhượng bán (tính GTCL, so với giá bán); phương pháp khấu hao được ưu tiên dùng (đường thẳng), muốn thu hồi vốn nhanh (số dư giảm dần); khấu hao cho máy tính bấm tay giá trị nhỏ (không phải TSCĐ — tính vào chi phí theo nguyên tắc trọng yếu); thay đổi phương pháp khấu hao (nhất quán, giải trình); giá tăng/giảm thì FIFO, LIFO cho lợi nhuận thế nào; hàng tồn kho DN sản xuất, thương mại không bao gồm gì; nhập kho hàng đi đường kỳ trước; hàng gửi bán; trả lại hàng mua.
 - **Câu ôn tập cuối bài:** nguyên tắc giá phí trong ghi nhận TSCĐ; kế toán TSCĐ, phân biệt sửa chữa thường xuyên với cải tạo nâng cấp; tác động của 3 phương pháp khấu hao; tính lãi/lỗ nhượng bán; điều chỉnh khấu hao khi đổi thời gian sử dụng; trao đổi TSCĐ; thu hồi giá trị TSCĐ vô hình. Bài tập: tính giá xuất kho theo bình quân cả kỳ, FIFO, đích danh rồi định khoản; định khoản mua, lắp đặt dây chuyền sản xuất có thuế GTGT, chiết khấu thanh toán và tính khấu hao đều.
 
@@ -721,5 +730,6 @@ $$
 ### 🎯 Đề hỏi gì
 
 - **Đề thi mẫu:** toàn bộ nợ phải trả được chia thành nợ ngắn hạn và nợ dài hạn; khoản không phải nợ phải trả (tiền ứng trước cho người bán); số tiền nhận trước cho hợp đồng 3 năm (doanh thu nhận trước — nợ phải trả, định kỳ điều chỉnh vào doanh thu).
+- **Đề thi thật 13/6/2026:** Đúng/Sai cổ tức bằng cổ phiếu làm TS và NV cùng giảm (Sai), thặng dư vốn cổ phần dư Nợ hoặc Có (Đúng), thưởng từ quỹ khen thưởng phúc lợi tăng chi phí (Sai), thuế TNCN giảm chi phí lương (Sai), nhận thương phiếu ghi phải trả (Sai), khấu trừ thuế GTGT theo số đầu vào (Sai, theo số nhỏ hơn); Phần III: lãi vay dài hạn chưa ghi = gốc × lãi suất × số tháng/12.
 - **LTTN hệ thống:** nguyên tắc ghi nhận nợ phải trả; ý nghĩa phân loại ngắn hạn/dài hạn; điều chỉnh lãi vay phải trả cuối kỳ, tính lãi vay cho kỳ (mua hàng bằng tiền vay, lãi suất theo tháng); doanh thu nhận trước cho hợp đồng 12, 18 tháng — phân bổ cho từng kỳ; bút toán xác định và nộp thuế TNDN; thuế TNDN chưa nộp thuộc nợ phải trả; tính VCSH từ tổng tài sản và nợ phải trả; cổ phiếu quỹ trình bày thế nào, chi phí mua lại cổ phiếu quỹ; phát hành cổ phiếu chênh lệch mệnh giá; trả vốn cho chủ sở hữu; nhận góp vốn bằng NVL; các quỹ DN dùng để làm gì; huy động vốn không bao gồm nghiệp vụ nào.
 - **Câu ôn tập cuối bài:** khái niệm, nội dung, nguyên tắc kế toán nợ phải trả; tài khoản và trình tự ghi sổ phải trả người bán, nợ dài hạn đến hạn trả, chi phí đi vay, vay ngắn hạn; thanh toán với ngân sách. 8 nhận định Đúng/Sai về tài sản, nợ phải trả, VCSH, cổ phiếu quỹ, kết quả kinh doanh. Bài tập: vay ngân hàng 3 tỷ, lãi 1%/tháng, 6 tháng, trả gốc lãi khi đáo hạn (bút toán lúc vay, cuối tháng, đáo hạn); trích lập quỹ từ lợi nhuận sau thuế và chi quỹ.

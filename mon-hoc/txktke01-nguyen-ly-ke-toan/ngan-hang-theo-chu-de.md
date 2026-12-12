@@ -1,6 +1,6 @@
 # Ngân hàng câu hỏi theo chủ đề — Nguyên lý kế toán (TXKTKE01)
 
-> Gồm đúng 215 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các câu giống nhau cùng lúc.
+> Gồm đúng 235 câu trong [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md), nhưng **gom theo bài và chủ đề** để học các câu giống nhau cùng lúc.
 > - Mỗi chủ đề mở đầu bằng 🔑 **Ghi nhớ**: thuộc dòng này là trả lời được cả nhóm câu.
 > - _(câu N)_ là số câu trong file ngân hàng gốc. ⚡ là câu có bẫy, ❌ là câu từng làm sai.
 > - Cách học và thứ tự ưu tiên: [cach-hoc-thuoc.md](cach-hoc-thuoc.md). Kiến thức nền: [de-cuong.md](de-cuong.md).
@@ -9,10 +9,10 @@
 ## Mục lục
 
 - [Bài 1 — Tổng quan về kế toán](#bài-1--tổng-quan-về-kế-toán) — 38 câu
-- [Bài 2 — Ghi nhận trong hệ thống kế toán](#bài-2--ghi-nhận-trong-hệ-thống-kế-toán) — 45 câu
-- [Bài 3 — Kế toán doanh thu, chi phí và xác định kết quả kinh doanh](#bài-3--kế-toán-doanh-thu-chi-phí-và-xác-định-kết-quả-kinh-doanh) — 49 câu
-- [Bài 4 — Kế toán tài sản](#bài-4--kế-toán-tài-sản) — 49 câu
-- [Bài 5 — Kế toán nợ phải trả và vốn chủ sở hữu](#bài-5--kế-toán-nợ-phải-trả-và-vốn-chủ-sở-hữu) — 34 câu
+- [Bài 2 — Ghi nhận trong hệ thống kế toán](#bài-2--ghi-nhận-trong-hệ-thống-kế-toán) — 46 câu
+- [Bài 3 — Kế toán doanh thu, chi phí và xác định kết quả kinh doanh](#bài-3--kế-toán-doanh-thu-chi-phí-và-xác-định-kết-quả-kinh-doanh) — 55 câu
+- [Bài 4 — Kế toán tài sản](#bài-4--kế-toán-tài-sản) — 56 câu
+- [Bài 5 — Kế toán nợ phải trả và vốn chủ sở hữu](#bài-5--kế-toán-nợ-phải-trả-và-vốn-chủ-sở-hữu) — 40 câu
 
 ---
 
@@ -700,7 +700,7 @@
 
 > 💡 ✅ Đáp án hệ thống. TSCĐ ghi nhận theo giá mua chưa thuế GTGT (nguyên tắc giá gốc): Nợ TK Tài sản cố định 600, Nợ TK Thuế GTGT được khấu trừ 60, Có TK Vay dài hạn 660. Phương án b thiếu phần Nợ TK TSCĐ/Thuế GTGT được khấu trừ tương ứng; phương án c sai vì TSCĐ không bao gồm thuế GTGT được khấu trừ; phương án d sai vì không thanh toán qua TGNH.
 
-### 2.3. Sổ nhật ký, sổ cái, bảng cân đối thử (9 câu)
+### 2.3. Sổ nhật ký, sổ cái, bảng cân đối thử (10 câu)
 
 > 🔑 **Ghi nhớ:** Bảng cân đối thử chỉ kiểm tra cân bằng số học Nợ=Có, không đảm bảo ghi đúng nội dung/tài khoản. Trình tự tài khoản trên bảng cân đối thử: Tài sản → Nợ phải trả → Vốn chủ sở hữu → Rút vốn → Doanh thu → Chi phí. Sổ nhật ký ghi bút toán ban đầu theo thứ tự thời gian.
 
@@ -785,11 +785,17 @@
 
 > 💡 ✅ Đáp án hệ thống. Sổ cái tổng hợp thông tin về tất cả các tài khoản kế toán mà công ty đang sử dụng (số dư, phát sinh từng TK), không chỉ riêng tài sản/nợ phải trả; không sắp xếp theo abc; việc ghi nghiệp vụ phát sinh lần đầu là chức năng của sổ Nhật ký, không phải Sổ cái.
 
+**Câu 10.** _(câu 233)_ Nhận định: "Khi tổng số tiền bên Nợ bằng tổng số tiền bên Có thì Bảng cân đối thử là chính xác." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 2 mã 125.6)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Cân bằng Nợ = Có chỉ chứng tỏ ghi sổ kép đúng về mặt số học, là điều kiện cần chứ chưa đủ.
+> - Bảng vẫn cân khi bỏ sót cả nghiệp vụ, ghi trùng nghiệp vụ, ghi nhầm tài khoản (đúng bên Nợ/Có nhưng sai tài khoản) hoặc ghi sai cùng một số tiền ở cả hai bên.
+
 ---
 
 ## Bài 3 — Kế toán doanh thu, chi phí và xác định kết quả kinh doanh
 
-### 3.1. Doanh thu — khái niệm, ghi nhận, đo lường, các khoản giảm trừ và doanh thu nhận trước (32 câu)
+### 3.1. Doanh thu — khái niệm, ghi nhận, đo lường, các khoản giảm trừ và doanh thu nhận trước (33 câu)
 
 > 🔑 **Ghi nhớ:** Doanh thu = tổng lợi ích kinh tế thu được trong kỳ từ hoạt động KD thông thường, ghi nhận khi khách hàng chấp nhận thanh toán (không phải khi thu tiền). Khoản giảm trừ doanh thu: chiết khấu thương mại, chiết khấu thanh toán, hàng bán bị trả lại, giảm giá hàng bán — Thuế GTGT đầu ra KHÔNG phải khoản giảm trừ doanh thu (tiền thu hộ Nhà nước). Tiền nhận trước khi chưa giao hàng/dịch vụ ghi vào "Doanh thu nhận trước" (Nợ phải trả), chỉ chuyển dần thành doanh thu theo phần đã thực hiện.
 
@@ -1085,7 +1091,13 @@ Có TK "DT tài chính": 75** ✅
 > ✅ **Đúng. Gợi ý trả lời:**
 > - Báo cáo kết quả kinh doanh (Báo cáo thu nhập) là báo cáo tài chính trình bày các chỉ tiêu doanh thu, chi phí và lợi nhuận phát sinh trong kỳ, nên chỉ tiêu doanh thu được trình bày đúng ở báo cáo này.
 
-### 3.2. Chi phí, giá vốn hàng bán và kế toán hàng tồn kho (13 câu)
+**Câu 33.** _(câu 221)_ Nhận định: "Chiết khấu thanh toán cho khách hàng hưởng được tính dựa trên giá gốc của hàng tồn kho." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 6 mã 125.3; câu 3 mã 125.4; câu 3 mã 125.5)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Chiết khấu thanh toán là khoản giảm cho khách vì **trả tiền sớm** trong hạn, tính theo tỷ lệ trên **số tiền khách phải thanh toán** (theo giá bán), không theo giá gốc hàng tồn kho.
+> - Giá gốc hàng tồn kho chỉ dùng để ghi giá vốn hàng bán. Ví dụ khách nợ 110 triệu, hưởng chiết khấu 2% thì được giảm 2,2 triệu.
+
+### 3.2. Chi phí, giá vốn hàng bán và kế toán hàng tồn kho (14 câu)
 
 > 🔑 **Ghi nhớ:** Chi phí ghi nhận theo cơ sở dồn tích (toàn bộ giá trị phát sinh trong kỳ, không phụ thuộc đã thanh toán hay chưa). Lợi nhuận gộp = Doanh thu thuần − Giá vốn hàng bán (không trừ chi phí bán hàng/QLDN). Giá vốn hàng bán = Tồn đầu kỳ + Giá trị sản xuất trong kỳ − Tồn cuối kỳ. Trên BCĐKT, hàng tồn kho sản xuất trình bày theo trình tự: nguyên liệu thô → sản phẩm dở dang → thành phẩm. FIFO khi giá đầu vào giảm → giá vốn có xu hướng tăng (tính theo giá cũ cao hơn).
 
@@ -1210,9 +1222,16 @@ Có TK Nguyên vật liệu 25
 
 > 💡 ✅ Đáp án hệ thống. Nguyên vật liệu trực tiếp sử dụng = Tồn đầu kỳ + Mua trong kỳ − Tồn cuối kỳ = 12 + 170 − 15 = 167 triệu đồng.
 
-### 3.3. Xác định kết quả kinh doanh — kết chuyển doanh thu, chi phí, lãi/lỗ (4 câu)
+**Câu 14.** _(câu 227)_ Nhận định: "Phương pháp xóa sổ nợ xấu trực tiếp là phương pháp được sử dụng rộng rãi trong thực hành kế toán." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 6 mã 125.4)_
 
-> 🔑 **Ghi nhớ:** Cuối kỳ kết chuyển doanh thu thuần (đã trừ các khoản giảm trừ) sang TK Xác định kết quả: Nợ TK Doanh thu/Có TK Xác định kết quả. Lãi đã thực hiện trong kỳ kết chuyển từ TK Xác định kết quả sang TK Lợi nhuận chưa phân phối: Nợ TK Xác định kết quả/Có TK Lợi nhuận chưa phân phối (không kết chuyển thẳng vào Vốn chủ sở hữu hay Doanh thu bán hàng).
+> ✅ **Sai. Gợi ý trả lời:**
+> - Xóa sổ trực tiếp chỉ ghi chi phí khi khoản nợ chắc chắn không đòi được, thường ở kỳ sau kỳ ghi doanh thu, nên **vi phạm nguyên tắc phù hợp**.
+> - Thực tế dùng rộng rãi phương pháp **lập dự phòng** phải thu khó đòi: ước tính tổn thất và ghi chi phí ngay trong kỳ ghi doanh thu.
+> - ⚠️ Phương pháp xử lý nợ xấu không có trong bài giảng, đáp án theo nguyên tắc phù hợp.
+
+### 3.3. Xác định kết quả kinh doanh — kết chuyển doanh thu, chi phí, lãi/lỗ (8 câu)
+
+> 🔑 **Ghi nhớ:** Cuối kỳ kết chuyển doanh thu thuần (đã trừ các khoản giảm trừ) sang TK Xác định kết quả: Nợ TK Doanh thu/Có TK Xác định kết quả. Lãi đã thực hiện trong kỳ kết chuyển từ TK Xác định kết quả sang TK Lợi nhuận chưa phân phối: Nợ TK Xác định kết quả/Có TK Lợi nhuận chưa phân phối (không kết chuyển thẳng vào Vốn chủ sở hữu hay Doanh thu bán hàng). Bài tập đề thi thật: bảng số dư thiếu X → tổng dư Nợ = tổng dư Có (lỗ trong ngoặc tính bên Nợ); nghiệp vụ bỏ sót sinh chi phí thì kết chuyển làm tăng lỗ trên Lợi nhuận chưa phân phối.
 
 **Câu 1.** _(câu 107)_ Cuối năm N, kế toán xác định lãi trong năm đã thực hiện là 12 tỷ đồng. Bút toán ghi nhận đúng là: _(LTTN Bài 3 — lần 2)_
 
@@ -1303,11 +1322,156 @@ Yêu cầu: 1. Xác định kết quả hoạt động kinh doanh. 2. Lập các
 > - Hai bên khớp nhau (1.125.620 = 1.125.620), xác nhận Bảng cân đối kế toán cân bằng.
 > - ⚠️ Giả định Hao mòn TSCĐ (134.080) chỉ áp dụng cho TSCĐ hữu hình (đề không tách riêng hao mòn TSCĐ vô hình).
 
+**Câu 5.** _(câu 222)_ Công ty FUJI có số dư bên Nợ và bên Có tại 31/12/N như sau (ĐVT: 1.000đ): _(Đề thi thật 13/6/2026 — Phần III bài tập 5 điểm, mã 125.3)_
+
+| Bên Nợ | Số tiền | Bên Có | Số tiền |
+|---|---|---|---|
+| Tiền mặt | 1.105.000 | Hao mòn TSCĐ | 24.650.000 |
+| Tiền gửi ngân hàng | 455.000 | Phải trả người bán | 51.968.741 |
+| Phải thu khách hàng | 52.698.310 | Phải trả người lao động | 2.356.100 |
+| Hàng hóa | 33.897.641 | Nợ vay ngắn hạn | 4.450.374 |
+| Tạm ứng | 295.632 | Nợ vay dài hạn | X |
+| TSCĐ hữu hình | 98.600.000 | Vốn đầu tư chủ sở hữu | 102.000.000 |
+| TSCĐ vô hình | 2.356.000 | Lợi nhuận chưa phân phối | (2.536.420) |
+
+Các nghiệp vụ kinh tế bị bỏ sót chưa ghi sổ:
+1. Nhận được thông báo về số hàng gửi bán kỳ trước đã bán được, giá bán đã gồm thuế GTGT 10% là 165.000, giá vốn 123.000. Sau khi trừ vào số tiền khách hàng ứng trước, khách hàng thanh toán bằng tiền gửi ngân hàng.
+2. Vay ngắn hạn để mua hàng hóa, giá mua chưa thuế GTGT 10% là 30.000. Chi phí vận chuyển trả hộ người bán bằng tiền mặt 3.300 (đã gồm thuế GTGT 10%).
+3. Một khoản nợ vay dài hạn vay bổ sung trong năm vào ngày 1/7, nợ gốc 3.500.000, lãi suất 10%/1 năm. Kế toán quên chưa ghi nhận lãi vay.
+
+Yêu cầu: 1. Tìm X. 2. Định khoản các nghiệp vụ kinh tế bị bỏ sót. 3. Lập Bảng cân đối kế toán sau khi ghi bổ sung.
+
+> ✅ **Lời giải (đáp án tự giải, đối chiếu đáp án tham khảo của một trung tâm):**
+> - **Yêu cầu 1.** Bảng số dư: tổng dư Nợ = tổng dư Có. Lợi nhuận chưa phân phối ghi trong ngoặc (2.536.420) là **lỗ**, nằm bên Nợ.
+>   - Tổng Nợ = 1.105.000 + 455.000 + 52.698.310 + 33.897.641 + 295.632 + 98.600.000 + 2.356.000 + 2.536.420 = 191.944.003.
+>   - Tổng Có (chưa có X) = 24.650.000 + 51.968.741 + 2.356.100 + 4.450.374 + 102.000.000 = 185.425.215.
+>   - X = 191.944.003 − 185.425.215 = **6.518.788** (vay dài hạn).
+> - **Yêu cầu 2.** Định khoản:
+>   - NV1a (doanh thu): Nợ TK Tiền gửi ngân hàng 165.000 / Có TK Doanh thu bán hàng 150.000 (= 165.000 / 1,1) / Có TK Thuế GTGT phải nộp 15.000.
+>   - NV1b (giá vốn hàng gửi bán): Nợ TK Giá vốn hàng bán 123.000 / Có TK Hàng gửi bán 123.000. Bảng số dư không tách TK Hàng gửi bán nên số này nằm trong dòng Hàng hóa (hàng tồn kho).
+>   - NV2a (mua hàng bằng vay): Nợ TK Hàng hóa 30.000 / Nợ TK Thuế GTGT được khấu trừ 3.000 / Có TK Vay ngắn hạn 33.000.
+>   - NV2b (trả hộ người bán): cước do **bên bán chịu**, mình trả hộ nên trừ vào nợ người bán, không cộng vào giá gốc: Nợ TK Phải trả người bán 3.300 / Có TK Tiền mặt 3.300.
+>   - NV3 (lãi vay 1/7–31/12): 3.500.000 × 10% × 6/12 = 175.000. Nợ TK Chi phí lãi vay 175.000 / Có TK Lãi vay phải trả 175.000.
+>   - Khấu trừ thuế GTGT cuối kỳ (đầu vào 3.000 < đầu ra 15.000): Nợ TK Thuế GTGT phải nộp 3.000 / Có TK Thuế GTGT được khấu trừ 3.000 → còn phải nộp 12.000.
+>   - Kết chuyển: Nợ TK Doanh thu 150.000 / Có TK Xác định KQKD 150.000; Nợ TK Xác định KQKD 298.000 / Có TK Giá vốn 123.000 / Có TK Chi phí lãi vay 175.000. Lỗ 298.000 − 150.000 = 148.000: Nợ TK Lợi nhuận chưa phân phối 148.000 / Có TK Xác định KQKD 148.000.
+> - **Yêu cầu 3.** Bảng cân đối kế toán 31/12/N (ĐVT: 1.000đ):
+>   - Tài sản ngắn hạn **88.520.283**: Tiền mặt 1.101.700 (1.105.000 − 3.300); Tiền gửi ngân hàng 620.000 (455.000 + 165.000); Phải thu khách hàng 52.698.310; Hàng tồn kho 33.804.641 (33.897.641 − 123.000 + 30.000); Tạm ứng 295.632.
+>   - Tài sản dài hạn **76.306.000**: TSCĐ hữu hình 98.600.000; TSCĐ vô hình 2.356.000; Hao mòn TSCĐ (24.650.000).
+>   - **Tổng tài sản 164.826.283.**
+>   - Nợ phải trả **65.510.703**: Phải trả người bán 51.965.441; Phải trả người lao động 2.356.100; Thuế GTGT phải nộp 12.000; Lãi vay phải trả 175.000; Vay ngắn hạn 4.483.374 (4.450.374 + 33.000); Vay dài hạn 6.518.788.
+>   - Vốn chủ sở hữu **99.315.580**: Vốn đầu tư của chủ sở hữu 102.000.000; Lợi nhuận chưa phân phối (2.684.420) = −2.536.420 − 148.000.
+>   - **Tổng nguồn vốn 164.826.283** = tổng tài sản.
+> - ⚠️ Đáp án tham khảo của trung tâm khác ở 2 chỗ: (1) cộng cước 3.000 vào giá gốc hàng hóa và 300 vào thuế GTGT được khấu trừ (hiểu là mình chịu cước), (2) không khấu trừ thuế GTGT cuối kỳ. Theo cách đó: Hàng hóa 33.807.641, Thuế GTGT được khấu trừ 3.300, Phải trả người bán 51.968.741, Thuế GTGT phải nộp 15.000, tổng cộng **164.832.583**. Bài giảng nói cước do bên bán chịu thì người mua không cộng vào giá gốc, nên ở đây chọn cách trừ vào nợ người bán.
+> - ⚠️ Đề nói "trừ vào số tiền khách hàng ứng trước" nhưng bảng số dư không có khoản ứng trước nào, nên cả hai cách giải đều ghi toàn bộ 165.000 vào tiền gửi ngân hàng.
+
+**Câu 6.** _(câu 228)_ Công ty BBB có số dư bên Nợ và bên Có tại 31/12/N như sau (ĐVT: 1.000đ): _(Đề thi thật 13/6/2026 — Phần III bài tập 5 điểm, mã 125.4)_
+
+| Bên Nợ | Số tiền | Bên Có | Số tiền |
+|---|---|---|---|
+| Tiền mặt | X | Hao mòn TSCĐ | 19.720.000 |
+| Tiền gửi ngân hàng | 456.000 | Phải trả người bán | 45.896.210 |
+| Phải thu khách hàng | 58.962.000 | Phải trả người lao động | 2.356.100 |
+| Hàng hóa | 25.897.641 | Nợ vay ngắn hạn | 14.411.374 |
+| Tạm ứng | 895.623 | Nợ vay dài hạn | 6.520.000 |
+| TSCĐ hữu hình | 98.600.000 | Vốn đầu tư chủ sở hữu | 102.000.000 |
+| TSCĐ vô hình | 2.356.000 | Lợi nhuận chưa phân phối | (2.536.420) |
+
+Trong năm N có các nghiệp vụ phát sinh nhưng kế toán bỏ sót chưa ghi sổ:
+1. Một khoản nợ vay dài hạn vay bổ sung trong năm vào ngày 1/7, nợ gốc 3.500.000, lãi suất 10%/1 năm. Kế toán quên chưa ghi nhận lãi vay.
+2. Người lao động hoàn ứng, trong đó chi phục vụ hoạt động quảng cáo của doanh nghiệp trong kỳ là 54.000, phần còn lại người lao động đã trả bằng tiền mặt.
+3. Kế toán quên không khấu hao một TSCĐ mua mới trong năm vào ngày 1/8, có nguyên giá 50.000, thời gian sử dụng 5 năm, giá trị thu hồi ước tính 3.000, theo phương pháp đường thẳng (đề in "thường thẳng").
+
+Yêu cầu: 1. Tìm dữ liệu X còn thiếu. 2. Định khoản các nghiệp vụ kinh tế bị bỏ sót trên. 3. Lập Bảng cân đối kế toán sau khi ghi bổ sung các bút toán bỏ sót.
+
+> ✅ **Lời giải (đáp án tự giải, khớp đáp án tham khảo của một trung tâm):**
+> - **Yêu cầu 1.** Tổng dư Nợ = tổng dư Có; Lợi nhuận chưa phân phối (2.536.420) là **lỗ**, tính bên Nợ. Tổng Có = 19.720.000 + 45.896.210 + 2.356.100 + 14.411.374 + 6.520.000 + 102.000.000 = 190.903.684; tổng Nợ chưa có X = 456.000 + 58.962.000 + 25.897.641 + 895.623 + 98.600.000 + 2.356.000 + 2.536.420 = 189.703.684; X = 190.903.684 − 189.703.684 → **X = 1.200.000 (tiền mặt)**.
+> - **Yêu cầu 2.** Định khoản:
+>   - NV1 (lãi vay 1/7–31/12): 3.500.000 × 10% × 6/12 = 175.000. Nợ TK Chi phí lãi vay 175.000 / Có TK Lãi vay phải trả 175.000.
+>   - NV2 (hoàn ứng toàn bộ số tạm ứng 895.623): Nợ TK Chi phí quảng cáo (chi phí bán hàng) 54.000 / Nợ TK Tiền mặt 841.623 / Có TK Tạm ứng 895.623.
+>   - NV3 (khấu hao 5 tháng, từ 1/8 đến 31/12): Mức khấu hao năm = (50.000 − 3.000) / 5 = 9.400; 5 tháng = 9.400 × 5/12 ≈ 3.917. Nợ TK Chi phí khấu hao 3.917 / Có TK Hao mòn TSCĐ 3.917.
+>   - Kết chuyển: Nợ TK Xác định KQKD 232.917 / Có TK Chi phí lãi vay 175.000 / Có TK Chi phí quảng cáo 54.000 / Có TK Chi phí khấu hao 3.917. Không có doanh thu nên lỗ thêm 232.917: Nợ TK Lợi nhuận chưa phân phối / Có TK Xác định KQKD 232.917.
+> - **Yêu cầu 3.** Bảng cân đối kế toán 31/12/N (ĐVT: 1.000đ):
+>   - Tài sản ngắn hạn **87.357.264**: Tiền mặt 2.041.623 (1.200.000 + 841.623); Tiền gửi ngân hàng 456.000; Phải thu khách hàng 58.962.000; Hàng hóa 25.897.641; Tạm ứng 0.
+>   - Tài sản dài hạn **81.232.083**: TSCĐ hữu hình 98.600.000; TSCĐ vô hình 2.356.000; Hao mòn TSCĐ (19.723.917) = 19.720.000 + 3.917.
+>   - **Tổng tài sản 168.589.347.**
+>   - Nợ phải trả **69.358.684**: Phải trả người bán 45.896.210; Phải trả người lao động 2.356.100; Lãi vay phải trả 175.000; Vay ngắn hạn 14.411.374; Vay dài hạn 6.520.000.
+>   - Vốn chủ sở hữu **99.230.663**: Vốn đầu tư của chủ sở hữu 102.000.000; Lợi nhuận chưa phân phối (2.769.337) = −2.536.420 − 232.917.
+>   - **Tổng nguồn vốn 168.589.347** = tổng tài sản.
+
+**Câu 7.** _(câu 232)_ Công ty BETA có số dư bên Nợ và bên Có tại 31/12/N như sau (ĐVT: 1.000đ): _(Đề thi thật 13/6/2026 — Phần III bài tập 5 điểm, mã 125.5)_
+
+| Bên Nợ | Số tiền | Bên Có | Số tiền |
+|---|---|---|---|
+| Tiền mặt | 1.100.000 | Hao mòn TSCĐ | 19.720.000 |
+| Tiền gửi ngân hàng | 455.000 | Phải trả người bán | 45.896.210 |
+| Phải thu khách hàng | 58.962.000 | Phải trả người lao động | 2.356.100 |
+| Hàng hóa | 25.897.641 | Nợ vay ngắn hạn | 14.411.374 |
+| Tạm ứng | 895.623 | Nợ vay dài hạn | 6.520.000 |
+| TSCĐ hữu hình | 98.600.000 | Vốn đầu tư chủ sở hữu | X |
+| TSCĐ vô hình | 2.356.000 | Lợi nhuận chưa phân phối | (2.536.420) |
+
+Trong năm N có các nghiệp vụ phát sinh nhưng kế toán bỏ sót chưa ghi sổ:
+1. Một khoản nợ vay dài hạn vay bổ sung trong năm vào ngày 1/7, nợ gốc 3.500.000, lãi suất 10%/1 năm. Kế toán quên chưa ghi nhận lãi vay.
+2. Người lao động hoàn ứng, trong đó chi phục vụ hoạt động quảng cáo của doanh nghiệp trong kỳ là 54.000, phần còn lại người lao động đã trả bằng tiền mặt.
+3. Kế toán quên không khấu hao một TSCĐ mua mới trong năm vào ngày 1/8, có nguyên giá 50.000, thời gian sử dụng 5 năm, giá trị thu hồi ước tính 3.000, theo phương pháp khấu hao nhanh.
+
+Yêu cầu: 1. Tìm dữ liệu X còn thiếu. 2. Định khoản các nghiệp vụ kinh tế bị bỏ sót trên. 3. Lập Bảng cân đối kế toán sau khi ghi bổ sung các bút toán bỏ sót.
+
+> ✅ **Lời giải (đáp án tự giải, khớp đáp án tham khảo của một trung tâm):**
+> - **Yêu cầu 1.** Tổng dư Nợ = tổng dư Có; Lợi nhuận chưa phân phối (2.536.420) là **lỗ**, tính bên Nợ. Tổng Nợ = 1.100.000 + 455.000 + 58.962.000 + 25.897.641 + 895.623 + 98.600.000 + 2.356.000 + 2.536.420 = 190.802.684; tổng Có chưa có X = 19.720.000 + 45.896.210 + 2.356.100 + 14.411.374 + 6.520.000 = 88.903.684; X = 190.802.684 − 88.903.684 → **X = 101.899.000 (vốn đầu tư chủ sở hữu)**.
+> - **Yêu cầu 2.** Định khoản:
+>   - NV1 (lãi vay 1/7–31/12): 3.500.000 × 10% × 6/12 = 175.000. Nợ TK Chi phí lãi vay 175.000 / Có TK Lãi vay phải trả 175.000.
+>   - NV2 (hoàn ứng toàn bộ số tạm ứng 895.623): Nợ TK Chi phí quảng cáo (chi phí bán hàng) 54.000 / Nợ TK Tiền mặt 841.623 / Có TK Tạm ứng 895.623.
+>   - NV3 (khấu hao 5 tháng, từ 1/8 đến 31/12): Khấu hao nhanh (số dư giảm dần có điều chỉnh): tỷ lệ đường thẳng 1/5 = 20%, hệ số 2 → tỷ lệ nhanh 40%, tính trên giá trị còn lại đầu năm (năm đầu = nguyên giá, chưa trừ giá trị thu hồi). Năm đầu 50.000 × 40% = 20.000; 5 tháng = 20.000 × 5/12 ≈ 8.333. Nợ TK Chi phí khấu hao 8.333 / Có TK Hao mòn TSCĐ 8.333.
+>   - Kết chuyển: Nợ TK Xác định KQKD 237.333 / Có TK Chi phí lãi vay 175.000 / Có TK Chi phí quảng cáo 54.000 / Có TK Chi phí khấu hao 8.333. Không có doanh thu nên lỗ thêm 237.333: Nợ TK Lợi nhuận chưa phân phối / Có TK Xác định KQKD 237.333.
+> - **Yêu cầu 3.** Bảng cân đối kế toán 31/12/N (ĐVT: 1.000đ):
+>   - Tài sản ngắn hạn **87.256.264**: Tiền mặt 1.941.623 (1.100.000 + 841.623); Tiền gửi ngân hàng 455.000; Phải thu khách hàng 58.962.000; Hàng hóa 25.897.641; Tạm ứng 0.
+>   - Tài sản dài hạn **81.227.667**: TSCĐ hữu hình 98.600.000; TSCĐ vô hình 2.356.000; Hao mòn TSCĐ (19.728.333) = 19.720.000 + 8.333.
+>   - **Tổng tài sản 168.483.931.**
+>   - Nợ phải trả **69.358.684**: Phải trả người bán 45.896.210; Phải trả người lao động 2.356.100; Lãi vay phải trả 175.000; Vay ngắn hạn 14.411.374; Vay dài hạn 6.520.000.
+>   - Vốn chủ sở hữu **99.125.247**: Vốn đầu tư của chủ sở hữu 101.899.000; Lợi nhuận chưa phân phối (2.773.753) = −2.536.420 − 237.333.
+>   - **Tổng nguồn vốn 168.483.931** = tổng tài sản.
+> - ⚠️ Đề chỉ ghi "khấu hao nhanh", không nói hệ số; lời giải dùng hệ số 2 như ví dụ Brother trong bài giảng (TSCĐ 5 năm).
+
+**Câu 8.** _(câu 235)_ Công ty VNMart có số dư bên Nợ và bên Có tại 31/12/N như sau (ĐVT: 1.000đ): _(Đề thi thật 13/6/2026 — Phần III bài tập 5 điểm, mã 125.6)_
+
+| Bên Nợ | Số tiền | Bên Có | Số tiền |
+|---|---|---|---|
+| Tiền mặt | 1.100.000 | Hao mòn TSCĐ | 29.580.000 |
+| Tiền gửi ngân hàng | 455.000 | Phải trả người bán | 45.896.210 |
+| Phải thu khách hàng | 58.962.000 | Phải trả người lao động | 2.356.100 |
+| Hàng hóa | 25.897.641 | Nợ vay ngắn hạn | X |
+| Tạm ứng | 895.623 | Nợ vay dài hạn | 6.520.000 |
+| TSCĐ hữu hình | 98.600.000 | Vốn đầu tư chủ sở hữu | 102.000.000 |
+| TSCĐ vô hình | 2.356.000 | Lợi nhuận chưa phân phối | (2.536.420) |
+
+Trong năm N có các nghiệp vụ phát sinh nhưng kế toán bỏ sót chưa ghi sổ:
+1. Một khoản nợ vay dài hạn vay bổ sung trong năm vào ngày 1/7, nợ gốc 3.500.000, lãi suất 10%/1 năm. Kế toán quên chưa ghi nhận lãi vay.
+2. Người lao động hoàn ứng, trong đó chi phục vụ hoạt động quảng cáo của doanh nghiệp trong kỳ là 54.000, phần còn lại người lao động đã trả bằng tiền mặt.
+3. Kế toán quên không khấu hao một TSCĐ mua mới trong năm vào ngày 1/8, nguyên giá 50.000, thời gian sử dụng 5 năm, giá trị thu hồi ước tính 3.000, theo phương pháp khấu hao đường thẳng.
+
+Yêu cầu: 1. Tìm dữ liệu X còn thiếu. 2. Định khoản các nghiệp vụ kinh tế bị bỏ sót trên. 3. Lập Bảng cân đối kế toán sau khi ghi bổ sung các bút toán bỏ sót.
+
+> ✅ **Lời giải (đáp án tự giải, khớp đáp án tham khảo của một trung tâm):**
+> - **Yêu cầu 1.** Tổng dư Nợ = tổng dư Có; Lợi nhuận chưa phân phối (2.536.420) là **lỗ**, tính bên Nợ. Tổng Nợ = 1.100.000 + 455.000 + 58.962.000 + 25.897.641 + 895.623 + 98.600.000 + 2.356.000 + 2.536.420 = 190.802.684; tổng Có chưa có X = 29.580.000 + 45.896.210 + 2.356.100 + 6.520.000 + 102.000.000 = 186.352.310; X = 190.802.684 − 186.352.310 → **X = 4.450.374 (vay ngắn hạn)**.
+> - **Yêu cầu 2.** Định khoản:
+>   - NV1 (lãi vay 1/7–31/12): 3.500.000 × 10% × 6/12 = 175.000. Nợ TK Chi phí lãi vay 175.000 / Có TK Lãi vay phải trả 175.000.
+>   - NV2 (hoàn ứng toàn bộ số tạm ứng 895.623): Nợ TK Chi phí quảng cáo (chi phí bán hàng) 54.000 / Nợ TK Tiền mặt 841.623 / Có TK Tạm ứng 895.623.
+>   - NV3 (khấu hao 5 tháng, từ 1/8 đến 31/12): Mức khấu hao năm = (50.000 − 3.000) / 5 = 9.400; 5 tháng = 9.400 × 5/12 ≈ 3.917. Nợ TK Chi phí khấu hao 3.917 / Có TK Hao mòn TSCĐ 3.917.
+>   - Kết chuyển: Nợ TK Xác định KQKD 232.917 / Có TK Chi phí lãi vay 175.000 / Có TK Chi phí quảng cáo 54.000 / Có TK Chi phí khấu hao 3.917. Không có doanh thu nên lỗ thêm 232.917: Nợ TK Lợi nhuận chưa phân phối / Có TK Xác định KQKD 232.917.
+> - **Yêu cầu 3.** Bảng cân đối kế toán 31/12/N (ĐVT: 1.000đ):
+>   - Tài sản ngắn hạn **87.256.264**: Tiền mặt 1.941.623 (1.100.000 + 841.623); Tiền gửi ngân hàng 455.000; Phải thu khách hàng 58.962.000; Hàng hóa 25.897.641; Tạm ứng 0.
+>   - Tài sản dài hạn **71.372.083**: TSCĐ hữu hình 98.600.000; TSCĐ vô hình 2.356.000; Hao mòn TSCĐ (29.583.917) = 29.580.000 + 3.917.
+>   - **Tổng tài sản 158.628.347.**
+>   - Nợ phải trả **59.397.684**: Phải trả người bán 45.896.210; Phải trả người lao động 2.356.100; Lãi vay phải trả 175.000; Vay ngắn hạn 4.450.374; Vay dài hạn 6.520.000.
+>   - Vốn chủ sở hữu **99.230.663**: Vốn đầu tư của chủ sở hữu 102.000.000; Lợi nhuận chưa phân phối (2.769.337) = −2.536.420 − 232.917.
+>   - **Tổng nguồn vốn 158.628.347** = tổng tài sản.
+
 ---
 
 ## Bài 4 — Kế toán tài sản
 
-### 4.1. Tài sản cố định — nguyên giá, khấu hao, sửa chữa/nâng cấp, thanh lý (33 câu)
+### 4.1. Tài sản cố định — nguyên giá, khấu hao, sửa chữa/nâng cấp, thanh lý (36 câu)
 
 > 🔑 **Ghi nhớ:** Nguyên giá TSCĐ gồm giá mua + mọi chi phí cần thiết để đưa TS vào trạng thái sẵn sàng sử dụng (lệ phí trước bạ, vận chuyển, lắp đặt, chạy thử) — KHÔNG gồm chi phí bảo hiểm/bảo trì định kỳ sau khi đã sử dụng. Chi phí cải tạo nâng cấp/lắp đặt thêm làm tăng năng lực → vốn hóa vào nguyên giá (Nợ TK TSCĐ); sửa chữa/bảo dưỡng thường xuyên → chi phí trong kỳ (chi phí doanh thu, không vốn hóa). TK Khấu hao lũy kế là tài sản điều chỉnh giảm (contra-asset), số dư Có, phản ánh hao mòn lũy kế từ khi sử dụng đến hiện tại (không phải chỉ riêng kỳ này). Khấu hao ghi Nợ TK Chi phí khấu hao/Có TK Khấu hao lũy kế → tăng chi phí trong kỳ, ảnh hưởng cả BCĐKT (giảm giá trị còn lại) và Báo cáo thu nhập (tăng chi phí). Phương pháp khấu hao phải áp dụng nhất quán giữa các kỳ (nguyên tắc nhất quán). Thực tế doanh nghiệp ưu tiên khấu hao đường thẳng (đơn giản, phổ biến nhất).
 
@@ -1608,7 +1772,25 @@ Yêu cầu: 1. Xác định kết quả hoạt động kinh doanh. 2. Lập các
 
 > 💡 ✅ Đáp án hệ thống. Lương của công nhân trực tiếp sản xuất máy tính là chi phí nhân công trực tiếp — một yếu tố chi phí sản xuất trực tiếp. Khấu hao nhà xưởng, chi phí điện nước và khấu hao thiết bị thử nghiệm đều là chi phí sản xuất chung (gián tiếp).
 
-### 4.2. Hàng tồn kho — phương pháp theo dõi, tính giá xuất/nhập kho, hàng gửi bán (16 câu)
+**Câu 34.** _(câu 216)_ Nhận định: "Phương pháp khấu hao nhanh là phương pháp khấu hao có thời gian khấu hao ngắn hơn so với phương pháp khấu hao đường thẳng." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 1 mã 125.3; câu 5 mã 125.5)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Khấu hao nhanh (số dư giảm dần có điều chỉnh) khác đường thẳng ở **cách phân bổ** giá trị phải khấu hao theo từng năm, không phải ở thời gian sử dụng.
+> - Cùng một TSCĐ dùng 5 năm: đường thẳng trích đều mỗi năm; khấu hao nhanh trích nhiều ở các năm đầu (tỷ lệ = tỷ lệ đường thẳng × hệ số điều chỉnh, ví dụ 20% × 2 = 40% trên giá trị còn lại) rồi giảm dần, nhưng vẫn khấu hao hết trong 5 năm.
+
+**Câu 35.** _(câu 229)_ Nhận định: "Tài khoản Khấu hao lũy kế TSCĐ là tài khoản có số dư bên Có, phát sinh tăng bên Có, phát sinh giảm bên Nợ." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 1 mã 125.5)_
+
+> ✅ **Đúng. Gợi ý trả lời:**
+> - Khấu hao lũy kế (hao mòn TSCĐ) là tài khoản **điều chỉnh giảm** cho TSCĐ nên kết cấu ngược với tài khoản tài sản.
+> - Trích khấu hao hằng kỳ ghi Có (tăng); khi thanh lý, nhượng bán TSCĐ ghi Nợ (giảm) phần hao mòn của tài sản đó; số dư cuối kỳ bên Có, trình bày số âm bên tài sản trên bảng cân đối.
+
+**Câu 36.** _(câu 234)_ Nhận định: "Giá trị thu hồi ước tính của TSCĐ có ảnh hưởng tới chi phí khấu hao hàng kỳ của doanh nghiệp." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 3 mã 125.6)_
+
+> ✅ **Đúng. Gợi ý trả lời:**
+> - Giá trị phải khấu hao = nguyên giá − giá trị thu hồi (thanh lý) ước tính, rồi chia cho các kỳ sử dụng.
+> - Giá trị thu hồi càng lớn thì giá trị phải khấu hao và chi phí khấu hao mỗi kỳ càng nhỏ. Ví dụ nguyên giá 100, thu hồi 10, dùng 5 năm: khấu hao (100 − 10)/5 = 18 mỗi năm (không có giá trị thu hồi là 20).
+
+### 4.2. Hàng tồn kho — phương pháp theo dõi, tính giá xuất/nhập kho, hàng gửi bán (20 câu)
 
 > 🔑 **Ghi nhớ:** Kê khai thường xuyên và kiểm kê định kỳ là 2 phương pháp **theo dõi** hàng tồn kho (không phải tính giá). Giá cả thị trường tăng: LIFO cho lợi nhuận thuần **nhỏ hơn** FIFO (giá vốn tính theo giá mới cao hơn). Trả lại hàng mua trong kỳ làm giảm tổng giá trị hàng nhập trong kỳ.
 
@@ -1756,11 +1938,38 @@ Yêu cầu: 1. Xác định kết quả hoạt động kinh doanh. 2. Lập các
 
 > 💡 ✅ Đáp án hệ thống. Giá gốc nhập kho = giá mua chưa thuế GTGT = 220.000 (thuế GTGT đầu vào được khấu trừ, không tính vào giá gốc). Chi phí vận chuyển do bên bán chịu nên không phát sinh chi phí mua hàng với bên mua.
 
+**Câu 17.** _(câu 218)_ Nhận định: "Chi phí vận chuyển với điều khoản FOB điểm đi được tính vào chi phí hoạt động kinh doanh của người bán." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 3 mã 125.3)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - FOB điểm đi: quyền sở hữu và rủi ro chuyển cho người mua ngay khi hàng rời kho người bán, nên **người mua** chịu cước vận chuyển.
+> - Với người mua, cước vận chuyển là chi phí thu mua, cộng vào **giá gốc hàng tồn kho** (sau đó vào giá vốn khi bán), không phải chi phí hoạt động của người bán.
+> - Ngược lại, FOB điểm đến thì người bán chịu cước, khi đó mới là chi phí bán hàng của người bán.
+> - ⚠️ Điều khoản FOB không có trong bài giảng, đáp án theo cách hiểu thông dụng.
+
+**Câu 18.** _(câu 223)_ Nhận định: "Doanh nghiệp áp dụng phương pháp kê khai thường xuyên, cuối kỳ không cần phải thực hiện kiểm kê hàng tồn kho." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 1 mã 125.4)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Kê khai thường xuyên ghi chép liên tục từng lần nhập, xuất nên biết số tồn trên sổ bất cứ lúc nào.
+> - Cuối kỳ vẫn phải **kiểm kê** để đối chiếu sổ sách với thực tế, phát hiện hàng thừa, thiếu, hư hỏng, mất mát và điều chỉnh sổ.
+> - Khác với kiểm kê định kỳ: ở phương pháp đó kiểm kê là cách duy nhất để biết tồn cuối kỳ rồi suy ra giá vốn.
+
+**Câu 19.** _(câu 224)_ Nhận định: "Khi ghi nhận giá vốn hàng bán cho số hàng gửi bán đã bán được, kế toán ghi "Nợ TK Giá vốn hàng bán / Có TK Hàng hóa"." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 2 mã 125.4)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Lúc xuất hàng gửi đi bán đã ghi Nợ TK Hàng gửi bán / Có TK Hàng hóa, tức hàng hóa đã giảm.
+> - Khi khách chấp nhận mua, ghi giá vốn: **Nợ TK Giá vốn hàng bán / Có TK Hàng gửi bán**. Nếu lại ghi Có TK Hàng hóa thì hàng hóa bị ghi giảm hai lần.
+
+**Câu 20.** _(câu 226)_ Nhận định: "Tại doanh nghiệp thương mại thuần túy, hàng tồn kho sẽ không bao gồm nguyên vật liệu." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 5 mã 125.4)_
+
+> ✅ **Đúng. Gợi ý trả lời:**
+> - Doanh nghiệp thương mại thuần túy chỉ mua hàng về bán lại, không sản xuất, nên hàng tồn kho là **hàng hóa** (kể cả hàng mua đi đường, hàng gửi bán).
+> - Nguyên vật liệu, sản phẩm dở dang, thành phẩm là hàng tồn kho của doanh nghiệp sản xuất.
+
 ---
 
 ## Bài 5 — Kế toán nợ phải trả và vốn chủ sở hữu
 
-### 5.1. Nợ phải trả — phân loại, nguyên tắc ghi nhận, lãi vay phải trả, thuế TNDN phải nộp (24 câu)
+### 5.1. Nợ phải trả — phân loại, nguyên tắc ghi nhận, lãi vay phải trả, thuế TNDN phải nộp (28 câu)
 
 > 🔑 **Ghi nhớ:** Nợ phải trả là nghĩa vụ kinh tế doanh nghiệp phải thanh toán, chia thành Nợ ngắn hạn và Nợ dài hạn (giúp đánh giá khả năng thanh toán ngắn/dài hạn), theo dõi chi tiết cả theo từng chủ nợ lẫn theo thời hạn thanh toán. Cuối kỳ phải điều chỉnh lãi vay phải trả dù chưa đến hạn thanh toán (dồn tích): Nợ TK Chi phí lãi vay/Có TK Lãi vay phải trả — khoản lãi vay phải trả này là Nợ ngắn hạn. Thuế TNDN phải nộp (= Thu nhập chịu thuế × thuế suất, Thu nhập chịu thuế = Doanh thu thuần − Chi phí hợp lý) cũng là một khoản Nợ phải trả: Nợ TK Chi phí thuế TNDN/Có TK Thuế TNDN phải nộp. Doanh thu nhận trước là Nợ phải trả, kết cấu: Tăng ghi Có, giảm ghi Nợ, có số dư Có.
 
@@ -1982,7 +2191,34 @@ CF hợp lý 936.000.000vnđ. Giả sử thuế suất thuế thu nhập doanh n
 
 > 💡 ✅ Đáp án hệ thống. Khoản vay phát sinh từ 01/09/2012, tính lãi điều chỉnh cuối kỳ (31/12/2012) cho 4 tháng đã sử dụng vốn vay (09,10,11,12): Lãi = 1.200.000.000 × 12% × 4/12 = 48.000.000vnđ.
 
-### 5.2. Vốn chủ sở hữu — vốn góp, rút vốn, cổ phiếu quỹ, phát hành cổ phiếu, các quỹ (10 câu)
+**Câu 25.** _(câu 219)_ Nhận định: "Tiền thưởng lấy từ quỹ khen thưởng phúc lợi sẽ ghi tăng chi phí nhân công." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 4 mã 125.3)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Quỹ khen thưởng, phúc lợi trích từ **lợi nhuận sau thuế**, nên khoản thưởng chi từ quỹ không đi qua tài khoản chi phí.
+> - Bút toán: Nợ TK Quỹ khen thưởng, phúc lợi / Có TK Phải trả người lao động; khi chi: Nợ TK Phải trả người lao động / Có TK Tiền. Quỹ giảm, chi phí nhân công không tăng.
+> - ⚠️ Quỹ khen thưởng, phúc lợi bài giảng chỉ nêu tên trong các quỹ doanh nghiệp, bút toán suy theo chế độ kế toán.
+
+**Câu 26.** _(câu 220)_ Nhận định: "Cuối kỳ, doanh nghiệp tính thuế GTGT theo phương pháp khấu trừ sẽ thực hiện khấu trừ phần thuế GTGT đầu vào được khấu trừ với phần thuế GTGT đầu ra phải nộp theo số thuế GTGT đầu vào được khấu trừ." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 5 mã 125.3; câu 6 mã 125.6 (viết tắt "DN"))_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Số được khấu trừ là **số nhỏ hơn** giữa thuế GTGT đầu vào được khấu trừ và thuế GTGT đầu ra, không phải luôn theo số đầu vào.
+> - Đầu vào nhỏ hơn đầu ra: khấu trừ hết đầu vào, nộp phần chênh lệch. Đầu vào lớn hơn đầu ra: chỉ khấu trừ bằng số đầu ra, phần còn lại chuyển kỳ sau.
+> - Ví dụ: đầu vào 20, đầu ra 18 → khấu trừ 18 (Nợ TK Thuế GTGT phải nộp 18 / Có TK Thuế GTGT được khấu trừ 18), còn 2 chuyển kỳ sau.
+
+**Câu 27.** _(câu 230)_ Nhận định: "Thuế thu nhập cá nhân người lao động phải nộp làm giảm chi phí tiền lương của doanh nghiệp." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 2 mã 125.5)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Thuế TNCN do **người lao động** chịu; doanh nghiệp chỉ khấu trừ từ lương rồi nộp thay: Nợ TK Phải trả người lao động / Có TK Thuế TNCN phải nộp.
+> - Bút toán này chỉ làm giảm số lương thực nhận, chi phí tiền lương của doanh nghiệp vẫn ghi đủ theo tổng lương phát sinh.
+> - ⚠️ Bài giảng chỉ nêu thuế TNCN là khoản nợ phải trả, bút toán khấu trừ suy theo chế độ kế toán.
+
+**Câu 28.** _(câu 231)_ Nhận định: "Tại công ty nhận được thương phiếu, sẽ ghi nhận là thương phiếu phải trả." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 6 mã 125.5; câu 1 mã 125.6)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Bên **nhận** thương phiếu được người lập cam kết trả tiền khi đáo hạn, tức có quyền thu tiền, nên ghi **thương phiếu phải thu** (tài sản).
+> - Thương phiếu phải trả (nợ phải trả) chỉ ghi ở bên **phát hành** thương phiếu, là bên có nghĩa vụ thanh toán.
+
+### 5.2. Vốn chủ sở hữu — vốn góp, rút vốn, cổ phiếu quỹ, phát hành cổ phiếu, các quỹ (12 câu)
 
 > 🔑 **Ghi nhớ:** Vốn chủ sở hữu là số vốn do chủ sở hữu đóng góp và bổ sung trong quá trình kinh doanh. Nhận vốn góp (kể cả bằng tài sản phi tiền tệ như NVL) ghi tăng thẳng vào TK Vốn góp CSH; trả vốn cho chủ sở hữu cũng ghi giảm thẳng TK Vốn góp CSH (không qua một TK "Rút vốn CSH" riêng). Cổ phiếu quỹ (mua lại cổ phần của chính mình, kể cả chi phí giao dịch liên quan) trình bày trong mục Vốn chủ sở hữu như một chỉ tiêu riêng nhưng ghi âm (giảm trừ VCSH). Khi phát hành cổ phiếu, phần chênh lệch giữa giá phát hành và mệnh giá ghi vào TK Thặng dư vốn cổ phần. Các quỹ doanh nghiệp (đầu tư phát triển, khen thưởng phúc lợi...) dùng để chi tiêu cho các mục đích khác nhau của doanh nghiệp.
 
@@ -2086,3 +2322,17 @@ Có TK "Tiền mặt": 10
 - D. lợi nhuận giữ lại
 
 > 💡 ✅ Đáp án hệ thống. TK Vốn góp của chủ sở hữu chỉ ghi nhận phần vốn các chủ sở hữu đã góp; phần thặng dư vốn cổ phần, cổ phiếu quỹ và lợi nhuận giữ lại đều được theo dõi ở các tài khoản riêng khác trong Vốn chủ sở hữu.
+
+**Câu 11.** _(câu 217)_ Nhận định: "Khi trả cổ tức bằng cổ phiếu cho các cổ đông sẽ làm cho tài sản và nguồn vốn cùng giảm." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 2 mã 125.3; câu 4 mã 125.6)_
+
+> ✅ **Sai. Gợi ý trả lời:**
+> - Trả cổ tức bằng cổ phiếu không chi tiền hay tài sản nào ra ngoài nên **tài sản không đổi**.
+> - Kế toán chỉ chuyển lợi nhuận chưa phân phối sang vốn góp (và thặng dư vốn cổ phần nếu phát hành cao hơn mệnh giá): Nợ TK Lợi nhuận chưa phân phối / Có TK Vốn góp của chủ sở hữu. Một khoản VCSH giảm, một khoản VCSH tăng nên tổng nguồn vốn không đổi.
+> - Chỉ trả cổ tức bằng tiền mới làm tài sản (tiền) và nguồn vốn (VCSH) cùng giảm.
+> - ⚠️ Cổ tức bằng cổ phiếu không có trong bài giảng, đáp án suy từ nguyên tắc kế toán VCSH.
+
+**Câu 12.** _(câu 225)_ Nhận định: "Tài khoản Thặng dư Vốn cổ phần có thể có số dư bên Nợ hoặc bên Có." Cho biết Đúng hay Sai và giải thích. _(Đề thi thật 13/6/2026 — Phần II câu 4 mã 125.4; câu 4 mã 125.5; câu 5 mã 125.6)_
+
+> ✅ **Đúng. Gợi ý trả lời:**
+> - Thặng dư vốn cổ phần ghi chênh lệch giữa giá phát hành và mệnh giá (và giữa giá tái phát hành với giá mua lại cổ phiếu quỹ).
+> - Phát hành cao hơn mệnh giá: ghi bên Có; phát hành thấp hơn mệnh giá: ghi bên Nợ. Tùy tổng chênh lệch mà tài khoản dư Có hoặc dư Nợ (dư Nợ thì trình bày số âm trong VCSH).
