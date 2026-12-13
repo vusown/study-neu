@@ -8,27 +8,31 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 
 ## Kế hoạch học tập dự kiến
 
-> Kế hoạch tự lập (cập nhật 13/12/2026), sẽ thay đổi theo lịch mở lớp của trường. Tháng dự kiến tính từ kỳ đang đăng ký gần nhất **15/11** (bắt đầu 15/11/2026), mỗi kỳ cách nhau **2,5–3 tháng**. Cột "Bắt đầu khoảng" là trung bình 2,75 tháng/kỳ, khoảng trong ngoặc là sớm nhất – muộn nhất. Mã học phần, lịch kỳ của trường: [chương trình đào tạo](chuong-trinh-dao-tao.md).
+> Kế hoạch tự lập (cập nhật 13/12/2026), sẽ thay đổi theo lịch mở lớp của trường. Tháng dự kiến tính từ kỳ đang đăng ký gần nhất **15/11** (bắt đầu 15/11/2026), mỗi kỳ cách nhau **2,5–3 tháng**. Cột "Bắt đầu khoảng" lấy trung bình 2,75 tháng/kỳ. Mã học phần, lịch kỳ của trường: [chương trình đào tạo](chuong-trinh-dao-tao.md).
 
 **Tín chỉ:** đã đạt **6** · đã đăng ký **28** · kế hoạch tiếp theo **108** · tổng cần tích lũy **142**.
 **Nhóm tự chọn (30 TC):** đã đăng ký Kỹ năng quản trị 3 TC + 9 môn tự chọn tiếp theo 27 TC (đánh dấu TC trong bảng).
 
-| Kỳ | Nội dung | TC | Bắt đầu khoảng | Môn học |
+Ký hiệu: ⏰ môn bắt buộc **đến hạn** đúng kỳ này theo lịch của trường · ↩ môn bắt buộc **nợ** từ kỳ trước (lịch xếp kỳ 28/6, 6/9 hoặc 15/11/2026 nhưng chưa học) · ⬆ môn bắt buộc **học sớm** hơn lịch · không ký hiệu: môn không có hạn (tự chọn, Tư tưởng Hồ Chí Minh).
+
+| Kỳ | Kỳ trong lịch trường | Bắt đầu khoảng | TC | Môn học |
 |---|---|---|---|---|
-| 1 | Nền tảng, lý luận chính trị | 18 | tháng 2/2027 (cuối 1 – giữa 2/2027) | Ngoại ngữ 1 (3), Triết học Mác - Lênin (3), Lịch sử Đảng Cộng sản Việt Nam (2), Tư tưởng Hồ Chí Minh (2), Kinh tế vi mô 1 (3), Marketing căn bản (3), Giáo dục thể chất 1 (1), Cờ vua (1) |
-| 2 | Ngoại ngữ và quản trị | 18 | tháng 5/2027 (giữa 4 – giữa 5/2027) | Ngoại ngữ 2 (3), Ngoại ngữ 3 (3), Đạo đức kinh doanh (3), Quản trị nhân lực (3), Quản trị quá trình kinh doanh (3), Ra quyết định kinh doanh (TC, 3) |
-| 3 | Quản trị và thống kê | 18 | tháng 7/2027 (đầu 7 – giữa 8/2027) | Thống kê trong kinh tế và kinh doanh (3), Quản trị vận hành (3), Quản trị kinh doanh 2 (3), Quản trị chiến lược 2 (3), Khởi sự kinh doanh (3), Quản trị hậu cần và chuỗi cung ứng (TC, 3) |
-| 4 | Quản trị chuyên sâu | 18 | tháng 10/2027 (giữa 9 – giữa 11/2027) | Quản trị chi phí kinh doanh (3), Quản trị chất lượng (3), Quản trị vận hành 2 (3), Quản trị đa văn hóa (3), Tài chính doanh nghiệp (3), Quản trị điều hành dự án (TC, 3) |
-| 5 | Chiến lược và tự chọn | 18 | tháng 1/2028 (cuối 11/2027 – giữa 2/2028) | Quản trị chiến lược (3), Kiểm soát (TC, 3), Tái lập doanh nghiệp (TC, 3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3), Tạo lập doanh nghiệp khởi nghiệp (TC, 3) |
-| 6 | Tốt nghiệp | 18 | cuối tháng 3/2028 (giữa 2 – giữa 5/2028) | **Khóa luận tốt nghiệp (10)**, Chuyên đề thực tế (4), Quản trị công ty (TC, 3), Võ Karatedo (1) |
-| | **Tổng** | **108** | | |
+| 1 | 2027 / 1403 | tháng 2/2027 | 18 | ⏰ Lịch sử Đảng Cộng sản Việt Nam (2), ⬆ Giáo dục thể chất 1 (1), ⏰ Quản trị vận hành (3), ⏰ Thống kê trong kinh tế và kinh doanh (3), ↩ Ngoại ngữ 1 (3), ↩ Triết học Mác - Lênin (3), ↩ Kinh tế vi mô 1 (3) |
+| 2 | 2027 / 2305 | tháng 5/2027 | 18 | ⏰ Quản trị quá trình kinh doanh (3), ⏰ Đạo đức kinh doanh (3), ⏰ Quản trị nhân lực (3), ↩ Marketing căn bản (3), ↩ Ngoại ngữ 2 (3), ↩ Ngoại ngữ 3 (3) |
+| 3 | 2027 / 0108 | tháng 7/2027 | 18 | ⏰ Quản trị chiến lược 2 (3), ⏰ Quản trị kinh doanh 2 (3), ↩ Quản trị chiến lược (3), Quản trị hậu cần và chuỗi cung ứng (TC, 3), Ra quyết định kinh doanh (TC, 3), Tạo lập doanh nghiệp khởi nghiệp (TC, 3) |
+| 4 | 2027 / 2111 | tháng 10/2027 | 18 | ⏰ Quản trị chi phí kinh doanh (3), ⏰ Quản trị chất lượng (3), ⏰ Khởi sự kinh doanh (3), ⏰ Cờ vua (1), ⬆ Võ Karatedo (1), ⬆ Chuyên đề thực tế (4), Quản trị điều hành dự án (TC, 3) |
+| 5 | 2028 / 1203 | tháng 1/2028 | 18 | ⏰ Quản trị vận hành 2 (3), ⏰ Quản trị đa văn hóa (3), Kiểm soát (TC, 3), Tái lập doanh nghiệp (TC, 3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3) |
+| 6 | 2028 / 2105 | cuối tháng 3/2028 | 18 | ⬆ **Khóa luận tốt nghiệp (10)**, Tư tưởng Hồ Chí Minh (2), ⬆ Tài chính doanh nghiệp (3), Quản trị công ty (TC, 3) |
+| | | | **108** | |
+
+Lịch trường xếp mỗi kỳ vài môn bắt buộc, **đến kỳ đó phải học** (học sớm hơn thì kỳ đó khỏi học). Kế hoạch trên đã đảm bảo môn nào cũng học **đúng hoặc trước** kỳ trường xếp, các môn nợ được trả hết trong 3 kỳ đầu. Mã kỳ của trường (như `2027 / 1403`) chỉ dùng để biết **thứ tự** kỳ, ngày trong mã chỉ tham khảo; tháng bắt đầu tính theo 2,5–3 tháng/kỳ.
 
 🎓 **Xong Khóa luận và toàn bộ chương trình khoảng cuối tháng 6/2028** (sớm nhất đầu tháng 5/2028, muộn nhất giữa tháng 8/2028), sớm hơn khoảng 3 tháng so với xếp Khóa luận riêng một kỳ.
 
 ⚡ **Vì sao đây là nhanh nhất:**
 - Tối đa 18 TC/kỳ, còn 108 TC (kể cả Khóa luận). Vì vậy cần đúng **6 kỳ, kỳ nào cũng đủ 18 TC**.
 - Điều kiện làm khóa luận (người dùng chép từ Quyết định 501/QĐ-ĐHKTQD ngày 07/05/2026, **cần xác minh** quy định riêng của Trung tâm Đào tạo từ xa): tích lũy **ít nhất 75% tổng tín chỉ**, tức 107/142 TC. Trước kỳ 6 anh có 6 + 25 + 90 = **121 TC** nên đủ. Trước kỳ 5 mới có 103 TC, chưa đủ, nên Khóa luận sớm nhất là kỳ 6.
-- Khóa luận học cùng Chuyên đề thực tế (dễ lấy chung số liệu doanh nghiệp), Quản trị công ty và Võ Karatedo.
+- Để kỳ nào cũng đủ 18 TC mà vẫn đúng hạn, Chuyên đề thực tế và Võ Karatedo học sớm ở kỳ 4; kỳ 6 học Khóa luận cùng 3 môn nhẹ hơn.
 
 ⚠️ **Không còn kỳ dư:**
 - Trượt một môn ở kỳ 1–5 thì phải học lại. Không còn chỗ trong 18 TC, nên sẽ lùi thêm một kỳ.
