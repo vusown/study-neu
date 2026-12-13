@@ -102,6 +102,18 @@ Tài liệu ôn thi người dùng gửi (đề cương ôn thi sát đề, bả
 
 ## Ghi chú riêng từng môn
 
+<a id="project-ke-hoach-hoc-tap"></a>
+### Kế hoạch học tập, CTĐT AUM43
+
+Người dùng học **Quản trị kinh doanh (AUM43), hệ từ xa**. Chương trình đào tạo (53 học phần, lịch kỳ của trường, trạng thái từng môn) lưu ở `chuong-trinh-dao-tao.md` gốc repo; kế hoạch 7 kỳ ở mục "Kế hoạch học tập dự kiến" của `README.md` gốc (13/12/2026).
+
+Điều kiện người dùng xác nhận 13/12/2026: tối đa **18 TC/kỳ**; môn nào học trước cũng được (môn bắt buộc đã học ở kỳ trước thì kỳ trường xếp không còn bắt buộc), chỉ **Khóa luận tốt nghiệp học cuối**, ngay kỳ sau khi xong các môn; mỗi kỳ cách nhau 2,5–3 tháng (dù lịch CTĐT chỉ liệt kê các kỳ có xếp môn). Giáo dục quốc phòng (8 TC, môn điều kiện) người dùng loại khỏi kế hoạch.
+
+**Why:** người dùng muốn "tính toán để khít chặt càng nhanh càng tốt".
+
+**How to apply:** khi người dùng đổi kế hoạch hay báo kết quả kỳ, cập nhật cả README gốc và `chuong-trinh-dao-tao.md` (sinh bằng script tạm, sửa tay được). Kế hoạch hiện tại đã tối thiểu số kỳ (98 TC / 18 = 6 kỳ + Khóa luận). Còn treo **cần xác minh**: hệ thống ghi tổng 142 TC nhưng danh sách cộng 139 TC (chênh 3 TC ở mục "đã đăng ký 28", repo chỉ biết 25 TC); Giáo dục quốc phòng có cần xong trước tốt nghiệp không. Xem [Mã học kỳ](#ma-hoc-ky).
+
+
 ### Nguyên lý kế toán — môn mới
 
 _Môn Nguyên lý kế toán (TXKTKE01) — 2 file đề cương khác mã học phần đừng lẫn; ngân hàng 212 câu gồm cả đề thi mẫu_

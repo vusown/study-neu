@@ -2,6 +2,8 @@
 
 Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương pháp ôn tập cho từng môn học tại **Đại học Kinh tế Quốc dân (NEU)**.
 
+> 🎯 [Chương trình đào tạo Quản trị kinh doanh (AUM43)](chuong-trinh-dao-tao.md): 53 học phần, lịch kỳ của trường, trạng thái từng môn.
+>
 > 🤖 Giải đề trên Claude chat (khi không dùng được Claude Code): dùng [prompt giải đề](prompt-giai-de.md). Cách Claude làm việc với repo: [CLAUDE.md](CLAUDE.md) và [bộ nhớ của Claude](bo-nho-claude.md).
 
 ## Kế hoạch học tập dự kiến
@@ -21,6 +23,8 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 | 6 | Hoàn thành tự chọn | 15 | cuối tháng 3/2028 (giữa 2 – giữa 5/2028) | Quản trị chiến lược (3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3), Văn hóa doanh nghiệp (TC, 3), Giao tiếp kinh doanh (TC, 3) |
 | 7 | Tốt nghiệp | 10 | tháng 6/2028 (đầu 5 – giữa 8/2028) | Khóa luận tốt nghiệp (10) |
 | | **Tổng** | **108** | | |
+
+⚡ **Đây đã là lịch nhanh nhất:** tối đa 18 TC/kỳ, còn 98 TC các môn nên cần ít nhất 6 kỳ, rồi 1 kỳ Khóa luận. 6 kỳ chứa được 108 TC, còn dư 10 TC để học lại môn trượt hoặc chen Giáo dục quốc phòng (8 TC). Chi tiết, mã học phần và lịch kỳ của trường: [chương trình đào tạo](chuong-trinh-dao-tao.md).
 
 🎓 **Kỳ cuối (Khóa luận tốt nghiệp) bắt đầu khoảng tháng 6/2028, xong khoảng tháng 9/2028** (sớm nhất tháng 7/2028, muộn nhất tháng 11/2028).
 
