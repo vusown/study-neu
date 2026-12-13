@@ -64,7 +64,7 @@
 - Nguyễn Ngọc Huyền (2010), *Hướng dẫn thực hành quản trị kinh doanh*, NXB Lao động – Xã hội. Bài giảng ghi *Bài tập thực hành QTKD* (2011), đọc chương 1, 2, 3, 13.
 - Luật Doanh nghiệp 2023 (bài giảng ghi Luật Doanh nghiệp 2014).
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Chương trình dạy học (CTDH, TXQTTH01)](tai-lieu/00-chuong-trinh-day-hoc.docx)

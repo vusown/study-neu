@@ -72,7 +72,7 @@
 - Văn bản quy phạm pháp luật của nước CHXHCN Việt Nam liên quan đến nội dung môn học
 - Trường Đại học Luật Hà Nội (2015), *Giáo trình Lý luận về nhà nước và pháp luật* (theo CTDH)
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Đề cương chi tiết học phần (LUKD1129, scan 19 trang)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)

@@ -1,6 +1,6 @@
 # Ngân hàng câu hỏi — Kinh tế học vi mô
 
-> Chỉ gồm câu lấy **nguyên văn từ đề thi thật** (ảnh chụp đề trong [tai-lieu/](tai-lieu/)). Không có câu tự soạn.
+> Chỉ gồm câu lấy **nguyên văn từ đề thi thật** (ảnh chụp đề trong [tai-lieu/](tai-lieu/README.md)). Không có câu tự soạn.
 > - **Đáp án do repo tự giải**, chưa có đáp án chính thức của trường. Câu có hai phương án hợp lý hoặc đề in nhầm đánh dấu ⚠️ và ghi rõ lý do chọn. Khi có đáp án chính thức/hệ thống thì đáp án đó thắng.
 > - Trắc nghiệm: đáp án đúng **in đậm** kèm ✅. Câu tính toán có **lời giải từng bước**.
 > - ⚡ là câu có bẫy. ❌ là câu từng làm sai.

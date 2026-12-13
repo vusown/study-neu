@@ -73,7 +73,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** 12 file bài giảng (slide) trong [`tai-lieu/`](tai-lieu/) và [đề cương chi tiết học phần](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf). Đánh số bài **theo file bài giảng** (12 bài).
+> **Nguồn:** 12 file bài giảng (slide) trong [`tai-lieu/`](tai-lieu/README.md) và [đề cương chi tiết học phần](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf). Đánh số bài **theo file bài giảng** (12 bài).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Chưa có đề thi mẫu nên mức sao dựa vào ma trận đề (Phụ lục 1 đề cương) và các ví dụ ứng dụng trong bài giảng.
 >

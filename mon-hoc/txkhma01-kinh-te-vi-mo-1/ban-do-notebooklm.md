@@ -61,7 +61,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** 8 file bài giảng text trong [`tai-lieu/`](tai-lieu/). Đánh số bài theo **CTDH và file bài giảng**.
+> **Nguồn:** 8 file bài giảng text trong [`tai-lieu/`](tai-lieu/README.md). Đánh số bài theo **CTDH và file bài giảng**.
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Chưa có đề thi mẫu nên mức sao dựa vào cấu trúc đề (tính toán, phân tích mô hình, Đúng/Sai) và câu ôn tập cuối bài.
 >

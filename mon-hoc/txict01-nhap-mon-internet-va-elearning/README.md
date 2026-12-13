@@ -64,7 +64,7 @@
 - Tài liệu hướng dẫn phần mềm: Outlook, Adobe Reader, Chrome, Firefox, Opera, Safari, IDM, FlashGet, Free YouTube Downloader.
 - Website IANA, VNNIC, ICANN, Root-servers.org.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 - [x] [Đề cương chi tiết học phần (scan, 2025)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)
 - [x] [Đề thi thử ICT101, mã đề 1, có đáp án](tai-lieu/00-de-thi-thu.pdf)
 - [x] [Hướng dẫn sử dụng NEU E-learning (09/2018)](tai-lieu/00-huong-dan-su-dung-neu-elearning.pdf)

@@ -3,7 +3,7 @@
 > **Nguồn:**
 > - [Đề cương chi tiết học phần](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf) (bản scan, 19 trang, ban hành kèm quyết định số 1047/QĐ-ĐHKTQD ngày 08/7/2025 — cùng số quyết định với các môn khác cùng kỳ 06/09, **đã khớp**).
 > - [Chương trình dạy học (CTDH)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan-ctdh.docx) (bản tóm tắt, mã ghi **TXLLNL1106**, có một vài chi tiết lịch kiểm tra khác với đề cương chi tiết — xem ghi chú ở mục Lịch học).
-> - 6 file bài giảng dạng text (PDF) trong [`tai-lieu/`](tai-lieu/), tương ứng 6 chương của học phần.
+> - 6 file bài giảng dạng text (PDF) trong [`tai-lieu/`](tai-lieu/README.md), tương ứng 6 chương của học phần.
 
 ## Thông tin chung
 
@@ -63,7 +63,7 @@
 - [3] Hội đồng Trung ương biên soạn giáo trình quốc gia (2010), *Những nguyên lý cơ bản của chủ nghĩa Mác-Lênin* (dành cho sinh viên đại học, cao đẳng khối không chuyên ngành Mác-Lênin, tư tưởng Hồ Chí Minh), NXB Chính trị Quốc gia.
 - [4] Hội đồng Trung ương chỉ đạo biên soạn giáo trình quốc gia các môn khoa học Mác-Lênin và Tư tưởng Hồ Chí Minh (2013), *Giáo trình Kinh tế chính trị học Mác-Lênin* (tái bản có sửa chữa), NXB CTQG, Hà Nội.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Đề cương chi tiết học phần (scan, 19 trang)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)

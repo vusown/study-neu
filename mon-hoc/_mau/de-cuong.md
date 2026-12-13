@@ -1,6 +1,6 @@
 # Đề cương — <Tên môn học>
 
-> **Nguồn:** bài giảng và slide trong [`tai-lieu/`](tai-lieu/).
+> **Nguồn:** bài giảng và slide trong [`tai-lieu/`](tai-lieu/README.md).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra.
 >

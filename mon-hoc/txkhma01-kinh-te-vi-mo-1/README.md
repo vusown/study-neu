@@ -85,7 +85,7 @@ Chưa có đề thi thật. **Cần xác minh** dạng đề thật.
 - Phạm Thế Anh, *Bài tập thực hành: Kinh tế học vĩ mô căn bản*, NXB Lao động, 2025.
 - N. Gregory Mankiw, *Essentials of Economics*, Cengage, 10th Ed., 2022.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Chương trình dạy học (CTDH, TXKHMA01)](tai-lieu/00-chuong-trinh-day-hoc.docx)

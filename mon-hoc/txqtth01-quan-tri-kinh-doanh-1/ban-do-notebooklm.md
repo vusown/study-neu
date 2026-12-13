@@ -59,7 +59,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** 6 bài giảng trong [`tai-lieu/`](tai-lieu/) (đánh số theo CTDH, TXQTTH01). Ý chỉ có trong giáo trình hoặc trắc nghiệm hệ thống thì ghi rõ.
+> **Nguồn:** 6 bài giảng trong [`tai-lieu/`](tai-lieu/README.md) (đánh số theo CTDH, TXQTTH01). Ý chỉ có trong giáo trình hoặc trắc nghiệm hệ thống thì ghi rõ.
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra.
 >

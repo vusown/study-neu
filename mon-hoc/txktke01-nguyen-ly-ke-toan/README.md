@@ -50,7 +50,7 @@
 ### Tham khảo
 - Weygandt, Kimmel, Kieso (2015). *Accounting Principles*, 12th edition, Wiley.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Chương trình dạy học TXKTKE01 (CTDH)](tai-lieu/00-chuong-trinh-day-hoc-txktke01.docx)

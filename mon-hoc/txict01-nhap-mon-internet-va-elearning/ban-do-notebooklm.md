@@ -56,7 +56,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> Tóm tắt từ slide trong [`tai-lieu/`](tai-lieu/). Slide là **bản cũ ICT101 (2018)**, chia bài khác đề cương 2025. Bảng dưới cho biết bài cũ ứng với bài mới nào.
+> Tóm tắt từ slide trong [`tai-lieu/`](tai-lieu/README.md). Slide là **bản cũ ICT101 (2018)**, chia bài khác đề cương 2025. Bảng dưới cho biết bài cũ ứng với bài mới nào.
 
 | Bài trong đề cương 2025 (đề thi theo cách chia này) | Số câu thi | Đọc phần nào bên dưới |
 |------|:---:|------|

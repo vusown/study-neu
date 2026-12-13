@@ -75,7 +75,7 @@
 ### Tham khảo
 - Lê Trung Thành, Nguyễn Thị Ngọc Anh (2013), *Phát triển kỹ năng cá nhân — Sách chuyên khảo*, NXB ĐH Kinh tế Quốc dân.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 - [x] [Đề cương chi tiết học phần (scan, 2025)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)
 - [x] [Giới thiệu môn học PSD (2020)](tai-lieu/00-gioi-thieu-mon-hoc.pdf)
 - [x] [Bài 1 — Kỹ năng quản lý bản thân](tai-lieu/bai-1-ky-nang-quan-ly-ban-than.pdf)

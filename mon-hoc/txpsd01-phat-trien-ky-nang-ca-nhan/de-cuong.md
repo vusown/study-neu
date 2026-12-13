@@ -1,6 +1,6 @@
 # Đề cương — Phát triển kỹ năng cá nhân
 
-> Tóm tắt từ slide bài giảng trong [`tai-lieu/`](tai-lieu/). Mức độ: ⭐⭐⭐ chắc chắn ra thi · ⭐⭐ hay ra · ⭐ ít ra.
+> Tóm tắt từ slide bài giảng trong [`tai-lieu/`](tai-lieu/README.md). Mức độ: ⭐⭐⭐ chắc chắn ra thi · ⭐⭐ hay ra · ⭐ ít ra.
 > Theo [ma trận đề](README.md#ma-trận-đề-thi-cuối-kỳ), cả 6 bài đều có trong đề thi.
 > Đầu mỗi bài có mục 🎯 **Đề hỏi gì**, tóm tắt từ 120 câu hệ thống ([ngân hàng theo chủ đề](ngan-hang-theo-chu-de.md)). Phần này ưu tiên học trước, phần tóm tắt slide bên dưới để hiểu sâu.
 

@@ -2,7 +2,7 @@
 
 > **Nguồn:**
 > - [Đề cương chi tiết học phần](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf) (bản scan, TOCB1110, ban hành tháng 7/2025; số quyết định viết tay đọc là 1047/QĐ/ĐHKTQD ngày 08/7/2025, **cần xác minh**).
-> - [Bài 0 — Giới thiệu chương trình](tai-lieu/00-gioi-thieu-chuong-trinh.pdf) (TS. Đoàn Trọng Tuyến) và 12 file bài giảng trong [`tai-lieu/`](tai-lieu/).
+> - [Bài 0 — Giới thiệu chương trình](tai-lieu/00-gioi-thieu-chuong-trinh.pdf) (TS. Đoàn Trọng Tuyến) và 12 file bài giảng trong [`tai-lieu/`](tai-lieu/README.md).
 >
 > Đề cương chia **9 bài** (9 tuần, LTTN 1–9, ma trận đề "Lecture 1–9"). Bộ bài giảng chia **12 bài**. Cả hai cùng **6 chương**. Repo đánh số bài **theo file bài giảng** (12 bài); bảng đối chiếu ở dưới và ở đầu [de-cuong.md](de-cuong.md).
 
@@ -75,7 +75,7 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 ### Tham khảo
 - [3] Lê Đình Thuý, Bùi Quốc Hoàn, Nguyễn Thị Cẩm Vân (2023), *Giáo trình Giải tích* (tập 1, 2), NXB ĐH KTQD.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Đề cương chi tiết học phần (scan, 2025)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)

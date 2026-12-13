@@ -1,6 +1,6 @@
 # Đề cương — Kỹ năng quản trị
 
-> **Nguồn:** bài giảng chữ và slide Bài 1–6 trong [`tai-lieu/`](tai-lieu/), đã đối chiếu lại từng bài (12/2026). Ý chỉ có trên slide ghi "(slide)". Ý lấy từ đáp án trắc nghiệm hệ thống mà bài giảng không có ghi "(hệ thống)". ⚠️ là ý bài giảng không nói thẳng, phải tự lập luận.
+> **Nguồn:** bài giảng chữ và slide Bài 1–6 trong [`tai-lieu/`](tai-lieu/README.md), đã đối chiếu lại từng bài (12/2026). Ý chỉ có trên slide ghi "(slide)". Ý lấy từ đáp án trắc nghiệm hệ thống mà bài giảng không có ghi "(hệ thống)". ⚠️ là ý bài giảng không nói thẳng, phải tự lập luận.
 >
 > **Cách đọc file này:** mỗi bài mở đầu bằng 🎯 **Đề hỏi gì**, sau đó là **nội dung cần đọc** viết liền mạch theo đúng thứ tự cần dùng khi làm bài, cuối bài là **trắc nghiệm cần nhớ**. Câu hỏi và đáp án đầy đủ: [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md). Bài làm mẫu cho 4 đề: [de-thi-mau.md](de-thi-mau.md).
 >

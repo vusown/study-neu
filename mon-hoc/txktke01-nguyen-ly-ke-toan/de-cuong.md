@@ -1,6 +1,6 @@
 # Đề cương — Nguyên lý kế toán (TXKTKE01)
 
-> **Nguồn:** bài giảng trong [`tai-lieu/`](tai-lieu/) — 5 bài, mỗi bài là một chương (Chương 1-5); đề thi mẫu [00-de-thi-mau-tu-xa.pdf](tai-lieu/00-de-thi-mau-tu-xa.pdf). Sơ đồ trong bài giảng được vẽ lại bằng matplotlib, script ở [tai-lieu/hinh/ve.py](tai-lieu/hinh/ve.py).
+> **Nguồn:** bài giảng trong [`tai-lieu/`](tai-lieu/README.md) — 5 bài, mỗi bài là một chương (Chương 1-5); đề thi mẫu [00-de-thi-mau-tu-xa.pdf](tai-lieu/00-de-thi-mau-tu-xa.pdf). Sơ đồ trong bài giảng được vẽ lại bằng matplotlib, script ở [tai-lieu/hinh/ve.py](tai-lieu/hinh/ve.py).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Mức ⭐ ước lượng theo số câu LTTN của từng bài trong [ngân hàng 215 câu](ngan-hang-cau-hoi.md) và theo đề thi mẫu (chưa có đề thi thật).
 >

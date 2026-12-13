@@ -62,7 +62,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** đề cương chi tiết học phần (mục 8 "Kế hoạch dạy học"), 9 file bài giảng trong [`tai-lieu/`](tai-lieu/), [tài liệu đọc](tai-lieu/00-tai-lieu-doc.pdf) (viết tắt **TLĐ**) và [dữ liệu thực hành](tai-lieu/00-du-lieu-thuc-hanh.zip).
+> **Nguồn:** đề cương chi tiết học phần (mục 8 "Kế hoạch dạy học"), 9 file bài giảng trong [`tai-lieu/`](tai-lieu/README.md), [tài liệu đọc](tai-lieu/00-tai-lieu-doc.pdf) (viết tắt **TLĐ**) và [dữ liệu thực hành](tai-lieu/00-du-lieu-thuc-hanh.zip).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Cột **Nhớ/Hiểu/Vận dụng** theo ma trận đề thi (Phụ lục 1, xem [README.md](README.md)).
 >

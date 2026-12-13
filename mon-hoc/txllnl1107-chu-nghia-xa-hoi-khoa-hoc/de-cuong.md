@@ -1,6 +1,6 @@
 # Đề cương — Chủ nghĩa xã hội khoa học
 
-> **Nguồn:** 7 bài giảng trong [`tai-lieu/`](tai-lieu/) (`bai-1` … `bai-7`), đối chiếu với đề cương chi tiết học phần (mã `LLNL1107`) và CTDH (mã `TXLLNL1107`). Bài giảng chỉ có chữ: ảnh trên mỗi trang là logo NEU làm hình mờ, **không có sơ đồ, hình vẽ hay công thức** — các danh sách phân cấp trong bài giảng được trình bày lại thành bảng bên dưới.
+> **Nguồn:** 7 bài giảng trong [`tai-lieu/`](tai-lieu/README.md) (`bai-1` … `bai-7`), đối chiếu với đề cương chi tiết học phần (mã `LLNL1107`) và CTDH (mã `TXLLNL1107`). Bài giảng chỉ có chữ: ảnh trên mỗi trang là logo NEU làm hình mờ, **không có sơ đồ, hình vẽ hay công thức** — các danh sách phân cấp trong bài giảng được trình bày lại thành bảng bên dưới.
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra. Căn cứ: số câu trong ngân hàng (214 câu hệ thống) và ma trận đề thi (chương 3, 4, 7 có câu Vận dụng).
 >

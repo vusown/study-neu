@@ -76,7 +76,7 @@
 - Whetten & Cameron (2016), *Developing Management Skills*, Pearson.
 - Ngô Kim Thanh, Nguyễn Thị Hoài Dung (2012), *Kỹ năng quản trị*, NXB ĐH KTQD.
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Chương trình dạy học (CTDH, TXQTKD116)](tai-lieu/00-chuong-trinh-day-hoc.docx)

@@ -26,7 +26,7 @@
 
 ## Tài liệu
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Đề thi thật** (ảnh chụp, ghép thành PDF theo thứ tự trang)
 - [x] [Đề số 2 — 05/12/2026, ca 2](tai-lieu/00-de-thi-that-2026-12-05-de-2.pdf)

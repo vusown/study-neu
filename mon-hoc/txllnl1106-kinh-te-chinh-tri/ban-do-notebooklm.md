@@ -59,7 +59,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** 6 file bài giảng (dạng text PDF) trong [`tai-lieu/`](tai-lieu/), tương ứng 6 chương của học phần (LLNL1106).
+> **Nguồn:** 6 file bài giảng (dạng text PDF) trong [`tai-lieu/`](tai-lieu/README.md), tương ứng 6 chương của học phần (LLNL1106).
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra.
 >

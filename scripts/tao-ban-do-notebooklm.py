@@ -171,7 +171,7 @@ def build(d):
         L.append("| `de-thi-that.md` | Đề thi thật: nhận xét đề, đáp án từng mã đề, trỏ về số câu ngân hàng | Luyện đề, đáp án câu X của mã đề Y |")
     tl = d / "tai-lieu"
     if tl.is_dir():
-        for f in sorted(tl.iterdir()):
+        for f in sorted(f for f in tl.iterdir() if f.name != "README.md"):
             note = "Tài liệu gốc"
             if f.suffix.lower() == ".docx":
                 note += ". Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive"

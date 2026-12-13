@@ -65,7 +65,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 
 **Lưu ý về nguồn và cách đánh số bài** (chép từ đầu `de-cuong.md`):
 
-> **Nguồn:** bài giảng và slide trong [`tai-lieu/`](tai-lieu/), đối chiếu đề cương chi tiết học phần và đề thi mẫu.
+> **Nguồn:** bài giảng và slide trong [`tai-lieu/`](tai-lieu/README.md), đối chiếu đề cương chi tiết học phần và đề thi mẫu.
 >
 > **Mức độ ra thi:** ⭐⭐⭐ chắc chắn ra · ⭐⭐ hay ra · ⭐ ít ra (Bài 6 không có trong đề cương chi tiết, chỉ đọc thêm).
 >

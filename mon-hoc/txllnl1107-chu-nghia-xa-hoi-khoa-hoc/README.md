@@ -75,7 +75,7 @@
 - Hội đồng Trung ương chỉ đạo biên soạn giáo trình quốc gia (2012), *Giáo trình Chủ nghĩa xã hội khoa học* (tái bản có sửa chữa)
 - Văn kiện Đại hội Đại biểu toàn quốc Đảng Cộng sản Việt Nam, các khoá VI–XIII
 
-### File trong [`tai-lieu/`](tai-lieu/)
+### File trong [`tai-lieu/`](tai-lieu/README.md)
 
 **Văn bản chung**
 - [x] [Đề cương chi tiết học phần (LLNL1107, scan 20 trang)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)
