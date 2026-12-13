@@ -54,7 +54,9 @@ Chấm tự luận: **bài tập tính toán / tổng hợp 65%**, **câu trả 
 - **Dạng 1:** 10 câu trắc nghiệm (1,5đ) + 5 câu Đúng/Sai giải thích (2,5đ) + bài tập vận dụng mô hình phân tích tình huống giả định (3đ) + bài tập tính toán (3đ).
 - **Dạng 2:** 5 câu Đúng/Sai giải thích (1,5đ) + bài tập vận dụng (2,5đ) + bài tập tính toán (3đ) + bài tập tổng hợp, kết hợp tính toán và phân tích (3đ).
 
-Chưa có đề thi mẫu. **Cần xác minh** dạng đề thật.
+**Đề cương ôn thi sát đề** (kỳ 06/09, [xem](de-cuong-sat-de.md)) ghi đề luôn có 4 câu: Câu 1 trắc nghiệm 10 ý (1,5đ), Câu 2 ba ý trả lời ngắn hoặc giải thích Đúng/Sai (3đ), Câu 3 ba sự kiện lập luận và vẽ đồ thị AS-AD hoặc thị trường ngoại hối (3đ), Câu 4 bài tập GDP, tăng trưởng, quy tắc 70 (2,5đ). Khớp với Phụ lục 1 của đề cương 2025, nhưng tài liệu không rõ tác giả.
+
+Chưa có đề thi thật. **Cần xác minh** dạng đề thật.
 
 ## Lịch học theo CTDH (10 tuần)
 
@@ -88,6 +90,7 @@ Chưa có đề thi mẫu. **Cần xác minh** dạng đề thật.
 **Văn bản chung**
 - [x] [Chương trình dạy học (CTDH, TXKHMA01)](tai-lieu/00-chuong-trinh-day-hoc.docx)
 - [x] [Đề cương chi tiết học phần (scan, 2025)](tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf)
+- [x] [Đề cương ôn thi sát đề (114 trang, in ghép 2 trang/mặt để mang vào phòng thi)](tai-lieu/00-de-cuong-on-thi-sat-de.pdf), mục lục và cách dùng ở [de-cuong-sat-de.md](de-cuong-sat-de.md)
 - [ ] Đề thi mẫu / đề thi thử
 
 **Bài giảng**
@@ -110,6 +113,7 @@ Chưa có đề thi mẫu. **Cần xác minh** dạng đề thật.
 - [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 153 câu (67 câu ôn tập và bài tập vận dụng trong bài giảng, 86 câu trắc nghiệm hệ thống), gom theo 8 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
 - [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 153 câu, xếp theo nguồn. Câu 1–67 là câu trong bài giảng, câu 68 trở đi là trắc nghiệm hệ thống.
 - [Đề cương theo bài](de-cuong.md)
+- [Đề cương ôn thi sát đề](de-cuong-sat-de.md): cấu trúc đề 4 câu, cách làm bài 60 phút, mục lục có link tới từng trang của bản PDF (135 trắc nghiệm có đáp án, 26 câu trả lời ngắn, 29 câu đồ thị AS-AD/ngoại hối, 21 bài tập GDP có lời giải). Câu trong tài liệu này không nạp vào ngân hàng vì không phải câu hệ thống/đề thật.
 - [Cách học thuộc](cach-hoc-thuoc.md)
 - [Bản đồ tra cứu cho NotebookLM](ban-do-notebooklm.md): file nào, mục nào, câu số mấy thuộc chủ đề nào. Tải lên NotebookLM cùng các file .md của môn. Tạo lại bằng `python3 scripts/tao-ban-do-notebooklm.py`
 

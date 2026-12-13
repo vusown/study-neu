@@ -31,6 +31,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
 | `tai-lieu/00-chuong-trinh-day-hoc.docx` | Chương trình dạy học | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf` | Đề cương chi tiết học phần | Tài liệu gốc |
+| `tai-lieu/00-de-cuong-on-thi-sat-de.pdf` | Đề cương ôn thi sát đề (114 trang, in ghép 2 trang/mặt để mang vào phòng thi) | Tài liệu gốc |
 | `tai-lieu/bai-1-do-luong-cac-bien-so-kinh-te-vi-mo.pdf` | Bài 1 — Đo lường các biến số kinh tế vĩ mô | Tài liệu gốc |
 | `tai-lieu/bai-2-tang-truong-kinh-te.pdf` | Bài 2 — Tăng trưởng kinh tế | Tài liệu gốc |
 | `tai-lieu/bai-3-tiet-kiem-dau-tu-va-he-thong-tai-chinh.pdf` | Bài 3 — Tiết kiệm, đầu tư và hệ thống tài chính | Tài liệu gốc |
