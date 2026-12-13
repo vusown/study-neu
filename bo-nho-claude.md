@@ -30,6 +30,8 @@ Học kỳ của người dùng được ghi bằng **mã học kỳ** dạng `0
 **Why:** Mình từng hiểu nhầm "05/07" thành ngày thi 05/07/2027 và người dùng đã yêu cầu bỏ ngày.
 **How to apply:** Cột "Học kỳ" trong README gốc và dòng "Học kỳ" trong README môn ghi đúng mã người dùng đưa; không tự suy ra ngày thi hay năm học. Xem [Mục đích repo study-neu](#study-neu-purpose).
 
+**Bổ sung 13/12/2026:** mã học kỳ chính là ngày bắt đầu kỳ (mã lớp ghi "06092026" = kỳ bắt đầu 06/09/2026). Người dùng nói mỗi kỳ khoảng **2,5–3 tháng**; dùng con số này khi ước tính tháng cho kế hoạch học tập (mục "Kế hoạch học tập dự kiến" trong `README.md` gốc, 7 kỳ 108 TC, tính từ kỳ 15/11/2026, kỳ cuối Khóa luận xong khoảng 9/2028). Vẫn không tự gán ngày thi cho môn.
+
 ## Cách làm việc (người dùng đã dặn)
 
 ### Đồng bộ bộ nhớ vào repo

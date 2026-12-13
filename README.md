@@ -4,6 +4,26 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 
 > 🤖 Giải đề trên Claude chat (khi không dùng được Claude Code): dùng [prompt giải đề](prompt-giai-de.md). Cách Claude làm việc với repo: [CLAUDE.md](CLAUDE.md) và [bộ nhớ của Claude](bo-nho-claude.md).
 
+## Kế hoạch học tập dự kiến
+
+> Kế hoạch tự lập (cập nhật 13/12/2026), sẽ thay đổi theo lịch mở lớp của trường. Tháng dự kiến tính từ kỳ đang đăng ký gần nhất **15/11** (bắt đầu 15/11/2026), mỗi kỳ cách nhau **2,5–3 tháng**. Cột "Bắt đầu khoảng" là trung bình 2,75 tháng/kỳ, khoảng trong ngoặc là sớm nhất – muộn nhất.
+
+**Tín chỉ:** đã đạt **6** · đã đăng ký **28** · kế hoạch tiếp theo **108** · tổng cần tích lũy **142**.
+**Nhóm tự chọn (30 TC):** đã đăng ký Kỹ năng quản trị 3 TC + 9 môn tự chọn tiếp theo 27 TC (đánh dấu TC trong bảng).
+
+| Kỳ | Nội dung | TC | Bắt đầu khoảng | Môn học |
+|---|---|---|---|---|
+| 1 | Ưu tiên nền tảng | 17 | tháng 2/2027 (cuối 1 – giữa 2/2027) | Ngoại ngữ 1 (3), Triết học Mác - Lênin (3), Lịch sử Đảng Cộng sản Việt Nam (2), Tư tưởng Hồ Chí Minh (2), Giáo dục thể chất 1 (1), Kinh tế vi mô 1 (3), Marketing căn bản (3) |
+| 2 | Ngoại ngữ và quản trị | 15 | tháng 5/2027 (giữa 4 – giữa 5/2027) | Ngoại ngữ 2 (3), Ngoại ngữ 3 (3), Đạo đức kinh doanh (3), Quản trị nhân lực (3), Quản trị quá trình kinh doanh (3) |
+| 3 | Quản trị và thống kê | 18 | tháng 7/2027 (đầu 7 – giữa 8/2027) | Thống kê trong kinh tế và kinh doanh (3), Quản trị vận hành (3), Quản trị kinh doanh 2 (3), Quản trị chiến lược 2 (3), Khởi sự kinh doanh (3), Quản trị hậu cần và chuỗi cung ứng (TC, 3) |
+| 4 | Quản trị chuyên sâu | 18 | tháng 10/2027 (giữa 9 – giữa 11/2027) | Quản trị chi phí kinh doanh (3), Quản trị chất lượng (3), Quản trị vận hành 2 (3), Quản trị đa văn hóa (3), Tài chính doanh nghiệp (3), Quản trị điều hành dự án (TC, 3) |
+| 5 | Thực tế và tự chọn | 15 | tháng 1/2028 (cuối 11/2027 – giữa 2/2028) | Chuyên đề thực tế (4), Cờ vua (1), Võ Karatedo (1), Quản trị văn phòng (TC, 3), Kiểm soát (TC, 3), Tái lập doanh nghiệp (TC, 3) |
+| 6 | Hoàn thành tự chọn | 15 | cuối tháng 3/2028 (giữa 2 – giữa 5/2028) | Quản trị chiến lược (3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3), Văn hóa doanh nghiệp (TC, 3), Giao tiếp kinh doanh (TC, 3) |
+| 7 | Tốt nghiệp | 10 | tháng 6/2028 (đầu 5 – giữa 8/2028) | Khóa luận tốt nghiệp (10) |
+| | **Tổng** | **108** | | |
+
+🎓 **Kỳ cuối (Khóa luận tốt nghiệp) bắt đầu khoảng tháng 6/2028, xong khoảng tháng 9/2028** (sớm nhất tháng 7/2028, muộn nhất tháng 11/2028).
+
 ## Danh sách môn học
 
 | Môn | Học kỳ | Tín chỉ | Trạng thái | Đề cương | Đề cương sát đề | Câu hỏi | Tài liệu | Đề thi mẫu | Đề thi thật | Điểm |
