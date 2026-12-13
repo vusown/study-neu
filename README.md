@@ -16,11 +16,11 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 | Kỳ | Nội dung | TC | Bắt đầu khoảng | Môn học |
 |---|---|---|---|---|
 | 1 | Nền tảng, lý luận chính trị | 18 | tháng 2/2027 (cuối 1 – giữa 2/2027) | Ngoại ngữ 1 (3), Triết học Mác - Lênin (3), Lịch sử Đảng Cộng sản Việt Nam (2), Tư tưởng Hồ Chí Minh (2), Kinh tế vi mô 1 (3), Marketing căn bản (3), Giáo dục thể chất 1 (1), Cờ vua (1) |
-| 2 | Ngoại ngữ và quản trị | 18 | tháng 5/2027 (giữa 4 – giữa 5/2027) | Ngoại ngữ 2 (3), Ngoại ngữ 3 (3), Đạo đức kinh doanh (3), Quản trị nhân lực (3), Quản trị quá trình kinh doanh (3), Quản trị văn phòng (TC, 3) |
+| 2 | Ngoại ngữ và quản trị | 18 | tháng 5/2027 (giữa 4 – giữa 5/2027) | Ngoại ngữ 2 (3), Ngoại ngữ 3 (3), Đạo đức kinh doanh (3), Quản trị nhân lực (3), Quản trị quá trình kinh doanh (3), Ra quyết định kinh doanh (TC, 3) |
 | 3 | Quản trị và thống kê | 18 | tháng 7/2027 (đầu 7 – giữa 8/2027) | Thống kê trong kinh tế và kinh doanh (3), Quản trị vận hành (3), Quản trị kinh doanh 2 (3), Quản trị chiến lược 2 (3), Khởi sự kinh doanh (3), Quản trị hậu cần và chuỗi cung ứng (TC, 3) |
 | 4 | Quản trị chuyên sâu | 18 | tháng 10/2027 (giữa 9 – giữa 11/2027) | Quản trị chi phí kinh doanh (3), Quản trị chất lượng (3), Quản trị vận hành 2 (3), Quản trị đa văn hóa (3), Tài chính doanh nghiệp (3), Quản trị điều hành dự án (TC, 3) |
-| 5 | Chiến lược và tự chọn | 18 | tháng 1/2028 (cuối 11/2027 – giữa 2/2028) | Quản trị chiến lược (3), Kiểm soát (TC, 3), Tái lập doanh nghiệp (TC, 3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3), Văn hóa doanh nghiệp (TC, 3) |
-| 6 | Tốt nghiệp | 18 | cuối tháng 3/2028 (giữa 2 – giữa 5/2028) | **Khóa luận tốt nghiệp (10)**, Chuyên đề thực tế (4), Giao tiếp kinh doanh (TC, 3), Võ Karatedo (1) |
+| 5 | Chiến lược và tự chọn | 18 | tháng 1/2028 (cuối 11/2027 – giữa 2/2028) | Quản trị chiến lược (3), Kiểm soát (TC, 3), Tái lập doanh nghiệp (TC, 3), Quản trị đổi mới trong kinh doanh (TC, 3), Quản trị chất lượng dịch vụ (TC, 3), Tạo lập doanh nghiệp khởi nghiệp (TC, 3) |
+| 6 | Tốt nghiệp | 18 | cuối tháng 3/2028 (giữa 2 – giữa 5/2028) | **Khóa luận tốt nghiệp (10)**, Chuyên đề thực tế (4), Quản trị công ty (TC, 3), Võ Karatedo (1) |
 | | **Tổng** | **108** | | |
 
 🎓 **Xong Khóa luận và toàn bộ chương trình khoảng cuối tháng 6/2028** (sớm nhất đầu tháng 5/2028, muộn nhất giữa tháng 8/2028), sớm hơn khoảng 3 tháng so với xếp Khóa luận riêng một kỳ.
@@ -28,7 +28,7 @@ Tổng hợp tài liệu, đề cương, ngân hàng câu hỏi và phương ph�
 ⚡ **Vì sao đây là nhanh nhất:**
 - Tối đa 18 TC/kỳ, còn 108 TC (kể cả Khóa luận). Vì vậy cần đúng **6 kỳ, kỳ nào cũng đủ 18 TC**.
 - Điều kiện làm khóa luận (người dùng chép từ Quyết định 501/QĐ-ĐHKTQD ngày 07/05/2026, **cần xác minh** quy định riêng của Trung tâm Đào tạo từ xa): tích lũy **ít nhất 75% tổng tín chỉ**, tức 107/142 TC. Trước kỳ 6 anh có 6 + 25 + 90 = **121 TC** nên đủ. Trước kỳ 5 mới có 103 TC, chưa đủ, nên Khóa luận sớm nhất là kỳ 6.
-- Khóa luận học cùng Chuyên đề thực tế (dễ lấy chung số liệu doanh nghiệp) và hai môn nhẹ.
+- Khóa luận học cùng Chuyên đề thực tế (dễ lấy chung số liệu doanh nghiệp), Quản trị công ty và Võ Karatedo.
 
 ⚠️ **Không còn kỳ dư:**
 - Trượt một môn ở kỳ 1–5 thì phải học lại. Không còn chỗ trong 18 TC, nên sẽ lùi thêm một kỳ.

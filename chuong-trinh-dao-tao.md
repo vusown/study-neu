@@ -20,7 +20,7 @@
 
 Hệ thống ghi tổng cần tích lũy **142 TC** (đã đạt 6 + đã đăng ký 28 + kế hoạch 108), danh sách trên cộng ra **139 TC**. Chênh **3 TC**, **cần xác minh**: các môn kỳ 06/09 và 15/11 trong repo cộng được 25 TC, hệ thống ghi đã đăng ký 28 TC.
 
-Tự chọn **không chọn** trong kế hoạch: Quản trị công ty (TXQTKD1134), Quản trị năng suất và tiêu chuẩn hóa (TXQTKD1154), Thay đổi và phát triển doanh nghiệp (TXQTTH1128), Ra quyết định kinh doanh (TXQTTH1132), Tạo lập doanh nghiệp khởi nghiệp (TXQTTH1133).
+Tự chọn **không chọn** trong kế hoạch: Quản trị văn phòng (TXQTKD1136), Văn hóa doanh nghiệp (TXQTVH1111), Giao tiếp kinh doanh (TXQTVH1109), Quản trị năng suất và tiêu chuẩn hóa (TXQTKD1154), Thay đổi và phát triển doanh nghiệp (TXQTTH1128).
 
 Tín chỉ từng kỳ kế hoạch: kỳ 1: 18 TC · kỳ 2: 18 TC · kỳ 3: 18 TC · kỳ 4: 18 TC · kỳ 5: 18 TC · kỳ 6: 18 TC.
 
@@ -97,22 +97,22 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 12/3/2028 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 📅 Kế hoạch kỳ 6 |
 | 21/5/2028 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 📅 Kế hoạch kỳ 6 |
 | 21/5/2028 | TXQTKD108 | Quản trị điều hành dự án | Tự chọn | 3 | 📅 Kế hoạch kỳ 4 |
-| 21/5/2028 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 📅 Kế hoạch kỳ 2 |
+| 21/5/2028 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | Không chọn (tự chọn) |
 | 21/5/2028 | TXQTTH06 | Kiểm soát | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 | 30/7/2028 | TXNHTC1120 | Tài chính doanh nghiệp | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
 | 30/7/2028 | TXQTTH04 | Tái lập doanh nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 | 30/7/2028 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 | 19/11/2028 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
-| 19/11/2028 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
-| 19/11/2028 | TXQTVH1109 | Giao tiếp kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
+| 19/11/2028 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | Không chọn (tự chọn) |
+| 19/11/2028 | TXQTVH1109 | Giao tiếp kinh doanh | Tự chọn | 3 | Không chọn (tự chọn) |
 | 1/1/2029 | TXGDQP0001 | Giáo dục quốc phòng và an ninh (\*) | Bắt buộc | 8 | Không đưa vào kế hoạch |
 | 4/3/2029 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 📅 Kế hoạch kỳ 6 |
 | không xếp | TXLLTT1101 | Tư tưởng Hồ Chí Minh | Bắt buộc | 2 | 📅 Kế hoạch kỳ 1 |
-| không xếp | TXQTKD1134 | Quản trị công ty | Tự chọn | 3 | Không chọn (tự chọn) |
+| không xếp | TXQTKD1134 | Quản trị công ty | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
 | không xếp | TXQTKD1154 | Quản trị năng suất và tiêu chuẩn hóa | Tự chọn | 3 | Không chọn (tự chọn) |
 | không xếp | TXQTTH1128 | Thay đổi và phát triển doanh nghiệp | Tự chọn | 3 | Không chọn (tự chọn) |
-| không xếp | TXQTTH1132 | Ra quyết định kinh doanh | Tự chọn | 3 | Không chọn (tự chọn) |
-| không xếp | TXQTTH1133 | Tạo lập doanh nghiệp khởi nghiệp | Tự chọn | 3 | Không chọn (tự chọn) |
+| không xếp | TXQTTH1132 | Ra quyết định kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 2 |
+| không xếp | TXQTTH1133 | Tạo lập doanh nghiệp khởi nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 
 ## Danh sách học phần theo kế hoạch của anh
 
@@ -142,7 +142,7 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 📅 Kỳ 2 | TXQTVH1107 | Đạo đức kinh doanh | Bắt buộc | 3 | 23/5/2027 |
 | 📅 Kỳ 2 | TXNLQT02 | Quản trị nhân lực | Bắt buộc | 3 | 23/5/2027 |
 | 📅 Kỳ 2 | TXQTTH1123 | Quản trị quá trình kinh doanh | Bắt buộc | 3 | 23/5/2027 |
-| 📅 Kỳ 2 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 21/5/2028 |
+| 📅 Kỳ 2 | TXQTTH1132 | Ra quyết định kinh doanh | Tự chọn | 3 | không xếp |
 | 📅 Kỳ 3 | TXTKKD1129 | Thống kê trong kinh tế và kinh doanh | Bắt buộc | 3 | 14/3/2027 |
 | 📅 Kỳ 3 | TXQTKD1148 | Quản trị vận hành | Bắt buộc | 3 | 14/3/2027 |
 | 📅 Kỳ 3 | TXQTTH02 | Quản trị kinh doanh 2 | Bắt buộc | 3 | 1/8/2027 |
@@ -160,8 +160,8 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 📅 Kỳ 5 | TXQTTH04 | Tái lập doanh nghiệp | Tự chọn | 3 | 30/7/2028 |
 | 📅 Kỳ 5 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 30/7/2028 |
 | 📅 Kỳ 5 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 19/11/2028 |
-| 📅 Kỳ 5 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 19/11/2028 |
+| 📅 Kỳ 5 | TXQTTH1133 | Tạo lập doanh nghiệp khởi nghiệp | Tự chọn | 3 | không xếp |
 | 📅 Kỳ 6 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 12/3/2028 |
 | 📅 Kỳ 6 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 21/5/2028 |
-| 📅 Kỳ 6 | TXQTVH1109 | Giao tiếp kinh doanh | Tự chọn | 3 | 19/11/2028 |
+| 📅 Kỳ 6 | TXQTKD1134 | Quản trị công ty | Tự chọn | 3 | không xếp |
 | 📅 Kỳ 6 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 4/3/2029 |
