@@ -22,16 +22,37 @@ Hệ thống ghi tổng cần tích lũy **142 TC** (đã đạt 6 + đã đăng
 
 Tự chọn **không chọn** trong kế hoạch: Quản trị công ty (TXQTKD1134), Quản trị năng suất và tiêu chuẩn hóa (TXQTKD1154), Thay đổi và phát triển doanh nghiệp (TXQTTH1128), Ra quyết định kinh doanh (TXQTTH1132), Tạo lập doanh nghiệp khởi nghiệp (TXQTTH1133).
 
+Tín chỉ từng kỳ kế hoạch: kỳ 1: 18 TC · kỳ 2: 18 TC · kỳ 3: 18 TC · kỳ 4: 18 TC · kỳ 5: 18 TC · kỳ 6: 18 TC.
+
 Mọi môn bắt buộc đều đã có trong kế hoạch hoặc đã học/đăng ký: ✅ đủ.
 
 ## Học nhanh nhất có thể
 
-Điều kiện (người dùng xác nhận 13/12/2026): tối đa **18 TC/kỳ**; các môn học trước sau thế nào cũng được, chỉ **Khóa luận tốt nghiệp học cuối cùng**, ngay kỳ sau khi xong hết các môn; mỗi kỳ cách nhau 2,5–3 tháng.
+Điều kiện (người dùng xác nhận 13/12/2026):
+- Tối đa **18 TC/kỳ**, mỗi kỳ cách nhau 2,5–3 tháng.
+- Các môn học trước sau thế nào cũng được.
+- **Khóa luận học chung kỳ với các môn khác được.**
 
-- Sau kỳ 15/11/2026 còn **108 TC**: 98 TC các môn + 10 TC Khóa luận.
-- 98 TC chia cho tối đa 18 TC/kỳ cần ít nhất **6 kỳ** (5 kỳ chỉ chứa được 90 TC), cộng 1 kỳ Khóa luận = **7 kỳ**. [Kế hoạch ở trang chủ](README.md#kế-hoạch-học-tập-dự-kiến) (17 + 15 + 18 + 18 + 15 + 15, rồi Khóa luận) **đã là nhanh nhất**, không rút ngắn được thêm kỳ nào.
-- Sức chứa 6 kỳ × 18 = 108 TC, kế hoạch dùng 98 TC, còn **dư 10 TC**: đủ chỗ học lại một môn trượt mà không lùi ngày tốt nghiệp, hoặc chen **Giáo dục quốc phòng và an ninh (8 TC)** vào nếu trường bắt buộc phải xong trước khi tốt nghiệp (trường đang xếp môn này kỳ 1/1/2029, muộn hơn ngày xong dự kiến; **cần xác minh** môn này có cần trước khi nhận bằng không).
-- Muốn ít kỳ hơn chỉ có cách xin đăng ký **trên 18 TC/kỳ**: 20 TC/kỳ thì 5 kỳ + Khóa luận (xong sớm hơn khoảng 2,5–3 tháng), 25 TC/kỳ thì 4 kỳ + Khóa luận.
+Điều kiện làm khóa luận theo Quyết định 501/QĐ-ĐHKTQD ngày 07/05/2026 (người dùng chép lại; **cần xác minh** thêm quy định riêng của Trung tâm Đào tạo từ xa):
+
+| Điều kiện | Yêu cầu |
+|---|---|
+| Tín chỉ tích lũy | Ít nhất 75% tổng số tín chỉ chương trình |
+| Học phần tiên quyết | Hoàn thành các điều kiện tiên quyết của khóa luận (chương trình không ghi học phần tiên quyết nào) |
+| Thời gian đào tạo | Còn trong thời gian tối đa được phép học |
+| Kỷ luật | Không bị truy cứu trách nhiệm hình sự hoặc đình chỉ học tập |
+| Học phí | Hoàn thành đầy đủ nghĩa vụ học phí |
+| Điều kiện ngành | Đáp ứng yêu cầu riêng của đơn vị đào tạo |
+
+**Kết quả tính:**
+- Sau kỳ 15/11/2026 còn **108 TC** (98 TC các môn + 10 TC Khóa luận). Chia cho tối đa 18 TC/kỳ thì cần đúng **6 kỳ, kỳ nào cũng 18 TC**. Kế hoạch ở [trang chủ](README.md) đã xếp như vậy, xong khoảng **cuối tháng 6/2028**.
+- 75% của 142 TC là 106,5, tức cần tích lũy **107 TC** mới làm được khóa luận.
+  - Trước kỳ 6: tích lũy 6 + 25 + 90 = **121 TC**, đủ điều kiện.
+  - Trước kỳ 5: mới 103 TC, chưa đủ. Vì vậy Khóa luận sớm nhất là kỳ 6, trùng với kỳ cuối nên không bị lùi.
+- **Không còn chỗ dư:**
+  - Trượt môn nào thì lùi thêm một kỳ.
+  - Giáo dục quốc phòng (8 TC) chưa có trong kế hoạch, **cần xác minh** môn này có phải xong trước tốt nghiệp không.
+  - Muốn có chỗ dư phải được đăng ký trên 18 TC/kỳ.
 
 ## Lịch học theo kỳ của trường
 
@@ -41,7 +62,7 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 |---|---|---|---|---|---|
 | 28/6/2026 | TXLLNL1105 | Triết học Mác - Lênin | Bắt buộc | 3 | 📅 Kế hoạch kỳ 1 |
 | 28/6/2026 | TXKHMI01 | Kinh tế vi mô 1 | Bắt buộc | 3 | 📅 Kế hoạch kỳ 1 |
-| 28/6/2026 | TXQTKD1132 | Quản trị chiến lược | Bắt buộc | 3 | 📅 Kế hoạch kỳ 6 |
+| 28/6/2026 | TXQTKD1132 | Quản trị chiến lược | Bắt buộc | 3 | 📅 Kế hoạch kỳ 5 |
 | 28/6/2026 | TXNNKT01 | Ngoại ngữ 1 | Bắt buộc | 3 | 📅 Kế hoạch kỳ 1 |
 | 28/6/2026 | TXMKMA1104 | Marketing căn bản | Bắt buộc | 3 | 📅 Kế hoạch kỳ 1 |
 | 5/7/2026 | TXICT01 | [Nhập môn Internet và E-Learning](mon-hoc/txict01-nhap-mon-internet-va-elearning/README.md) | Bắt buộc | 3 | ✅ Đã đạt (kỳ 05/07/2026) |
@@ -67,25 +88,25 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 1/8/2027 | TXQTTH02 | Quản trị kinh doanh 2 | Bắt buộc | 3 | 📅 Kế hoạch kỳ 3 |
 | 1/8/2027 | TXQTKD102 | Quản trị chiến lược 2 | Bắt buộc | 3 | 📅 Kế hoạch kỳ 3 |
 | 1/8/2027 | TXQTKD1153 | Quản trị hậu cần và chuỗi cung ứng | Tự chọn | 3 | 📅 Kế hoạch kỳ 3 |
-| 21/11/2027 | TXGDTC0002 | Cờ vua (\*) | Bắt buộc | 1 | 📅 Kế hoạch kỳ 5 |
+| 21/11/2027 | TXGDTC0002 | Cờ vua (\*) | Bắt buộc | 1 | 📅 Kế hoạch kỳ 1 |
 | 21/11/2027 | TXQTTH07 | Quản trị chất lượng | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
 | 21/11/2027 | TXQTTH10 | Khởi sự kinh doanh | Bắt buộc | 3 | 📅 Kế hoạch kỳ 3 |
 | 21/11/2027 | TXQTTH05 | Quản trị chi phí kinh doanh | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
 | 12/3/2028 | TXQTKD1149 | Quản trị vận hành 2 | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
 | 12/3/2028 | TXQTVH1110 | Quản trị đa văn hóa | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
-| 12/3/2028 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 📅 Kế hoạch kỳ 5 |
-| 21/5/2028 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 📅 Kế hoạch kỳ 5 |
+| 12/3/2028 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 📅 Kế hoạch kỳ 6 |
+| 21/5/2028 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 📅 Kế hoạch kỳ 6 |
 | 21/5/2028 | TXQTKD108 | Quản trị điều hành dự án | Tự chọn | 3 | 📅 Kế hoạch kỳ 4 |
-| 21/5/2028 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
+| 21/5/2028 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 📅 Kế hoạch kỳ 2 |
 | 21/5/2028 | TXQTTH06 | Kiểm soát | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 | 30/7/2028 | TXNHTC1120 | Tài chính doanh nghiệp | Bắt buộc | 3 | 📅 Kế hoạch kỳ 4 |
 | 30/7/2028 | TXQTTH04 | Tái lập doanh nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
-| 30/7/2028 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
-| 19/11/2028 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
-| 19/11/2028 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
+| 30/7/2028 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
+| 19/11/2028 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
+| 19/11/2028 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 📅 Kế hoạch kỳ 5 |
 | 19/11/2028 | TXQTVH1109 | Giao tiếp kinh doanh | Tự chọn | 3 | 📅 Kế hoạch kỳ 6 |
 | 1/1/2029 | TXGDQP0001 | Giáo dục quốc phòng và an ninh (\*) | Bắt buộc | 8 | Không đưa vào kế hoạch |
-| 4/3/2029 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 📅 Kế hoạch kỳ 7 |
+| 4/3/2029 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 📅 Kế hoạch kỳ 6 |
 | không xếp | TXLLTT1101 | Tư tưởng Hồ Chí Minh | Bắt buộc | 2 | 📅 Kế hoạch kỳ 1 |
 | không xếp | TXQTKD1134 | Quản trị công ty | Tự chọn | 3 | Không chọn (tự chọn) |
 | không xếp | TXQTKD1154 | Quản trị năng suất và tiêu chuẩn hóa | Tự chọn | 3 | Không chọn (tự chọn) |
@@ -115,11 +136,13 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 📅 Kỳ 1 | TXLLDL1102 | Lịch sử Đảng Cộng sản Việt Nam | Bắt buộc | 2 | 14/3/2027 |
 | 📅 Kỳ 1 | TXLLTT1101 | Tư tưởng Hồ Chí Minh | Bắt buộc | 2 | không xếp |
 | 📅 Kỳ 1 | TXGDTC0001 | Giáo dục thể chất 1 (\*) | Bắt buộc | 1 | 1/8/2027 |
+| 📅 Kỳ 1 | TXGDTC0002 | Cờ vua (\*) | Bắt buộc | 1 | 21/11/2027 |
 | 📅 Kỳ 2 | TXNNKT02 | Ngoại ngữ 2 | Bắt buộc | 3 | 6/9/2026 |
 | 📅 Kỳ 2 | TXNNKT03 | Ngoại ngữ 3 | Bắt buộc | 3 | 15/11/2026 |
 | 📅 Kỳ 2 | TXQTVH1107 | Đạo đức kinh doanh | Bắt buộc | 3 | 23/5/2027 |
 | 📅 Kỳ 2 | TXNLQT02 | Quản trị nhân lực | Bắt buộc | 3 | 23/5/2027 |
 | 📅 Kỳ 2 | TXQTTH1123 | Quản trị quá trình kinh doanh | Bắt buộc | 3 | 23/5/2027 |
+| 📅 Kỳ 2 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 21/5/2028 |
 | 📅 Kỳ 3 | TXTKKD1129 | Thống kê trong kinh tế và kinh doanh | Bắt buộc | 3 | 14/3/2027 |
 | 📅 Kỳ 3 | TXQTKD1148 | Quản trị vận hành | Bắt buộc | 3 | 14/3/2027 |
 | 📅 Kỳ 3 | TXQTTH02 | Quản trị kinh doanh 2 | Bắt buộc | 3 | 1/8/2027 |
@@ -132,15 +155,13 @@ Thứ tự kỳ theo thời gian. Cột cuối cho biết môn đó anh học kh
 | 📅 Kỳ 4 | TXQTVH1110 | Quản trị đa văn hóa | Bắt buộc | 3 | 12/3/2028 |
 | 📅 Kỳ 4 | TXQTKD108 | Quản trị điều hành dự án | Tự chọn | 3 | 21/5/2028 |
 | 📅 Kỳ 4 | TXNHTC1120 | Tài chính doanh nghiệp | Bắt buộc | 3 | 30/7/2028 |
-| 📅 Kỳ 5 | TXGDTC0002 | Cờ vua (\*) | Bắt buộc | 1 | 21/11/2027 |
-| 📅 Kỳ 5 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 12/3/2028 |
-| 📅 Kỳ 5 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 21/5/2028 |
-| 📅 Kỳ 5 | TXQTKD1136 | Quản trị văn phòng | Tự chọn | 3 | 21/5/2028 |
+| 📅 Kỳ 5 | TXQTKD1132 | Quản trị chiến lược | Bắt buộc | 3 | 28/6/2026 |
 | 📅 Kỳ 5 | TXQTTH06 | Kiểm soát | Tự chọn | 3 | 21/5/2028 |
 | 📅 Kỳ 5 | TXQTTH04 | Tái lập doanh nghiệp | Tự chọn | 3 | 30/7/2028 |
-| 📅 Kỳ 6 | TXQTKD1132 | Quản trị chiến lược | Bắt buộc | 3 | 28/6/2026 |
-| 📅 Kỳ 6 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 30/7/2028 |
-| 📅 Kỳ 6 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 19/11/2028 |
-| 📅 Kỳ 6 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 19/11/2028 |
+| 📅 Kỳ 5 | TXQTCL1112 | Quản trị đổi mới trong kinh doanh | Tự chọn | 3 | 30/7/2028 |
+| 📅 Kỳ 5 | TXQTCL1105 | Quản trị chất lượng dịch vụ | Tự chọn | 3 | 19/11/2028 |
+| 📅 Kỳ 5 | TXQTVH1111 | Văn hóa doanh nghiệp | Tự chọn | 3 | 19/11/2028 |
+| 📅 Kỳ 6 | TXQTKD1152 | Chuyên đề thực tế | Bắt buộc | 4 | 12/3/2028 |
+| 📅 Kỳ 6 | TXGDTC0003 | Võ Karatedo (\*) | Bắt buộc | 1 | 21/5/2028 |
 | 📅 Kỳ 6 | TXQTVH1109 | Giao tiếp kinh doanh | Tự chọn | 3 | 19/11/2028 |
-| 📅 Kỳ 7 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 4/3/2029 |
+| 📅 Kỳ 6 | TXQTKD1150 | Khóa luận tốt nghiệp | Bắt buộc | 10 | 4/3/2029 |
