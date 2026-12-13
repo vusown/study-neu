@@ -31,6 +31,10 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
 | `de-thi-that.md` | Đề thi thật: nhận xét đề, đáp án từng mã đề, trỏ về số câu ngân hàng | Luyện đề, đáp án câu X của mã đề Y |
 | `tai-lieu/00-chuong-trinh-day-hoc-txktke01.docx` | tai-lieu/00-chuong-trinh-day-hoc-txktke01.docx | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
+| `tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-3.pdf` | 125.3 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-4.pdf` | 125.4 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-5.pdf` | 125.5 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-6.pdf` | 125.6 | Tài liệu gốc |
 | `tai-lieu/00-de-cuong-chi-tiet-ktke1101-doi-chieu.pdf` | Đề cương chi tiết KTKE1101 — đối chiếu phạm vi, khác mã học phần | Tài liệu gốc |
 | `tai-lieu/00-de-thi-mau-tu-xa.pdf` | đề thi mẫu | Tài liệu gốc |
 | `tai-lieu/bai-1-tong-quan-ve-ke-toan.pdf` | Bài 1 — Tổng quan về kế toán | Tài liệu gốc |

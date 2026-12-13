@@ -1,6 +1,6 @@
 # Đề thi thật — Nguyên lý kế toán (TXKTKE01)
 
-> **Nguồn:** bản đáp án tham khảo của một trung tâm luyện thi cho 4 mã đề **125.3, 125.4, 125.5, 125.6**, kỳ thi hệ từ xa ngày **13/6/2026**. Bản này có ghi "tài liệu bản quyền" nên **không lưu file gốc vào repo**, chỉ chép nội dung đề (Phần II, III) vào [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md) và tự giải lại.
+> **Nguồn:** bản đáp án tham khảo của một trung tâm luyện thi cho 4 mã đề **125.3, 125.4, 125.5, 125.6**, kỳ thi hệ từ xa ngày **13/6/2026**. File gốc: [125.3](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-3.pdf), [125.4](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-4.pdf), [125.5](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-5.pdf), [125.6](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-6.pdf). Nội dung đề (Phần II, III) chép vào [ngan-hang-cau-hoi.md](ngan-hang-cau-hoi.md) và tự giải lại.
 > - Chưa có ảnh đề gốc và đáp án chính thức của trường. **Phần I (trắc nghiệm) chỉ có dãy chữ cái đáp án, không có nội dung câu hỏi**, nên chưa nạp được vào ngân hàng. Khi có ảnh đề, chép câu hỏi Phần I vào ngân hàng và đối chiếu với dãy đáp án dưới đây.
 > - Phần II, III: đáp án tự giải (câu 216–235 trong ngân hàng), đối chiếu khớp với đáp án tham khảo, trừ một chỗ ở bài tập mã 125.3 (⚠️ ghi ở câu 222).
 

@@ -56,7 +56,7 @@
 - [x] [Chương trình dạy học TXKTKE01 (CTDH)](tai-lieu/00-chuong-trinh-day-hoc-txktke01.docx)
 - [x] [Đề cương chi tiết KTKE1101 — đối chiếu phạm vi, khác mã học phần](tai-lieu/00-de-cuong-chi-tiet-ktke1101-doi-chieu.pdf)
 - [x] [Đề thi mẫu hệ từ xa (2 đề: trắc nghiệm + Đúng/Sai + bài tập)](tai-lieu/00-de-thi-mau-tu-xa.pdf)
-- [x] [Đề thi thật hệ từ xa 13/6/2026, 4 mã đề 125.3–125.6](de-thi-that.md) (chép từ bản đáp án tham khảo của một trung tâm, không lưu file gốc vì có ghi bản quyền; Phần I chưa có nội dung câu hỏi)
+- [x] [Đề thi thật hệ từ xa 13/6/2026, 4 mã đề 125.3–125.6](de-thi-that.md) (chép từ bản đáp án tham khảo của một trung tâm; file gốc: [125.3](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-3.pdf), [125.4](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-4.pdf), [125.5](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-5.pdf), [125.6](tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-6.pdf); Phần I chưa có nội dung câu hỏi)
 
 **Bài giảng**
 

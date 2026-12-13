@@ -89,6 +89,15 @@ Các diễn đàn của trường (elearning.neu.edu.vn) **không bật MathJax/
 
 **How to apply:** bám nội dung bài giảng trong repo (de-cuong.md, ngân hàng); nếu câu đã có trong ngân hàng thì nói số câu. Không tự thêm câu diễn đàn vào ngân hàng. Liên quan [Nạp câu hỏi từ hệ thống](#feedback-nap-cau-hoi).
 
+<a id="feedback-tai-lieu-mua"></a>
+### Tài liệu mua để làm phao
+
+Tài liệu ôn thi người dùng gửi (đề cương ôn thi sát đề, bản đáp án của trung tâm luyện thi...) là tài liệu họ **mua để làm phao mang vào phòng thi**. Không cần ghi chú hay né "bản quyền", không ghi "không rõ tác giả": lưu file gốc vào `tai-lieu/` và chép đầy đủ nội dung ra Markdown để ôn.
+
+**Why:** người dùng nói (13/12/2026): "bản quyền ko sao kệ ko cần ghi vào vì người ta bán cho tôi để làm phao đó. tôi muốn ôn tập".
+
+**How to apply:** lưu PDF vào repo và chép toàn văn (bảng, công thức LaTeX) vào file .md của môn (vd `de-cuong-sat-de.md`), không chỉ làm mục lục. Câu hỏi trong tài liệu vẫn không nạp vào `ngan-hang-cau-hoi.md` (chỉ câu hệ thống/đề thật).
+
 ## Ghi chú riêng từng môn
 
 ### Nguyên lý kế toán — môn mới
@@ -108,7 +117,7 @@ Môn `mon-hoc/txktke01-nguyen-ly-ke-toan/` (học kỳ `15/11`, xem [Mã học k
 
 **Các dạng "trùng giả" khác đã gặp khi nạp đợt ôn tập tổng hợp 90 câu có đáp án hệ thống (2026-12-03), ngoài bug trên:** (1) phương án bị cắt cụt do copy từ trang web (thiếu dấu ")" đóng ngoặc ở cuối) — câu "An Khánh mua 20 chiếc xe máy" trùng câu 34 nhưng phương án mới thiếu ")" nên lệch text; (2) đề có list gạch đầu dòng khi tôi chuyển từ bảng dữ liệu sang text một dòng — câu "Hàng hoá tháng 7/2013" trùng câu 45 nhưng tôi giữ dấu "-" đầu dòng nên lệch text. **How to apply:** không chỉ multi-line Nợ/Có mà MỌI câu nghi trùng (đề giống, chỉ số liệu/câu hỏi cuối khác chút) nên `grep` một đoạn đặc trưng của đề (vài từ đầu, hoặc số liệu đặc trưng) trong `ngan-hang-cau-hoi.md` trước khi tin `--dry-run` báo "Mới". Ngược lại, khi đề hoặc phương án **thật sự khác chữ** dù cùng tình huống/đáp án (vd: "TK TSCĐ" viết tắt vs "TK Tài sản cố định" viết đầy đủ, hỏi "định khoản nào đúng" vs "nghiệp vụ này được ghi"), vẫn tính là câu mới theo đúng quy ước repo (so khớp text chặt, không suy luận ngữ nghĩa).
 
-**Đề thi thật 13/6/2026 (thêm 2026-12-12):** người dùng gửi bản đáp án của một trung tâm (ghi "tài liệu bản quyền", không lưu file vào repo) cho 4 mã 125.3–125.6. Cấu trúc: Phần I 10 câu TN 2đ (chỉ có dãy đáp án, chưa có câu hỏi, chưa nạp), Phần II 6 Đúng/Sai 3đ, Phần III bài tập 5đ (bảng số dư thiếu X, ghi bổ sung nghiệp vụ bỏ sót, lập BCĐKT). Đã nạp câu 216–235 (ngân hàng còn 235 câu), file `de-thi-that.md`. Câu 222 (mã 125.3) tự giải khác đáp án trung tâm: cước "trả hộ người bán" ghi giảm nợ người bán (không cộng giá gốc) và khấu trừ thuế GTGT cuối kỳ. **How to apply:** khi người dùng gửi ảnh đề gốc, chép câu hỏi Phần I và đối chiếu dãy đáp án trong de-thi-that.md.
+**Đề thi thật 13/6/2026 (thêm 2026-12-12):** người dùng gửi bản đáp án của một trung tâm (file gốc lưu ở `tai-lieu/00-dap-an-de-thi-that-2026-06-13-ma-125-N.pdf`) cho 4 mã 125.3–125.6. Cấu trúc: Phần I 10 câu TN 2đ (chỉ có dãy đáp án, chưa có câu hỏi, chưa nạp), Phần II 6 Đúng/Sai 3đ, Phần III bài tập 5đ (bảng số dư thiếu X, ghi bổ sung nghiệp vụ bỏ sót, lập BCĐKT). Đã nạp câu 216–235 (ngân hàng còn 235 câu), file `de-thi-that.md`. Câu 222 (mã 125.3) tự giải khác đáp án trung tâm: cước "trả hộ người bán" ghi giảm nợ người bán (không cộng giá gốc) và khấu trừ thuế GTGT cuối kỳ. **How to apply:** khi người dùng gửi ảnh đề gốc, chép câu hỏi Phần I và đối chiếu dãy đáp án trong de-thi-that.md.
 
 ### Khoa học dữ liệu — môn mới
 
