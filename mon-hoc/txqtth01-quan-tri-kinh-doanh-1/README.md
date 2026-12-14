@@ -16,7 +16,7 @@
 | Học kỳ | 06/09 |
 | Khoa | Khoa Quản trị kinh doanh. Trưởng khoa: PGS.TS Hà Sơn Tùng |
 | Giảng viên (đề cương 2025, theo phân công) | GS.TS Nguyễn Thành Độ, PGS.TS Nguyễn Ngọc Huyền, PGS.TS Trần Việt Lâm, TS. Nguyễn Thu Thuỷ, TS. Ngô Thị Việt Nga, TS. Hà Ngọc Thắng, PGS.TS Dương Công Doanh, PGS.TS Nguyễn Thị Phương Linh, TS. Nguyễn Thị Phương Lan, TS. Phan Thị Thanh Hoa, TS. Phạm Hương Thảo, TS. Nguyễn Thị Hồng Thắm, TS. Vũ Anh Trọng, TS. Vũ Trọng Nghĩa, TS. Nguyễn Thị Liên Hương, ThS. Phạm Thanh Vân, ThS. Đỗ Ngọc Điệp, ThS. Trần Nhật Minh |
-| Hình thức thi cuối kỳ | Thi trên giấy, **90 phút**, trắc nghiệm kết hợp tự luận. **5 câu Đúng/Sai có giải thích (5 điểm) + 2 câu trắc nghiệm 4 phương án (2 điểm) + 1 câu tự luận (3 điểm)**. Đề thi thử khớp cấu trúc này, câu tự luận là bài tập tính chỉ tiêu hiệu quả |
+| Hình thức thi cuối kỳ | Thi trên giấy, **90 phút**, trắc nghiệm kết hợp tự luận. **5 câu Đúng/Sai có giải thích (5 điểm) + 2 câu trắc nghiệm 4 phương án (2 điểm) + 1 câu tự luận (3 điểm)**. Đề thi thử ([giải đề](de-thi-mau.md)) khớp cấu trúc này, câu tự luận là bài tập tính chỉ tiêu hiệu quả |
 
 ## Cách tính điểm
 
@@ -86,6 +86,7 @@
 
 ## Đề cương và câu hỏi
 
+- [Đề thi thử đã giải](de-thi-mau.md): 2 đề có đáp án, bài làm mẫu từng câu như đi thi (Đúng/Sai giải thích ngắn, trắc nghiệm, bài tập tính hiệu quả). **Dùng để luyện đề bấm giờ 90 phút**.
 - [Ngân hàng câu hỏi theo chủ đề](ngan-hang-theo-chu-de.md): 245 câu (74 câu đề thi thử, câu ôn tập, bài tập trong bài giảng; 171 câu trắc nghiệm hệ thống) gom theo 6 bài, mỗi chủ đề có dòng 🔑 Ghi nhớ. **Dùng file này để học thuộc**.
 - [Ngân hàng câu hỏi](ngan-hang-cau-hoi.md): cùng 245 câu, xếp theo nguồn. Câu 1–20 là đề thi thử, câu 75 trở đi là trắc nghiệm hệ thống.
 - [Đề cương theo bài](de-cuong.md)

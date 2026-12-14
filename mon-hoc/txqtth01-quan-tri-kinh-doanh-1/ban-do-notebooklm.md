@@ -14,7 +14,7 @@
 |---|---|
 | Mã học phần | **TXQTTH01** (CTDH, hệ từ xa). Đề cương chi tiết ghi **QTTH1102** |
 | Học kỳ | 06/09 |
-| Hình thức thi cuối kỳ | Thi trên giấy, **90 phút**, trắc nghiệm kết hợp tự luận. **5 câu Đúng/Sai có giải thích (5 điểm) + 2 câu trắc nghiệm 4 phương án (2 điểm) + 1 câu tự luận (3 điểm)**. Đề thi thử khớp cấu trúc này, câu tự luận là bài tập tính chỉ tiêu hiệu quả |
+| Hình thức thi cuối kỳ | Thi trên giấy, **90 phút**, trắc nghiệm kết hợp tự luận. **5 câu Đúng/Sai có giải thích (5 điểm) + 2 câu trắc nghiệm 4 phương án (2 điểm) + 1 câu tự luận (3 điểm)**. Đề thi thử (giải đề) khớp cấu trúc này, câu tự luận là bài tập tính chỉ tiêu hiệu quả |
 | Tổng số câu trong ngân hàng | **245** |
 
 ## 1. Nguồn tải lên NotebookLM
@@ -29,6 +29,7 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `de-cuong.md` | Tóm tắt kiến thức theo bài, mức ⭐, mục 🎯 Đề hỏi gì | Giải thích kiến thức, vì sao đáp án đúng |
 | `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
+| `de-thi-mau.md` | Giải đề thi mẫu: từng đề theo đúng thứ tự câu, kèm bài làm mẫu | Luyện đề mẫu, đáp án câu X của đề mẫu Y |
 | `tai-lieu/.gitkeep` | .gitkeep | Tài liệu gốc |
 | `tai-lieu/00-chuong-trinh-day-hoc.docx` | Chương trình dạy học | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf` | Đề cương chi tiết học phần | Tài liệu gốc |
