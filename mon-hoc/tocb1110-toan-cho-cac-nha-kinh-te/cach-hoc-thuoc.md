@@ -1,6 +1,6 @@
 # Cách học thuộc — Toán cho các nhà kinh tế
 
-> **Mục tiêu: tự giải lại được hết 318 bài** trong [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md) mà không nhìn lời giải. Đề thi giấy 60 phút: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Tự luận là bài tính: phải **viết đủ công thức, các bước và kết luận**.
+> **Mục tiêu: tự giải lại được hết 327 bài** trong [ngan-hang-theo-chu-de.md](ngan-hang-theo-chu-de.md) mà không nhìn lời giải. Đề thi giấy 60 phút: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Tự luận là bài tính: phải **viết đủ công thức, các bước và kết luận**.
 > Kiến thức nền: [de-cuong.md](de-cuong.md). Số viết theo kiểu bài giảng: dấu chấm thập phân, dấu phẩy phân cách nghìn.
 
 ## Mục lục
@@ -21,6 +21,8 @@
 | Tự luận | 3 câu × 2 = 6đ | Bài tính có ứng dụng kinh tế | Ví dụ bài giảng (ngân hàng câu hỏi), nhất là Lecture 4 và 9 (Vận dụng) |
 
 Ma trận đề: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Vận dụng = **Bài 4–5** (ứng dụng đạo hàm) và **Bài 11–12** (cực trị hàm nhiều biến), cộng câu tổng hợp (tối ưu kinh tế, ứng dụng tích phân, hàng hoá bổ sung/thay thế). **Đề thật 29/11/2026** (2 mã đề, [giải đề](de-thi-that.md)) đúng cấu trúc 8 TN + 3 TL. Trắc nghiệm: giá trị hàm lợi ích Cobb-Douglas, tìm tham số để có điểm dừng, đạo hàm riêng tại điểm, hàm hợp f(g(x)), sản phẩm cận biên MPL của Q = k√L, đạo hàm e^(kx)(x − c) tại 0, khoảng giảm của parabol, tìm cận a của ∫(−3/x²). Tự luận: **khoảng tăng giảm và cực trị của y = (ax+b)^m(cx+d)^n** (đặt nhân tử chung, chú ý nghiệm kép không phải cực trị), **tích phân từng phần ∫₀¹(ax+b)e^(kx)dx**, **cực trị hàm hai biến bậc hai** (điểm dừng + D). Hai mã đề cùng dạng, chỉ đổi số.
+
+**Đề thật 12/12/2026, ca 1** (mã 26723, khác đề cùng mã ngày 29/11): lặp nguyên 2 câu của mã 26724 ngày 29/11 (MPL của Q = 48√L tại L = 144; khảo sát y = (2x − 1)²(1 − 3x)³), các câu còn lại **cùng dạng, chỉ đổi số**; tự luận câu 3 đổi từ cực trị tự do sang **Lagrange tối đa hoá lợi ích** (U = 80x^0.25·y^0.75, ngân sách 320). ⇒ Luyện hết các mã đề thật trong [de-thi-that.md](de-thi-that.md) là trúng gần hết đề.
 
 **Ưu tiên học:**
 1. **Tối ưu một biến (Bài 4–5):** cực trị, lợi nhuận tối đa (R' = C'), chi phí bình quân tối thiểu (A = C'), độ co giãn của cầu và doanh thu.

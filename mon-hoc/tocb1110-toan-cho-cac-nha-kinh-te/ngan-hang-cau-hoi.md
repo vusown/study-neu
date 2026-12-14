@@ -4488,7 +4488,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 2. **Kết quả: x² − 5x + 5.**
 > 3. ⚡ Lỗi hay gặp: −3(x − 1) thành −3x − 3 (sai dấu), hoặc chọn A là chính f(x).
 
-**Câu 310.** Cho hàm sản xuất ngắn hạn Q = 48√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 144 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26724 câu 5)_
+**Câu 310.** Cho hàm sản xuất ngắn hạn Q = 48√L. Giá trị sản phẩm hiện vật cận biên của lao động tại mức sử dụng L = 144 (đơn vị lao động) là: _(Đề thi 29/11/2026 — mã 26724 câu 5; đề thi 12/12/2026 — mã 26723 câu 5)_
 
 - A. 1.5
 - B. 2.5
@@ -4525,7 +4525,7 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > 3. **Kết quả: (−2, −1).**
 > 4. ⚡ Lỗi hay gặp: chọn khoảng chứa đỉnh x = 2 như (1, 3) vì thấy "gần đỉnh".
 
-**Câu 314.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1)_
+**Câu 314.** Xác định khoảng tăng, giảm và tìm cực trị của hàm số: y = (2x − 1)²(1 − 3x)³ _(Đề thi 29/11/2026 — mã 26724 tự luận câu 1; đề thi 12/12/2026 — mã 26723 tự luận câu 1)_
 
 > ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
 > - **Tập xác định:** ℝ.
@@ -4590,3 +4590,113 @@ thì giá trị của k là _(Hệ thống — LTTN tổng hợp lần 2)_
 > - **Phần thứ hai:** (1/2)·[(1/2)e^(2x)]₀¹ = (1/4)(e² − 1).
 > - **Kết quả:** I = −e² + 3/2 − (1/4)e² + 1/4 = **(7 − 5e²)/4 ≈ −7.486**.
 > - ⚡ **Lỗi hay gặp:** sai dấu tại cận dưới (u(0) = −3 nên trừ đi −3/2 thành +3/2).
+
+## Đề thi thật 12/12/2026 — Mã đề 26723 (câu mới)
+
+> Nguồn: [ảnh mã đề 26723 ngày 12/12/2026](tai-lieu/00-de-thi-that-2026-12-12-ma-26723.pdf), ca 1, 60 phút: 8 câu trắc nghiệm × 0.5đ + 3 câu tự luận × 2đ. **Khác đề cùng mã 26723 ngày 29/11/2026.** Trắc nghiệm câu 5 trùng câu 310, tự luận câu 1 trùng câu 314, không chép lại. Lời giải do repo tự giải, khớp toàn bộ với [đáp án tham khảo của trung tâm luyện thi](tai-lieu/00-dap-an-de-thi-that-2026-12-12-ma-26723.pdf) (không phải đáp án chính thức của trường). Bài làm mẫu kiểu đi thi: [de-thi-that.md](de-thi-that.md).
+
+**Câu 319.** Giả sử hàm lợi ích của người tiêu dùng khi mua x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U = x^(1/2)y^(2/3). Giá trị lợi ích của giỏ hàng hóa (x = 64, y = 27) là: _(Đề thi 12/12/2026 — mã 26723 câu 1)_
+
+- A. 16
+- B. 95
+- **C. 72** ✅
+- D. 64
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. U = 64^(1/2)·27^(2/3) = 8·9 = **72**.
+> 2. ⚡ Lỗi hay gặp: đảo số mũ (64^(2/3)·27^(1/2) không ra số nguyên) hoặc lấy 64 + 27 rồi chọn 95.
+
+**Câu 320.** Hàm số f(x,y) = x² + 3y² + 2xy + ax − 2y + 6 có điểm dừng M(−2, 1) khi a có giá trị là: _(Đề thi 12/12/2026 — mã 26723 câu 2)_
+
+- A. −2
+- B. −5
+- C. 5
+- **D. 2** ✅
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f_x = 2x + 2y + a; tại M(−2, 1): −4 + 2 + a = 0 ⇒ **a = 2**.
+> 2. Kiểm tra f_y = 6y + 2x − 2 = 6 − 4 − 2 = 0 ✓.
+> 3. ⚡ Lỗi hay gặp: thay nhầm x = 2 (ra a = −6, không có) hoặc sai dấu ra −2.
+
+**Câu 321.** Cho hàm số f(x,y) = 2x^0.6·y^0.4 − 2x. Giá trị đạo hàm riêng f'_x(2, 2) bằng: _(Đề thi 12/12/2026 — mã 26723 câu 3)_
+
+- **A. −0.8** ✅
+- B. 1.6
+- C. −0.4
+- D. 1.2
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f_x = 2·0.6·x^(−0.4)·y^0.4 − 2 = 1.2·(y/x)^0.4 − 2.
+> 2. Tại (2, 2): f_x = 1.2 − 2 = **−0.8**.
+> 3. ⚡ Lỗi hay gặp: quên đạo hàm của −2x (chọn nhầm 1.2).
+
+**Câu 322.** Cho f(x) = x² − 3x + 2 và g(x) = x − 1. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 12/12/2026 — mã 26723 câu 4)_
+
+- A. x² − 3x + 1
+- B. x² + x
+- **C. x² − 5x + 6** ✅
+- D. x² − 7x + 12
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f(x − 1) = (x − 1)² − 3(x − 1) + 2 = x² − 2x + 1 − 3x + 3 + 2.
+> 2. **Kết quả: x² − 5x + 6.**
+> 3. ⚡ Lỗi hay gặp: nhầm với câu 8 cùng đề (g(x) = x − 2 ra x² − 7x + 12).
+
+**Câu 323.** Giá trị đạo hàm của hàm số f(x) = e^(−2x)(x + 3) tại x = 0 là: _(Đề thi 12/12/2026 — mã 26723 câu 6)_
+
+- A. 5
+- B. −7
+- C. 7
+- **D. −5** ✅
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f'(x) = −2e^(−2x)(x + 3) + e^(−2x) = e^(−2x)(−2x − 5).
+> 2. Tại x = 0: f'(0) = **−5**.
+> 3. ⚡ Lỗi hay gặp: quên dấu trừ của số mũ −2x (ra 7).
+
+**Câu 324.** Hàm số f(x) = 3x² − 8x + 4 đơn điệu giảm trên khoảng: _(Đề thi 12/12/2026 — mã 26723 câu 7)_
+
+- A. (−∞, 4)
+- B. (1, 3)
+- C. (−1, 3)
+- **D. (−5, −2)** ✅
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f'(x) = 6x − 8 < 0 ⟺ x < 4/3: hàm giảm trên (−∞, 4/3).
+> 2. Chỉ khoảng (−5, −2) nằm trọn trong (−∞, 4/3). Các khoảng còn lại đều chứa điểm x > 4/3.
+> 3. **Kết quả: (−5, −2).**
+> 4. ⚡ Lỗi hay gặp: chọn (−∞, 4) vì nhầm nghiệm f'(x) = 0.
+
+**Câu 325.** Cho f(x) = x² − 3x + 2 và g(x) = x − 2. Khi đó, biểu thức của f(g(x)) là: _(Đề thi 12/12/2026 — mã 26723 câu 8)_
+
+- A. x² − 5x + 6
+- B. x² + x
+- **C. x² − 7x + 12** ✅
+- D. x² − 3x + 1
+
+> 💡 ✅ Khớp đáp án tham khảo của trung tâm luyện thi (không phải đáp án chính thức của trường). **Cách tính:**
+> 1. f(x − 2) = (x − 2)² − 3(x − 2) + 2 = x² − 4x + 4 − 3x + 6 + 2.
+> 2. **Kết quả: x² − 7x + 12.**
+> 3. ⚡ Lỗi hay gặp: nhầm với câu 4 cùng đề (g(x) = x − 1 ra x² − 5x + 6).
+
+**Câu 326.** Tìm tích phân: I = ∫₀¹ (1 − x)e^(−2x) dx _(Đề thi 12/12/2026 — mã 26723 tự luận câu 2)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Phương pháp:** tích phân từng phần, u = 1 − x ⇒ du = −dx; dv = e^(−2x)dx ⇒ v = −(1/2)e^(−2x).
+> - **Công thức:** I = [−(1/2)(1 − x)e^(−2x)]₀¹ − (1/2)∫₀¹ e^(−2x) dx.
+> - **Phần thứ nhất:** tại x = 1 bằng 0; tại x = 0 bằng −1/2 ⇒ 0 − (−1/2) = 1/2.
+> - **Phần thứ hai:** ∫₀¹ e^(−2x) dx = [−(1/2)e^(−2x)]₀¹ = (1 − e^(−2))/2.
+> - **Kết quả:** I = 1/2 − (1/4)(1 − e^(−2)) = **(1 + e^(−2))/4 ≈ 0.2838**.
+> - ⚡ **Lỗi hay gặp:** v = −(1/2)e^(−2x) (quên dấu trừ); −∫v du = −∫(−1/2)e^(−2x)(−dx) mang dấu trừ.
+
+**Câu 327.** Một người tiêu dùng chi 320 USD cho hai loại hàng hóa, hàng hóa thứ nhất có giá 2 USD mỗi đơn vị và hàng hóa thứ hai có giá 5 USD mỗi đơn vị. Giả sử rằng, lợi ích mà người đó thu được từ việc có x đơn vị hàng hóa thứ nhất và y đơn vị hàng hóa thứ hai là U(x, y) = 80x^0.25·y^0.75. Người đó nên mua bao nhiêu đơn vị mỗi loại hàng hóa để thu được lợi ích tối đa? Lợi ích tối đa khi đó là bao nhiêu? _(Đề thi 12/12/2026 — mã 26723 tự luận câu 3)_
+
+> ✅ **Lời giải (khớp đáp án tham khảo của trung tâm luyện thi, không phải đáp án chính thức của trường):**
+> - **Bài toán:** cực đại U = 80x^0.25·y^0.75 với ràng buộc 2x + 5y = 320 (x, y > 0).
+> - **Hàm Lagrange:** L = 80x^0.25·y^0.75 + λ(320 − 2x − 5y).
+> - **Điểm dừng:** L_x = 20x^(−0.75)y^0.75 − 2λ = 0 (1); L_y = 60x^0.25·y^(−0.25) − 5λ = 0 (2); 2x + 5y = 320 (3).
+> - **Chia (1) cho (2):** 20y/(60x) = 2/5 ⇒ y = 6x/5. Thay vào (3): 2x + 6x = 320 ⇒ **x = 40, y = 48**; λ ≈ 11.4653.
+> - **Điều kiện đủ:** L_xx ≈ −0.4299, L_xy ≈ 0.3583, L_yy ≈ −0.2986; định thức Hessian viền |H̄| ≈ 19.11 > 0 ⇒ **cực đại có điều kiện**.
+> - **Lợi ích tối đa:** U = 80·40^0.25·48^0.75 ≈ **3,668.9**.
+> - Kiểm tra nhanh (Cobb-Douglas): x = 0.25·320/2 = 40, y = 0.75·320/5 = 48 ✓.
+> - ⚡ **Lỗi hay gặp:** chia nhầm (1) cho (2) ra y = 2x/15; quên kiểm tra điều kiện đủ.

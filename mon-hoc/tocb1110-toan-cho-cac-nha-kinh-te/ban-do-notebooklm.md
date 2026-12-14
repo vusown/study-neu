@@ -14,8 +14,8 @@
 |---|---|
 | Mã học phần | **TOCB1110** (đề cương). Mã hệ từ xa (TX…) **cần xác minh** |
 | Học kỳ | 06/09 |
-| Hình thức thi cuối kỳ | Thi viết trên giấy, **60 phút**, trắc nghiệm kết hợp tự luận: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Đề thật 29/11/2026 đúng cấu trúc này (giải đề) |
-| Tổng số câu trong ngân hàng | **318** |
+| Hình thức thi cuối kỳ | Thi viết trên giấy, **60 phút**, trắc nghiệm kết hợp tự luận: **8 câu trắc nghiệm × 0,5đ + 3 câu tự luận × 2đ**. Đề thật 29/11/2026 và 12/12/2026 đúng cấu trúc này (giải đề) |
+| Tổng số câu trong ngân hàng | **327** |
 
 ## 1. Nguồn tải lên NotebookLM
 
@@ -24,8 +24,8 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | File | Nội dung | Dùng khi hỏi |
 |---|---|---|
 | `ban-do-notebooklm.md` | Bản đồ này | Câu hỏi nằm ở đâu, chủ đề nào có câu nào |
-| `ngan-hang-theo-chu-de.md` | 318 câu gom theo bài, chủ đề, mỗi chủ đề có dòng 🔑 Ghi nhớ | Học thuộc, ôn theo chủ đề, tạo quiz |
-| `ngan-hang-cau-hoi.md` | Cùng 318 câu, xếp theo nguồn (đề thi, lần làm hệ thống) | Tra số câu gốc, nguồn của câu |
+| `ngan-hang-theo-chu-de.md` | 327 câu gom theo bài, chủ đề, mỗi chủ đề có dòng 🔑 Ghi nhớ | Học thuộc, ôn theo chủ đề, tạo quiz |
+| `ngan-hang-cau-hoi.md` | Cùng 327 câu, xếp theo nguồn (đề thi, lần làm hệ thống) | Tra số câu gốc, nguồn của câu |
 | `de-cuong.md` | Tóm tắt kiến thức theo bài, mức ⭐, mục 🎯 Đề hỏi gì | Giải thích kiến thức, vì sao đáp án đúng |
 | `cach-hoc-thuoc.md` | Đề ra gì, bảng thuộc lòng, bẫy, cặp dễ nhầm, lịch học | Mẹo nhớ, bẫy đề, kế hoạch ôn |
 | `README.md` | Thông tin môn, cách tính điểm, lịch học | Điểm, điều kiện thi, hình thức thi |
@@ -33,12 +33,14 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26723 | Tài liệu gốc |
 | `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26724 | Tài liệu gốc |
 | `tai-lieu/00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf` | Đáp án tham khảo đề 29/11/2026 — mã 26725 | Tài liệu gốc |
+| `tai-lieu/00-dap-an-de-thi-that-2026-12-12-ma-26723.pdf` | Đáp án tham khảo đề 12/12/2026 — mã 26723 | Tài liệu gốc |
 | `tai-lieu/00-de-cuong-chi-tiet-hoc-phan.pdf` | Đề cương chi tiết học phần | Tài liệu gốc |
 | `tai-lieu/00-de-mau-1-tu-xa.docx` | Đề mẫu 1 — Từ xa | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-mau-2-tu-xa.docx` | Đề mẫu 2 — Từ xa | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-mau-3-tu-xa.docx` | Đề mẫu 3 — Từ xa | Tài liệu gốc. Nếu NotebookLM không nhận .docx thì mở bằng Google Docs rồi thêm từ Drive |
 | `tai-lieu/00-de-thi-that-2026-11-29-ma-26723.pdf` | Đề thi thật 29/11/2026 — mã 26723 | Tài liệu gốc |
 | `tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf` | Đề thi thật 29/11/2026 — mã 26724 | Tài liệu gốc |
+| `tai-lieu/00-de-thi-that-2026-12-12-ma-26723.pdf` | Đề thi thật 12/12/2026, ca 1 — mã 26723 | Tài liệu gốc |
 | `tai-lieu/00-gioi-thieu-chuong-trinh.pdf` | Bài 0 — Giới thiệu chương trình | Tài liệu gốc |
 | `tai-lieu/bai-1-ham-so-va-gioi-han.pdf` | Bài 1 — Hàm số và giới hạn | Tài liệu gốc |
 | `tai-lieu/bai-10-ham-so-nhieu-bien-va-dao-ham-rieng.pdf` | Bài 10 — Hàm số nhiều biến và đạo hàm riêng | Tài liệu gốc |
@@ -137,26 +139,27 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | Đề thi thật 29/11/2026 — Mã đề 26723 | 296–313 | 12 |
 | Đề thi thật 29/11/2026 — Mã đề 26724 (câu mới) | 307–316 | 9 |
 | Đề thi thật 29/11/2026 — Mã đề 26725 (tự luận, câu mới) | 317–318 | 2 |
+| Đề thi thật 12/12/2026 — Mã đề 26723 (câu mới) | 319–327 | 9 |
 
 ## 4. Bản đồ chủ đề
 
 Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu gốc** dùng để tìm câu trong `ngan-hang-cau-hoi.md`; tìm một số câu trong cột này để biết câu đó thuộc chủ đề nào.
 
-### Bài 1 — Hàm số và giới hạn (26 câu)
+### Bài 1 — Hàm số và giới hạn (28 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 1.1 | Tập xác định, giá trị của hàm và hàm hợp | 7 | 1–2, 4, 109, 111, 299, 309 | 1–2, 4, 109, 111, 299, 309 | Tập xác định · Giá trị f(a) · từng chỗ · Hàm nhiều công thức · Hàm hợp f[g(x)] · toàn bộ · 1/7/2007 |
+| 1.1 | Tập xác định, giá trị của hàm và hàm hợp | 9 | 1–2, 4, 109, 111, 299, 309, 322, 325 | 1–2, 4, 109, 111, 299, 309, 322, 325 | Tập xác định · Giá trị f(a) · từng chỗ · Hàm nhiều công thức · Hàm hợp f[g(x)] · toàn bộ · 1/7/2007 |
 | 1.2 | Hàm doanh thu, chi phí, lợi nhuận và lập mô hình | 6 | 3, 5, 118–119, 121, 180 | 3, 5, 118–119, 121, 180 | R(x) = x·p(x) · P(x) = R(x) − C(x) · AC(x) = C(x)/x · P(x) > 0 · giữa hai nghiệm · x = −b/(2a) · đô la/máy · x = 4 |
 | 1.3 | Cân bằng thị trường và phân tích hòa vốn | 5 | 6–7, 117, 120, 237 | 6–7, 117, 120, 237 | Cân bằng · S(x) = D(x) · pₑ = S(xₑ) = D(xₑ) · dư thừa · thiếu hụt · Hòa vốn · R(x) = C(x) · P(x₀) = R(x₀) − C(x₀) |
 | 1.4 | Giới hạn của hàm số | 8 | 8–9, 107–108, 110, 173, 270, 294 | 8–9, 107–108, 110, 173, 270, 294 | lim_{x→c} P(x) = P(c) · lim_{x→c} P(x)/Q(x) = P(c)/Q(c) nếu Q(c) ≠ 0 · lim_{x→±∞} A/xᵏ = 0 · giá trị dài hạn (tồn dư) · t = 0 · C(5) − C(4) |
 
-### Bài 2 — Đạo hàm và vi phân của hàm số (Phần 1) (28 câu)
+### Bài 2 — Đạo hàm và vi phân của hàm số (Phần 1) (29 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
 | 2.1 | Đạo hàm theo định nghĩa, tốc độ thay đổi và tốc độ thay đổi phần trăm | 8 | 10, 12–13, 116, 125, 245, 279, 285 | 10, 12–13, 116, 125, 245, 279, 285 | f'(x) = lim_{h→0} [f(x + h) − f(x)]/h · tốc độ thay đổi · f'(c) > 0 tăng, f'(c) < 0 giảm · Thay đổi thực tế · f(k + 1) − f(k) · Tốc độ thay đổi phần trăm = 100·Q'/Q |
-| 2.2 | Quy tắc lũy thừa, tổng, tích, thương | 8 | 11, 14–15, 112–113, 122, 301, 311 | 11, 14–15, 112–113, 122, 301, 311 | (xⁿ)' = n·xⁿ⁻¹ · Tích (f·g)' = f'·g + f·g' · Thương (f/g)' = (f'·g − f·g')/g² |
+| 2.2 | Quy tắc lũy thừa, tổng, tích, thương | 9 | 11, 14–15, 112–113, 122, 301, 311, 323 | 11, 14–15, 112–113, 122, 301, 311, 323 | (xⁿ)' = n·xⁿ⁻¹ · Tích (f·g)' = f'·g + f·g' · Thương (f/g)' = (f'·g − f·g')/g² |
 | 2.3 | Đạo hàm của hàm hợp | 6 | 16–17, 114–115, 126, 283 | 16–17, 114–115, 126, 283 | dy/dx = (dy/du)·(du/dx) = f'[g(x)]·g'(x) · thay u trở lại theo x · dC/dt = (dC/dx)·(dx/dt) · cả x(t₀) và t₀ |
 | 2.4 | Đạo hàm cấp cao | 6 | 18–19, 123–124, 166, 260 | 18–19, 123–124, 166, 260 | f''(x) = (f'(x))' · Q'(t) = tốc độ sản xuất · Q''(t) = tốc độ thay đổi của tốc độ sản xuất · t = 3 · tốc độ sản xuất đang giảm |
 
@@ -169,11 +172,11 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 | 3.3 | Đạo hàm của hàm ẩn và ứng dụng | 7 | 26–28, 132, 134–135, 174 | 26–28, 132, 134–135, 174 | coi y là hàm của x · độ dốc tiếp tuyến · Δy ≈ dy/dx |
 | 3.4 | Các tốc độ liên quan | 5 | 29–31, 136, 171 | 29–31, 136, 171 | đạo hàm hai vế theo t · sau |
 
-### Bài 4 — Một số ứng dụng của đạo hàm (Phần 1) (30 câu)
+### Bài 4 — Một số ứng dụng của đạo hàm (Phần 1) (31 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 4.1 | Khoảng tăng, giảm của hàm số | 8 | 32, 147, 167, 178, 239, 289, 302, 312 | 32, 167, 178, 239, 289, 302, 312 | tăng · giảm · quy tắc thương · hệ thống chốt đáp án là khoảng hẹp hơn (1; 9/2) |
+| 4.1 | Khoảng tăng, giảm của hàm số | 9 | 32, 147, 167, 178, 239, 289, 302, 312, 324 | 32, 167, 178, 239, 289, 302, 312, 324 | tăng · giảm · quy tắc thương · hệ thống chốt đáp án là khoảng hẹp hơn (1; 9/2) |
 | 4.2 | Cực trị tương đối: kiểm tra bằng đạo hàm cấp một và bài toán ứng dụng | 13 | 33–34, 137, 139, 148–149, 163, 175, 247, 255, 304, 314, 317 | 33–34, 137, 148–149, 163, 175, 247, 255, 304, 314, 317 | Số tới hạn · điểm tới hạn · cực đại · cực tiểu · 2 cực trị tương đối · không đổi dấu |
 | 4.3 | Tính lõm và điểm uốn | 8 | 35–36, 138, 140–141, 150, 186–187 | 35–36, 138, 140–141, 186–187 | hướng lên · hướng xuống · điểm uốn · đổi dấu · 0 điểm uốn |
 | 4.4 | Kiểm tra cực trị bằng đạo hàm cấp hai | 1 | 37 | 37 | cực tiểu · cực đại · chưa kết luận |
@@ -206,11 +209,11 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 | 7.3 | Giá trị tương lai và giá trị hiện tại của dòng thu nhập | 5 | 61–62, 220, 265, 280 | 61–62, 220, 265, 280 | FV = ∫₀ᵀ f(t) e^{r(T − t)} dt · PV = ∫₀ᵀ f(t) e^{−rt} dt · giá trị ròng = PV − chi phí ban đầu · 2,602.66 đô la · 5,274.39 · 5,695.94 · hằng số · $4,424 |
 | 7.4 | Mức sẵn lòng chi tiêu, thặng dư tiêu dùng và thặng dư sản xuất | 8 | 63–64, 190, 196, 207, 221, 249, 257 | 63–64, 190, 196, 207, 221, 249, 257 | WS = ∫₀^{q₀} D(q) dq · CS = ∫₀^{q₀} D(q) dq − p₀q₀ · PS = p₀q₀ − ∫₀^{q₀} S(q) dq · 660 đô la · 66.67 · 183.33 |
 
-### Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1) (9 câu)
+### Bài 8 — Một số chủ đề tích phân chọn lọc (Phần 1) (10 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 8.1 | Tích phân từng phần: bất định, xác định và diện tích | 6 | 65–67, 305, 315, 318 | 65–67, 305, 315, 318 | ∫ u dv = uv − ∫ v du · ∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du · ln x · + C · (1/3)x³ ln x − (1/9)x³ + C · (7e³ − 1)/9 · A = 1 |
+| 8.1 | Tích phân từng phần: bất định, xác định và diện tích | 7 | 65–67, 305, 315, 318, 326 | 65–67, 305, 315, 318, 326 | ∫ u dv = uv − ∫ v du · ∫ₐᵇ u dv = uv|ₐᵇ − ∫ₐᵇ v du · ln x · + C · (1/3)x³ ln x − (1/9)x³ + C · (7e³ − 1)/9 · A = 1 |
 | 8.2 | Ứng dụng tích phân từng phần: giá trị tương lai của dòng thu nhập | 1 | 68 | 68 | FV = ∫₀ᵀ f(t)e^{r(T − t)} dt · u = f(t) · dv = e^{r(T − t)} dt · v = e^{r(T − t)}/(−r) · −25 · 17,274.04 · $17,274 |
 | 8.3 | Bảng tích phân và phương trình logistic | 2 | 69–70 | 69–70 | Công thức 16 · Công thức 6 · Phương trình logistic dQ/dt = kQ(M − Q) · a = √2 · (1/3)(1/(2√2)) ln|(√2 + x)/(√2 − x)| + C · N(t) = 26e^{0.65t}/(12 + e^{0.65t}) |
 
@@ -222,30 +225,30 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 | 9.2 | Tích phân suy rộng: hội tụ hay phân kỳ | 9 | 74–77, 183, 209, 229, 274, 295 | 74–77, 183, 209, 229, 274, 295 | hội tụ · phân kỳ · lim_{N→+∞} Nᵖe^{−kN} = 0 · cả hai · 1/4 · 3/4 |
 | 9.3 | Ứng dụng tích phân suy rộng: tỷ lệ thiết bị tồn tại | 2 | 78, 286 | 78, 286 | e^{−0.008t} · 1 − e^{−0.008T} · tháng · 0.6171 · 0.6188 |
 
-### Bài 10 — Hàm số nhiều biến và đạo hàm riêng (32 câu)
+### Bài 10 — Hàm số nhiều biến và đạo hàm riêng (34 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 10.1 | Hàm hai biến: tập xác định, giá trị hàm, hàm doanh thu, đường mức | 7 | 79–81, 165, 191, 230, 296 | 79–81, 165, 191, 230, 296 | R(x, y) = x·D₁ + y·D₂ · f(x, y) = C · −13 · −20x² − 10y² + 70xy + 300x + 200y · đường tròn đồng tâm O · 86,400 đơn vị |
+| 10.1 | Hàm hai biến: tập xác định, giá trị hàm, hàm doanh thu, đường mức | 8 | 79–81, 165, 191, 230, 296, 319 | 79–81, 165, 191, 230, 296, 319 | R(x, y) = x·D₁ + y·D₂ · f(x, y) = C · −13 · −20x² − 10y² + 70xy + 300x + 200y · đường tròn đồng tâm O · 86,400 đơn vị |
 | 10.2 | Cobb-Douglas, đường bàng quan và đường đẳng lượng | 5 | 82–84, 200, 231 | 82–84, 200, 231 | Cobb-Douglas · Q(2K, 2L) = 2Q(K, L) · $1,000 · U(x, y) = C · Q(x, y) = C · thay đổi · 48,000 · 96,000 · 1,280 · gấp đôi |
-| 10.3 | Đạo hàm riêng cấp 1 và cấp 2 | 10 | 85, 88, 168, 193, 215, 251, 259, 291, 298, 308 | 85, 88, 168, 193, 215, 251, 259, 291, 298, 308 | coi y là hằng số · coi x là hằng số · fₓₓ = (fₓ)ₓ, fₓᵧ = (fₓ)_y, f_yx = (f_y)ₓ, f_yy = (f_y)_y · yˣ ln y · x·y^{x−1} · −11 |
+| 10.3 | Đạo hàm riêng cấp 1 và cấp 2 | 11 | 85, 88, 168, 193, 215, 251, 259, 291, 298, 308, 321 | 85, 88, 168, 193, 215, 251, 259, 291, 298, 308, 321 | coi y là hằng số · coi x là hằng số · fₓₓ = (fₓ)ₓ, fₓᵧ = (fₓ)_y, f_yx = (f_y)ₓ, f_yy = (f_y)_y · yˣ ln y · x·y^{x−1} · −11 |
 | 10.4 | Phân tích cận biên và hàng hoá thay thế, bổ sung | 5 | 86–87, 172, 189, 244 | 86–87, 172, 189, 244 | Q_K · Q_L · Hàng hoá thay thế · bổ sung · đạo hàm chéo · 23.64 · 26.84 · thay thế |
 | 10.5 | Đạo hàm hàm hợp và xấp xỉ số gia | 5 | 89–91, 169, 266 | 89–91, 169, 266 | dz/dt = (∂z/∂x)(dx/dt) + (∂z/∂y)(dy/dt) · Δz ≈ (∂z/∂x)·Δx + (∂z/∂y)·Δy · hiện tại · có dấu · −3.65 · −12 · −19 |
 
-### Bài 11 — Cực trị của hàm số nhiều biến (Phần 1) (23 câu)
+### Bài 11 — Cực trị của hàm số nhiều biến (Phần 1) (24 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
-| 11.1 | Điểm tới hạn và phân loại điểm tới hạn | 18 | 92–94, 179, 192, 198–199, 213, 232–233, 243, 252, 258, 277, 297, 306–307, 316 | 92–94, 179, 192, 198–199, 213, 232–233, 243, 252, 258, 277, 297, 306–307, 316 | fₓ = 0, f_y = 0 · D = fₓₓ·f_yy − (fₓ_y)² · D < 0 → yên ngựa · D > 0, fₓₓ > 0 → cực tiểu · D > 0, fₓₓ < 0 → cực đại · D = 0 → không kết luận · a = 5 · (2,2) · tồn tại · có tâm (a,b) |
+| 11.1 | Điểm tới hạn và phân loại điểm tới hạn | 19 | 92–94, 179, 192, 198–199, 213, 232–233, 243, 252, 258, 277, 297, 306–307, 316, 320 | 92–94, 179, 192, 198–199, 213, 232–233, 243, 252, 258, 277, 297, 306–307, 316, 320 | fₓ = 0, f_y = 0 · D = fₓₓ·f_yy − (fₓ_y)² · D < 0 → yên ngựa · D > 0, fₓₓ > 0 → cực tiểu · D > 0, fₓₓ < 0 → cực đại · D = 0 → không kết luận · a = 5 · (2,2) · tồn tại · có tâm (a,b) |
 | 11.2 | Bài toán tối ưu ứng dụng của hàm hai biến | 4 | 95–96, 203, 205 | 95–96, 203, 205 | Lợi nhuận = Σ (số lượng bán)·(giá bán − chi phí) · bình phương khoảng cách · cực đại · cực tiểu · 53 cents · 55 cents · W(3, 5/3) |
 | 11.3 | Cực trị tuyệt đối trên miền đóng và bị chặn | 1 | 97 | 97 | 3 bước · trong R · từng đoạn biên · và hai đầu mút · lớn nhất = cực đại tuyệt đối, nhỏ nhất = cực tiểu tuyệt đối · 89 tại (4, 8) · −55 tại (8, 0) và (0, 16) |
 
-### Bài 12 — Cực trị của hàm số nhiều biến (Phần 2) (21 câu)
+### Bài 12 — Cực trị của hàm số nhiều biến (Phần 2) (22 câu)
 
 | Mã | Chủ đề | Số câu | Câu gốc | Câu ⚡ | Từ khóa |
 |---|---|---|---|---|---|
 | 12.1 | Phương pháp nhân tử Lagrange cho hàm hai biến | 9 | 98–100, 176–177, 184, 235, 269, 273 | 98–100, 176–177, 184, 235, 269, 273 | g(x, y) = k · fₓ = λgₓ, f_y = λg_y, g = k · lớn nhất là cực đại, nhỏ nhất là cực tiểu · x = 0 hoặc λ = 1 · cực tiểu −4 tại (0, ±2) · cực đại 1/4 tại (1/2, ±1/√2) · cực đại 4 tại (2, 2), (−2, −2) · cực tiểu −4 tại (−2, 2), (2, −2) · (1,1) |
-| 12.2 | Tối đa hoá lợi ích, phân bổ nguồn lực và bài toán thực tiễn | 7 | 101–103, 161, 181, 263, 276 | 101–103, 161, 181, 263, 276 | hàm mục tiêu · ràng buộc · chia phương trình 1 cho phương trình 2 để khử λ · x = 18, y = 8 · 160 vốn, 24 lao động · 0.0219 · 100 m × 50 m, 200 m rào · ba mặt · cực đại |
+| 12.2 | Tối đa hoá lợi ích, phân bổ nguồn lực và bài toán thực tiễn | 8 | 101–103, 161, 181, 263, 276, 327 | 101–103, 161, 181, 263, 276, 327 | hàm mục tiêu · ràng buộc · chia phương trình 1 cho phương trình 2 để khử λ · x = 18, y = 8 · 160 vốn, 24 lao động · 0.0219 · 100 m × 50 m, 200 m rào · ba mặt · cực đại |
 | 12.3 | Cực trị có điều kiện của hàm ba biến | 1 | 105 | 105 | bốn phương trình · 2xy + 2xz |
 | 12.4 | Ý nghĩa của nhân tử Lagrange | 4 | 104, 106, 234, 236 | 104, 106, 234, 236 | λ = dM/dk ≈ thay đổi của M khi k tăng 1 đơn vị · ΔM ≈ λ·Δk · 21.9 đơn vị · λ = $2 · $290 · 14.332 · $7,500 |
 
@@ -405,7 +408,7 @@ Mỗi dòng là một chủ đề trong `ngan-hang-theo-chu-de.md`. Cột **Câu
 
 ## 7. Câu hỏi mẫu nên hỏi NotebookLM
 
-- "Câu 318 đáp án là gì, vì sao là bẫy? Giải thích theo đề cương."
+- "Câu 327 đáp án là gì, vì sao là bẫy? Giải thích theo đề cương."
 - "Tạo quiz 10 câu từ chủ đề 1.1, chỉ dùng câu có sẵn trong ngân hàng, giữ nguyên đáp án ✅."
 - "Liệt kê tất cả câu ⚡ của Bài 2 kèm đáp án và lý do là bẫy."
 - "Đọc dòng 🔑 Ghi nhớ của mọi chủ đề Bài 1 rồi tóm tắt thành 10 ý."

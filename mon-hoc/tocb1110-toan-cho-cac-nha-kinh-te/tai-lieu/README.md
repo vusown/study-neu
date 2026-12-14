@@ -2,19 +2,21 @@
 
 > ← [Về trang môn](../README.md). File này tạo tự động bằng `python3 scripts/tao-danh-sach-tai-lieu.py`, không sửa tay.
 
-## Văn bản chung, đề thi (10 file)
+## Văn bản chung, đề thi (12 file)
 
 | File | Nội dung | Loại | Dung lượng |
 |---|---|---|---|
 | [00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf](00-dap-an-de-thi-that-2026-11-29-ma-26723.pdf) | Đáp án tham khảo đề 29/11/2026 — mã 26723 | PDF | 312 KB |
 | [00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf](00-dap-an-de-thi-that-2026-11-29-ma-26724.pdf) | Đáp án tham khảo đề 29/11/2026 — mã 26724 | PDF | 310 KB |
 | [00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf](00-dap-an-de-thi-that-2026-11-29-ma-26725.pdf) | Đáp án tham khảo đề 29/11/2026 — mã 26725 | PDF | 310 KB |
+| [00-dap-an-de-thi-that-2026-12-12-ma-26723.pdf](00-dap-an-de-thi-that-2026-12-12-ma-26723.pdf) | Đáp án tham khảo đề 12/12/2026 — mã 26723 | PDF | 352 KB |
 | [00-de-cuong-chi-tiet-hoc-phan.pdf](00-de-cuong-chi-tiet-hoc-phan.pdf) | Đề cương chi tiết học phần | PDF | 19.5 MB |
 | [00-de-mau-1-tu-xa.docx](00-de-mau-1-tu-xa.docx) | Đề mẫu 1 — Từ xa | Word | 286 KB |
 | [00-de-mau-2-tu-xa.docx](00-de-mau-2-tu-xa.docx) | Đề mẫu 2 — Từ xa | Word | 285 KB |
 | [00-de-mau-3-tu-xa.docx](00-de-mau-3-tu-xa.docx) | Đề mẫu 3 — Từ xa | Word | 289 KB |
 | [00-de-thi-that-2026-11-29-ma-26723.pdf](00-de-thi-that-2026-11-29-ma-26723.pdf) | Đề thi thật 29/11/2026 — mã 26723 | PDF | 105 KB |
 | [00-de-thi-that-2026-11-29-ma-26724.pdf](00-de-thi-that-2026-11-29-ma-26724.pdf) | Đề thi thật 29/11/2026 — mã 26724 | PDF | 364 KB |
+| [00-de-thi-that-2026-12-12-ma-26723.pdf](00-de-thi-that-2026-12-12-ma-26723.pdf) | Đề thi thật 12/12/2026, ca 1 — mã 26723 | PDF | 53 KB |
 | [00-gioi-thieu-chuong-trinh.pdf](00-gioi-thieu-chuong-trinh.pdf) | Bài 0 — Giới thiệu chương trình | PDF | 1.4 MB |
 
 ## Bài giảng (12 file)
