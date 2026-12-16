@@ -42,6 +42,8 @@ Tạo **một notebook cho mỗi môn**, tải lên các file sau.
 | `tai-lieu/00-de-thi-that-2026-11-29-ma-26724.pdf` | Đề thi thật 29/11/2026 — mã 26724 | Tài liệu gốc |
 | `tai-lieu/00-de-thi-that-2026-12-12-ma-26723.pdf` | Đề thi thật 12/12/2026, ca 1 — mã 26723 | Tài liệu gốc |
 | `tai-lieu/00-gioi-thieu-chuong-trinh.pdf` | Bài 0 — Giới thiệu chương trình | Tài liệu gốc |
+| `tai-lieu/00-tu-hoc-trac-nghiem.pdf` | Tự học phần trắc nghiệm | Tài liệu gốc |
+| `tai-lieu/00-tu-hoc-tu-luan.pdf` | Tự học phần tự luận | Tài liệu gốc |
 | `tai-lieu/bai-1-ham-so-va-gioi-han.pdf` | Bài 1 — Hàm số và giới hạn | Tài liệu gốc |
 | `tai-lieu/bai-10-ham-so-nhieu-bien-va-dao-ham-rieng.pdf` | Bài 10 — Hàm số nhiều biến và đạo hàm riêng | Tài liệu gốc |
 | `tai-lieu/bai-11-cuc-tri-ham-nhieu-bien-phan-1.pdf` | Bài 11 — Cực trị của hàm số nhiều biến (Phần 1) | Tài liệu gốc |

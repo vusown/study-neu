@@ -1,0 +1,19 @@
+{
+  "name": "tocb1110-tu-hoc",
+  "version": "1.0.0",
+  "description": "Xuất PDF tự học Toán cho các nhà kinh tế",
+  "scripts": {
+    "pdf1": "node build.mjs pdf1",
+    "pdf2": "node build.mjs pdf2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "katex": "^0.19.1",
+    "markdown-it": "^15.0.3",
+    "markdown-it-attrs": "^5.0.1",
+    "markdown-it-container": "^4.0.0",
+    "markdown-it-texmath": "^1.0.0"
+  }
+}

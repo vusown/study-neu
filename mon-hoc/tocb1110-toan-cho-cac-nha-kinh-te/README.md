@@ -91,6 +91,10 @@ Tỷ trọng: **Nhớ 40% · Hiểu 40% · Vận dụng 20%**. Đề cương kh�
 - [x] [Đề thi thật 12/12/2026, ca 1 — mã 26723](tai-lieu/00-de-thi-that-2026-12-12-ma-26723.pdf) (khác đề cùng mã ngày 29/11)
 - [x] [Đáp án tham khảo đề 12/12/2026 — mã 26723](tai-lieu/00-dap-an-de-thi-that-2026-12-12-ma-26723.pdf) (trung tâm luyện thi, không phải đáp án chính thức)
 
+**Tài liệu tự học (tự soạn)**
+- [x] [Tự học phần trắc nghiệm](tai-lieu/00-tu-hoc-trac-nghiem.pdf): giáo trình cho người lâu không học toán, giải **toàn bộ 327 câu ngân hàng** xếp theo dạng câu giống nhau, đi theo 12 bài (gom 5 nhóm). Mỗi dạng có kiến thức nền, công thức, nhận diện, ví dụ biên soạn, lời giải từng bước mọi câu ngân hàng (vì sao phương án sai, hình vẽ đúng công thức), lỗi hay gặp và câu luyện thêm tự soạn có đáp án. Đầu tài liệu có Bài 0 ôn toán nền và bản đồ thống kê câu theo đề mẫu, đề thật; cuối có bảng tra câu → dạng. Nguồn trong `tu-hoc/` (`node build.mjs pdf1`).
+- [x] [Tự học phần tự luận](tai-lieu/00-tu-hoc-tu-luan.pdf): dạy từ đầu cách làm 3 câu tự luận cho người lâu không học toán. Gồm Dạng 1 (tăng, giảm, cực trị hàm một biến), Dạng 2 (tích phân từng phần), Dạng 3A (cực trị hai biến không điều kiện), Dạng 3B (Lagrange). Mỗi dạng có nhận diện đề, kiến thức nền, công thức, quy trình, ví dụ dễ, lời giải từng bước câu đề thật 29/11 và 12/12/2026, cách trình bày, lỗi hay gặp, bài luyện có lời giải; cuối tài liệu giải các câu tự luận khác của 3 đề mẫu. Nguồn soạn và script xuất PDF trong thư mục `tu-hoc/` (`node build.mjs pdf2`).
+
 **Bài giảng** (slide dạng ảnh, công thức không copy được)
 
 | Bài | Chương | Giảng viên | Bài giảng |

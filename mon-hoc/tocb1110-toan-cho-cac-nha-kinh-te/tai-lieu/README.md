@@ -2,7 +2,7 @@
 
 > ← [Về trang môn](../README.md). File này tạo tự động bằng `python3 scripts/tao-danh-sach-tai-lieu.py`, không sửa tay.
 
-## Văn bản chung, đề thi (12 file)
+## Văn bản chung, đề thi (14 file)
 
 | File | Nội dung | Loại | Dung lượng |
 |---|---|---|---|
@@ -18,6 +18,8 @@
 | [00-de-thi-that-2026-11-29-ma-26724.pdf](00-de-thi-that-2026-11-29-ma-26724.pdf) | Đề thi thật 29/11/2026 — mã 26724 | PDF | 364 KB |
 | [00-de-thi-that-2026-12-12-ma-26723.pdf](00-de-thi-that-2026-12-12-ma-26723.pdf) | Đề thi thật 12/12/2026, ca 1 — mã 26723 | PDF | 53 KB |
 | [00-gioi-thieu-chuong-trinh.pdf](00-gioi-thieu-chuong-trinh.pdf) | Bài 0 — Giới thiệu chương trình | PDF | 1.4 MB |
+| [00-tu-hoc-trac-nghiem.pdf](00-tu-hoc-trac-nghiem.pdf) | Tự học phần trắc nghiệm | PDF | 21.3 MB |
+| [00-tu-hoc-tu-luan.pdf](00-tu-hoc-tu-luan.pdf) | Tự học phần tự luận | PDF | 1007 KB |
 
 ## Bài giảng (12 file)
 

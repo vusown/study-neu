@@ -1,0 +1,5 @@
+node_modules/
+*.html
+*.json.tmp
+pdf1/cau-hinh.kiemtra-*.json
+pdf*/cau-hinh.kiemtra-*.html
