@@ -219,6 +219,17 @@ Diễn đàn lớp Chủ nghĩa xã hội khoa học, mã lớp 15112026.TXLLNL1
 
 **How to apply:** mở bài bằng "Em xin trả lời ạ." (người dùng chọn, không dùng "Thưa cô…"), khoảng 2 câu, bám bài giảng, không trùng nguyên văn bài các bạn đã đăng.
 
+### Diễn đàn Khoa học dữ liệu
+
+Diễn đàn lớp Khoa học dữ liệu trong kinh tế và kinh doanh, mã lớp 15112026.TXTOKT1138.0016, tài liệu ở `mon-hoc/fda61201v-khoa-hoc-du-lieu/` (thư mục dùng mã FDA.6.1.2.01.V của đề cương).
+
+- Giảng viên: **thầy Hà Minh Hoàng**, Khoa Khoa học dữ liệu và Trí tuệ nhân tạo, xưng hô "thầy".
+- Quy chế chấm điểm diễn đàn riêng của lớp chưa rõ.
+
+**Why:** người dùng dán bài trên diễn đàn để soạn bài trả lời.
+
+**How to apply:** mở bài "Em xin trả lời ạ.", câu đầy đủ, ngắn gọn, bám bài giảng; có code thì chạy thử trước khi gửi.
+
 ### Diễn đàn Vĩ mô — chính sách tiền tệ
 
 _Diễn đàn lớp Kinh tế vĩ mô 1 (TXKHMA01) chủ đề chính sách tiền tệ — giảng viên, quy chế chấm điểm, nội dung thảo luận đã có_

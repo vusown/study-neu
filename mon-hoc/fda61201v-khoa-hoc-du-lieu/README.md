@@ -12,7 +12,7 @@
 | Học phần tiên quyết | Toán cho các nhà kinh tế; Lý thuyết xác suất và thống kê toán (hoặc Thống kê trong kinh tế và kinh doanh) |
 | Học kỳ | 15/11 |
 | Khoa / Bộ môn | Khoa Khoa học dữ liệu và trí tuệ nhân tạo |
-| Giảng viên | Theo phân công (danh sách 9 giảng viên trong đề cương, chưa rõ ai phụ trách lớp — cần xác minh) |
+| Giảng viên | Hà Minh Hoàng (lớp 15112026.TXTOKT1138.0016, theo bài chào lớp trên diễn đàn) |
 | Hình thức thi cuối kỳ | Trắc nghiệm trên giấy, 20 câu, 60 phút, mỗi câu 0,5 điểm |
 
 ## Cách tính điểm
