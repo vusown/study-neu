@@ -217,7 +217,7 @@ Diễn đàn lớp Chủ nghĩa xã hội khoa học, mã lớp 15112026.TXLLNL1
 
 **Why:** người dùng lần lượt dán câu hỏi của cô để soạn bài trả lời.
 
-**How to apply:** mở bài bằng "Thưa cô, em xin trả lời câu hỏi ạ", khoảng 2 câu, bám bài giảng, không trùng nguyên văn bài các bạn đã đăng.
+**How to apply:** mở bài bằng "Em xin trả lời ạ." (người dùng chọn, không dùng "Thưa cô…"), khoảng 2 câu, bám bài giảng, không trùng nguyên văn bài các bạn đã đăng.
 
 ### Diễn đàn Vĩ mô — chính sách tiền tệ
 
