@@ -25,6 +25,8 @@
 | Quá trình | 40% | Trung bình cộng bài kiểm tra: theo CTDH gồm bài kiểm tra trắc nghiệm (20%, 30 câu, tối đa 3 lần) + bài tập tự luận (20%); theo đề cương chi tiết gồm KT1 (20 câu trắc nghiệm) + KT2 (bài tự luận) |
 | Cuối kỳ | 50% | Thi viết 60 phút: 2 câu trắc nghiệm có giải thích + 2 câu tự luận |
 
+**Điểm diễn đàn** (mỗi câu trả lời, theo đề cương chi tiết): đúng với đáp án 3đ · chưa hoàn toàn đúng 2đ · chưa đúng 1đ · sao chép hoặc dùng công cụ hỗ trợ 0đ.
+
 **Điều kiện dự thi:** điểm chuyên cần ≥ 5 và điểm đánh giá quá trình ≥ 2,0 và không có bài nào điểm 0.
 **Điều kiện qua môn:** điểm tổng kết ≥ 4,5 (điểm thi hết môn phải > 1 theo đề cương chi tiết).
 

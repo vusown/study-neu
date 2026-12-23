@@ -23,6 +23,8 @@
 | Quá trình | 40% | KT1 (20 câu, hết tuần 4) và KT2 (20 câu, hết tuần 8), mỗi bài được làm tối đa 3 lần lấy điểm cao nhất, điểm quá trình = TB cộng 2 bài |
 | Cuối kỳ | 50% | Trắc nghiệm trên giấy, 20 câu, 60 phút |
 
+**Điểm diễn đàn** (mỗi câu trả lời, theo đề cương chi tiết): đúng với đáp án 3đ · chưa hoàn toàn đúng 2đ · chưa đúng 1đ · sao chép hoặc dùng công cụ hỗ trợ 0đ. Mục 10.3 đề cương yêu cầu người học tự đưa ra câu trả lời của mình, không copy nguyên văn từ nguồn có sẵn.
+
 **Điều kiện dự thi:** tổng thời gian truy cập/học tập trên hệ thống đạt quy định; điểm chuyên cần ≥ 5; điểm quá trình ≥ 2,0 và không có bài nào bằng 0.
 **Điều kiện qua môn:** điểm tổng kết ≥ 4,5 và điểm thi hết học phần > 1.
 

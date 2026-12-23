@@ -89,6 +89,15 @@ Các diễn đàn của trường (elearning.neu.edu.vn) **không bật MathJax/
 
 **Câu hỏi định nghĩa/khái niệm** ("… là gì?"): chỉ trả lời đúng định nghĩa, 1–2 câu, không liên hệ, không ví dụ, không so sánh với khái niệm khác trừ khi đề hỏi (người dùng nhắc 2026-12-23, môn CNXHKH). Nhưng không cụt lủn: viết thành câu đầy đủ, nhắc lại nội dung câu hỏi, có thể thêm một câu ngắn giải thích ý nghĩa từ bài giảng (khoảng 2 câu, như bài các bạn cùng lớp).
 
+**Quy trình trả lời diễn đàn (chốt 2026-12-23, áp dụng mọi lớp):**
+
+1. Xác định môn từ mã lớp (`15112026.<mã HP>.<lớp>`), đọc README, de-cuong.md, bài giảng gốc và grep ngân hàng trước khi trả lời. Kiểm tra cả câu gần nghĩa, không chỉ câu trùng chữ.
+2. **Câu hỏi tính điểm:** đề cương các môn ghi đúng 3 điểm, chưa hoàn toàn đúng 2, chưa đúng 1, **sao chép hoặc dùng công cụ hỗ trợ 0 điểm** (Vĩ mô, Kinh tế chính trị thang 1 điểm). Vì vậy không soạn bài để dán thẳng, mà đưa: chỗ đọc trong bài giảng, các ý chính dạng gạch đầu dòng, điểm dễ nhầm, bố cục và độ dài gợi ý, để người dùng tự viết. Góp ý bản nháp nếu lớp cho phép. Giảng viên cho phép dùng AI thì theo quy chế của lớp đó.
+3. **Bài không tính điểm** (chào lớp, cảm ơn, chúc): soạn sẵn để dán được.
+4. Văn phong gợi ý cho người dùng: mở bằng "Em xin trả lời ạ.", trả lời đúng câu hỏi, khoảng 2 câu với câu ngắn, gạch đầu dòng với câu nhiều ý; không bảng, không LaTeX, không ký tự gạch ngang dài.
+5. Ý ngoài bài giảng, số liệu chưa kiểm chứng, chỗ bài giảng khác đáp án hệ thống: báo riêng cho người dùng. Bài tính toán phải tính lại, code phải chạy thử.
+6. Đủ 10 điểm bài đăng là tối đa, thường khoảng 4 câu đúng mỗi môn.
+
 **Why:** người dùng chép câu trả lời lên diễn đàn hoặc học thuộc để viết tay; đã nhắc "trả lời cách ngắn gọn thôi", "trả lời dạng text, không sử dụng dạng bảng", "hãy đứng trên vai trò là 1 sinh viên đang đi học để trả lời" (2026-10-12), "câu văn đừng thêm sít sao hay gì cả, đây là toán học" (2026-10-27), xác nhận trực tiếp rằng LaTeX không render trên diễn đàn trường (2026-10-27), và "không sử dụng ký tự — này" cho môn Kinh tế vĩ mô (2026-10-28).
 
 **How to apply:** bám nội dung bài giảng trong repo (de-cuong.md, ngân hàng); nếu câu đã có trong ngân hàng thì nói số câu. Không tự thêm câu diễn đàn vào ngân hàng. Liên quan [Nạp câu hỏi từ hệ thống](#feedback-nap-cau-hoi).
