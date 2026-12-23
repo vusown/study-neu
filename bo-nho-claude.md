@@ -87,7 +87,7 @@ Các diễn đàn của trường (elearning.neu.edu.vn) **không bật MathJax/
 
 **Không dùng ký tự gạch ngang dài "—"** (em dash) trong văn bản soạn để đăng diễn đàn, kể cả khi dùng để ngắt ý giữa câu. Thay bằng dấu phẩy, dấu hai chấm, hoặc tách thành câu riêng. Áp dụng cho mọi môn, mọi thread diễn đàn.
 
-**Câu hỏi định nghĩa/khái niệm** ("… là gì?"): chỉ trả lời đúng định nghĩa, 1–2 câu, không liên hệ, không ví dụ, không so sánh với khái niệm khác trừ khi đề hỏi (người dùng nhắc 2026-12-23, môn CNXHKH).
+**Câu hỏi định nghĩa/khái niệm** ("… là gì?"): chỉ trả lời đúng định nghĩa, 1–2 câu, không liên hệ, không ví dụ, không so sánh với khái niệm khác trừ khi đề hỏi (người dùng nhắc 2026-12-23, môn CNXHKH). Nhưng không cụt lủn: viết thành câu đầy đủ, nhắc lại nội dung câu hỏi, có thể thêm một câu ngắn giải thích ý nghĩa từ bài giảng (khoảng 2 câu, như bài các bạn cùng lớp).
 
 **Why:** người dùng chép câu trả lời lên diễn đàn hoặc học thuộc để viết tay; đã nhắc "trả lời cách ngắn gọn thôi", "trả lời dạng text, không sử dụng dạng bảng", "hãy đứng trên vai trò là 1 sinh viên đang đi học để trả lời" (2026-10-12), "câu văn đừng thêm sít sao hay gì cả, đây là toán học" (2026-10-27), xác nhận trực tiếp rằng LaTeX không render trên diễn đàn trường (2026-10-27), và "không sử dụng ký tự — này" cho môn Kinh tế vĩ mô (2026-10-28).
 
@@ -207,6 +207,17 @@ Quy định chung của lớp cho diễn đàn môn **Kinh tế chính trị Má
 **Why:** đây là nguyên văn quy chế do giảng viên đăng lên diễn đàn lớp, dùng để biết cách chấm điểm khi tham gia trả lời/đặt câu hỏi diễn đàn.
 
 **How to apply:** Khi soạn câu hỏi hoặc trả lời cho diễn đàn môn này, nhắc người dùng về giới hạn 50 câu đúng (5 điểm) nếu liên quan, và giữ nội dung bám sát chương trình học (xem [de-cuong.md](mon-hoc/txllnl1106-kinh-te-chinh-tri/de-cuong.md)) để đảm bảo được tính điểm. Theo [Trả lời câu hỏi diễn đàn](#feedback-tra-loi-dien-dan) về văn phong khi soạn trả lời diễn đàn.
+
+### Diễn đàn Chủ nghĩa xã hội khoa học
+
+Diễn đàn lớp Chủ nghĩa xã hội khoa học, mã lớp 15112026.TXLLNL1107.0012, tài liệu ở `mon-hoc/txllnl1107-chu-nghia-xa-hoi-khoa-hoc/`.
+
+- Giảng viên: **GV TS Nguyễn Thị Bích Thủy**, xưng hô "cô". Cô đăng từng câu hỏi ngắn theo chương (tiêu đề dạng "Câu 4- Chương 1 Nhập môn CNXHKH"), sinh viên trả lời trong chủ đề đó.
+- Quy chế chấm điểm riêng của lớp chưa rõ.
+
+**Why:** người dùng lần lượt dán câu hỏi của cô để soạn bài trả lời.
+
+**How to apply:** mở bài bằng "Thưa cô, em xin trả lời câu hỏi ạ", khoảng 2 câu, bám bài giảng, không trùng nguyên văn bài các bạn đã đăng.
 
 ### Diễn đàn Vĩ mô — chính sách tiền tệ
 
