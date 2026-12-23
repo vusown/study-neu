@@ -245,7 +245,7 @@ Diễn đàn lớp Nguyên lý kế toán, mã lớp 15112026.TXKTKE01.0010, tà
 
 Diễn đàn lớp Pháp luật đại cương, mã lớp 15112026.TXLUCS1129.0009, tài liệu ở `mon-hoc/txlucs1129-phap-luat-dai-cuong/`.
 
-- Giảng viên: **Phạm Đức Chung**, Khoa Luật (cũng là người soạn slide Bài 3). Xưng hô thầy hay cô: chưa được cho biết.
+- Giảng viên: **Phạm Đức Chung**, Khoa Luật (cũng là người soạn slide Bài 3). Xưng hô **"thầy"** (người dùng cho biết 2026-12-23).
 - Khóa học 10 tuần, mỗi tuần giảng viên đăng tình huống cơ bản để học viên trả lời rồi chấm điểm.
 - Cách chấm theo đề cương chi tiết: đúng 3 điểm, chưa hoàn toàn đúng 2, chưa đúng 1, **sao chép hoặc dùng công cụ hỗ trợ 0 điểm**.
 
