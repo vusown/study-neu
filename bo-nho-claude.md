@@ -230,6 +230,17 @@ Diễn đàn lớp Khoa học dữ liệu trong kinh tế và kinh doanh, mã l�
 
 **How to apply:** mở bài "Em xin trả lời ạ.", câu đầy đủ, ngắn gọn, bám bài giảng; có code thì chạy thử trước khi gửi.
 
+### Diễn đàn Nguyên lý kế toán
+
+Diễn đàn lớp Nguyên lý kế toán, mã lớp 15112026.TXKTKE01.0010, tài liệu ở `mon-hoc/txktke01-nguyen-ly-ke-toan/`.
+
+- Giảng viên là nữ, xưng hô **"cô"** (người dùng cho biết 2026-12-23); chưa biết tên.
+- Quy chế chấm điểm diễn đàn riêng của lớp chưa rõ.
+
+**Why:** người dùng dán bài trên diễn đàn để soạn bài trả lời.
+
+**How to apply:** mở bài "Em xin trả lời ạ.", bám bài giảng; định khoản viết dạng chữ, mỗi tài khoản một dòng, kiểm tra tổng Nợ bằng tổng Có.
+
 ### Diễn đàn Vĩ mô — chính sách tiền tệ
 
 _Diễn đàn lớp Kinh tế vĩ mô 1 (TXKHMA01) chủ đề chính sách tiền tệ — giảng viên, quy chế chấm điểm, nội dung thảo luận đã có_
