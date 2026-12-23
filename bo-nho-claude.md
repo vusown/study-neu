@@ -87,6 +87,8 @@ Các diễn đàn của trường (elearning.neu.edu.vn) **không bật MathJax/
 
 **Không dùng ký tự gạch ngang dài "—"** (em dash) trong văn bản soạn để đăng diễn đàn, kể cả khi dùng để ngắt ý giữa câu. Thay bằng dấu phẩy, dấu hai chấm, hoặc tách thành câu riêng. Áp dụng cho mọi môn, mọi thread diễn đàn.
 
+**Câu hỏi định nghĩa/khái niệm** ("… là gì?"): chỉ trả lời đúng định nghĩa, 1–2 câu, không liên hệ, không ví dụ, không so sánh với khái niệm khác trừ khi đề hỏi (người dùng nhắc 2026-12-23, môn CNXHKH).
+
 **Why:** người dùng chép câu trả lời lên diễn đàn hoặc học thuộc để viết tay; đã nhắc "trả lời cách ngắn gọn thôi", "trả lời dạng text, không sử dụng dạng bảng", "hãy đứng trên vai trò là 1 sinh viên đang đi học để trả lời" (2026-10-12), "câu văn đừng thêm sít sao hay gì cả, đây là toán học" (2026-10-27), xác nhận trực tiếp rằng LaTeX không render trên diễn đàn trường (2026-10-27), và "không sử dụng ký tự — này" cho môn Kinh tế vĩ mô (2026-10-28).
 
 **How to apply:** bám nội dung bài giảng trong repo (de-cuong.md, ngân hàng); nếu câu đã có trong ngân hàng thì nói số câu. Không tự thêm câu diễn đàn vào ngân hàng. Liên quan [Nạp câu hỏi từ hệ thống](#feedback-nap-cau-hoi).
