@@ -241,6 +241,18 @@ Diễn đàn lớp Nguyên lý kế toán, mã lớp 15112026.TXKTKE01.0010, tà
 
 **How to apply:** mở bài "Em xin trả lời ạ.", bám bài giảng; định khoản viết dạng chữ, mỗi tài khoản một dòng, kiểm tra tổng Nợ bằng tổng Có.
 
+### Diễn đàn Pháp luật đại cương
+
+Diễn đàn lớp Pháp luật đại cương, mã lớp 15112026.TXLUCS1129.0009, tài liệu ở `mon-hoc/txlucs1129-phap-luat-dai-cuong/`.
+
+- Giảng viên: **Phạm Đức Chung**, Khoa Luật (cũng là người soạn slide Bài 3). Xưng hô thầy hay cô: chưa được cho biết.
+- Khóa học 10 tuần, mỗi tuần giảng viên đăng tình huống cơ bản để học viên trả lời rồi chấm điểm.
+- Cách chấm theo đề cương chi tiết: đúng 3 điểm, chưa hoàn toàn đúng 2, chưa đúng 1, **sao chép hoặc dùng công cụ hỗ trợ 0 điểm**.
+
+**Why:** quy định của môn cấm dùng công cụ hỗ trợ khi trả lời diễn đàn.
+
+**How to apply:** với câu hỏi tính điểm của lớp này, không soạn bài để dán thẳng; chỉ chỗ đọc trong bài giảng, giải thích, để người dùng tự viết. Đổi cách làm nếu giảng viên có quy chế khác.
+
 ### Diễn đàn Vĩ mô — chính sách tiền tệ
 
 _Diễn đàn lớp Kinh tế vĩ mô 1 (TXKHMA01) chủ đề chính sách tiền tệ — giảng viên, quy chế chấm điểm, nội dung thảo luận đã có_

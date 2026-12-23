@@ -12,7 +12,7 @@
 | Học phần tiên quyết | Không |
 | Học kỳ | 15/11 |
 | Khoa / Bộ môn | Khoa Luật, Bộ môn Pháp luật cơ sở |
-| Giảng viên | Theo phân công (đề cương liệt kê 27 giảng viên của khoa, chưa rõ ai dạy lớp — cần xác minh). Slide Bài 3 của GV Phạm Đức Chung, slide Pháp luật quốc tế của GV Vũ Văn Ngọc |
+| Giảng viên | Phạm Đức Chung (lớp 15112026.TXLUCS1129.0009, theo bài chào lớp trên diễn đàn). Slide Bài 3 cũng của GV Phạm Đức Chung, slide Pháp luật quốc tế của GV Vũ Văn Ngọc |
 | Hình thức thi cuối kỳ | **Tự luận** viết trên giấy, 4 câu. Thời gian: 60 phút (CTDH, đề thi mẫu) hoặc 90 phút (đề cương), cần xác minh. Được mang văn bản quy phạm pháp luật dạng giấy |
 
 ## Cách tính điểm
